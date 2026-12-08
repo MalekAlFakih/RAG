@@ -1,0 +1,19 @@
+{
+  "model": "deepseek/deepseek-v3.2",
+  "provider": "deepinfra/fp4",
+  "temperature": 0,
+  "reasoning_enabled": false,
+  "max_tokens": 2048,
+  "workers": 12,
+  "timeout_seconds": 120,
+  "max_attempts": 2,
+  "operating_budget_usd": 1.5,
+  "absolute_ceiling_usd": 5.0,
+  "max_price_per_million": {
+    "prompt": 0.3,
+    "completion": 0.5
+  },
+  "seed": 20261207,
+  "pilot_sources": 12,
+  "bootstrap_replicates": 2000
+}

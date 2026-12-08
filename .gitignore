@@ -1,0 +1,12 @@
+data/
+results/
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+reports/
+*.zip
+.pytest_cache/
+paper/
