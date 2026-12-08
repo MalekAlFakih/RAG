@@ -1,0 +1,51 @@
+{
+  "attempt_id": "6e0c84fd157147169c2a7f31e8217c96",
+  "started_utc": "2026-12-07T11:57:14.478219+00:00",
+  "raw_response": {
+    "id": "gen-1796644634-sQftdsmrjLGRS9FJx3Bt",
+    "object": "chat.completion",
+    "created": 1796644634,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The recommended time to bake bratwurst in the oven is 30 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Allow the brats to cook for approximately 30 minutes.'\"\n    },\n    {\n      \"text\": \"The oven temperature is 350°F (175°C).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Heat the oven to 350 F.'\"\n    },\n    {\n      \"text\": \"The bratwurst should be placed in a single layer in the casserole dish.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence mentions single layer placement.\"\n    },\n    {\n      \"text\": \"The bratwurst should be topped with sliced onions.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Add sliced onion to the mixture.'\"\n    },\n    {\n      \"text\": \"The dish should be covered with foil or a lid for the first 30 minutes to prevent excessive browning.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence mentions covering with foil or a lid.\"\n    },\n    {\n      \"text\": \"After 30 minutes, remove the bratwurst from the oven and pour off any excess beer.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Remove the casserole dish from the oven and pour off any beer that has not evaporated.'\"\n    },\n    {\n      \"text\": \"Let it sit for a few minutes before serving.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence mentions letting it sit before serving.\"\n    },\n    {\n      \"text\": \"Some people prefer to parboil the bratwurst for 10 minutes before browning them in the broiler or grilling them.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Parboil the brats for 10 minutes, brown in the broiler.'\"\n    },\n    {\n      \"text\": \"This method may not be suitable for all types of bratwurst.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence states it may not be suitable for all types.\"\n    },\n    {\n      \"text\": \"It's best to check the manufacturer's instructions.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence mentions checking manufacturer's instructions.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 844,
+      "completion_tokens": 543,
+      "total_tokens": 1387,
+      "cost": 0.00040914,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00040914,
+        "upstream_inference_prompt_cost": 0.0002028,
+        "upstream_inference_completions_cost": 0.00020634
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.89201059998595
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "18ae61c85eae41f79d0ca6de5ddebd51",
+  "started_utc": "2026-12-07T12:06:08.773389+00:00",
+  "raw_response": {
+    "id": "gen-1796645168-KxyGjCy2puxaoSdBO9NJ",
+    "object": "chat.completion",
+    "created": 1796645168,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims cooking on high for 4 hours is an option, but the evidence only supports this for chicken breasts specifically, not chicken in general.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 685,
+      "completion_tokens": 46,
+      "total_tokens": 731,
+      "cost": 0.00018726,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00018726,
+        "upstream_inference_prompt_cost": 0.00016978,
+        "upstream_inference_completions_cost": 1.748e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 3.070885900000576
+}

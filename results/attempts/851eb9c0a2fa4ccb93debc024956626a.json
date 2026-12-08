@@ -1,0 +1,51 @@
+{
+  "attempt_id": "851eb9c0a2fa4ccb93debc024956626a",
+  "started_utc": "2026-12-07T11:52:19.095983+00:00",
+  "raw_response": {
+    "id": "gen-1796644339-QzeSxMEtYfPitpWxiAJv",
+    "object": "chat.completion",
+    "created": 1796644339,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The normal value for B-type natriuretic peptide (BNP) is not explicitly stated.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence does not provide a specific normal value.\"\n    },\n    {\n      \"text\": \"BNP values tend to increase with age.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states BNP values increase with age.\"\n    },\n    {\n      \"text\": \"BNP values are higher in women than men.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states BNP values are higher in women.\"\n    },\n    {\n      \"text\": \"A low level of BNP is normally found in the blood.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states normally only a low amount of BNP is found.\"\n    },\n    {\n      \"text\": \"A normal value is around 0 or close to it.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence says low amount, but does not specify around 0.\"\n    },\n    {\n      \"text\": \"The normal range for BNP is likely to be between 0-1 ng/mL or closer to 0.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not provide any numerical range.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 755,
+      "completion_tokens": 300,
+      "total_tokens": 1055,
+      "cost": 0.00029366,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00029366,
+        "upstream_inference_prompt_cost": 0.00017966,
+        "upstream_inference_completions_cost": 0.000114
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 19.853108400013298
+}

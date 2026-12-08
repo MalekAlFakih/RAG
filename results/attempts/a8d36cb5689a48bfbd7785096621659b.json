@@ -1,0 +1,51 @@
+{
+  "attempt_id": "a8d36cb5689a48bfbd7785096621659b",
+  "started_utc": "2026-12-07T11:55:13.029800+00:00",
+  "raw_response": {
+    "id": "gen-1796644513-grgalW2GKHVRpY4s8oBD",
+    "object": "chat.completion",
+    "created": 1796644513,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Monozygotic (identical) twins occur when the split takes place after the ninth day after fertilization, specifically within 8 days of fertilization.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 1 says split after ninth day for monoamniotic twins, but conjoined twins split within 8 days; passage 3 says monozygotic twins develop from one zygote splitting.\"\n    },\n    {\n      \"text\": \"Monozygotic twins result in two embryos developing from one zygote.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states monozygotic twins develop from one zygote that splits into two embryos.\"\n    },\n    {\n      \"text\": \"Dizygotic (fraternal) twins occur when two different eggs are fertilized by separate sperm cells.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says dizygotic twins develop from two different eggs, each fertilized by its own sperm.\"\n    },\n    {\n      \"text\": \"The likelihood of having dizygotic twins increases for women who are of West African descent (especially Yoruba).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists West African descent as a factor for dizygotic twin pregnancies.\"\n    },\n    {\n      \"text\": \"The likelihood of having dizygotic twins increases for women between the ages of 30 and 40 years old.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states age 30-40 as a factor for dizygotic twin pregnancies.\"\n    },\n    {\n      \"text\": \"The likelihood of having dizygotic twins increases for women who have had several previous pregnancies.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists several previous pregnancies as a factor for dizygotic twin pregnancies.\"\n    },\n    {\n      \"text\": \"Twins can occur either through the splitting of one zygote (monozygotic) or the fertilization of two separate eggs (dizygotic).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 explains twins are monozygotic (one zygote splits) or dizygotic (two eggs fertilized).\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 698,
+      "completion_tokens": 494,
+      "total_tokens": 1192,
+      "cost": 0.00035256,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035256,
+        "upstream_inference_prompt_cost": 0.00016484,
+        "upstream_inference_completions_cost": 0.00018772
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 20.408286300022155
+}

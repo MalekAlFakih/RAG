@@ -1,0 +1,51 @@
+{
+  "attempt_id": "e3d7c0459cf64ad9b25b5b3064cc01ba",
+  "started_utc": "2026-12-07T12:08:29.000510+00:00",
+  "raw_response": {
+    "id": "gen-1796645309-wMSChJB83L7vSt78t5Kw",
+    "object": "chat.completion",
+    "created": 1796645309,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims 'use a pressure washer with detergent' for larger or older stains, but the evidence only mentions adding detergent to a pressure washer after applying cleaner and scrubbing, not specifying stain size or age.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 764,
+      "completion_tokens": 58,
+      "total_tokens": 822,
+      "cost": 0.00021236,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021236,
+        "upstream_inference_prompt_cost": 0.00019032,
+        "upstream_inference_completions_cost": 2.204e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 6.211255800008075
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "6f56944165ef4e12b4bd085993553aa4",
+  "started_utc": "2026-12-07T12:00:40.404654+00:00",
+  "raw_response": {
+    "id": "gen-1796644840-JdfiEx5hOgGIGAbu8ScL",
+    "object": "chat.completion",
+    "created": 1796644840,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The drawer on the bottom of an oven stove is called a \\\"warming drawer\\\".\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states it's called a \\\"warming drawer.\\\"\"\n    },\n    {\n      \"text\": \"The drawer is designed to keep hot foods at serving temperature.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 quotes the manual: \\\"designed to keep hot foods at serving temperature.\\\"\"\n    },\n    {\n      \"text\": \"The drawer is intended to be used for warming food, rather than for storage.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says on some models it's meant to be a warming drawer, not storage.\"\n    },\n    {\n      \"text\": \"The drawer on the bottom of an oven stove is for warming food.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 support it's a warming drawer for food.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 593,
+      "completion_tokens": 232,
+      "total_tokens": 825,
+      "cost": 0.0002257,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002257,
+        "upstream_inference_prompt_cost": 0.00013754,
+        "upstream_inference_completions_cost": 8.816e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 9.938984699983848
+}

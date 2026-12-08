@@ -1,0 +1,51 @@
+{
+  "attempt_id": "62d679f22d0b44e9ad8daf5c6b1cf0a4",
+  "started_utc": "2026-12-07T12:00:43.270958+00:00",
+  "raw_response": {
+    "id": "gen-1796644843-cZxDUdnqiiBRXBuNnbBL",
+    "object": "chat.completion",
+    "created": 1796644843,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"An airplane in flight has a large amount of kinetic energy due to its large mass and fast velocity.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states: 'An airplane has a large amount of kinetic energy in flight due to its large mass and fast velocity.'\"\n        },\n        {\n            \"text\": \"A baseball thrown by a pitcher can have a large amount of kinetic energy despite its small mass, due to its fast velocity.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states: 'A baseball thrown by a pitcher, although having a small mass, can have a large amount of kinetic energy due to its fast velocity.'\"\n        },\n        {\n            \"text\": \"Water in a dam has gravitational potential energy due to its height.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 discusses gravitational potential energy from height; water in a dam is a logical inference from that.\"\n        },\n        {\n            \"text\": \"A stretched rubber band has elastic potential energy.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 mentions elastic potential energy; a stretched rubber band is a common example fitting that description.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 641,
+      "completion_tokens": 274,
+      "total_tokens": 915,
+      "cost": 0.00024582,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00024582,
+        "upstream_inference_prompt_cost": 0.0001417,
+        "upstream_inference_completions_cost": 0.00010412
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 15.747290900006192
+}

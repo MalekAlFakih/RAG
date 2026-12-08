@@ -1,0 +1,51 @@
+{
+  "attempt_id": "8f02508801964609be6253bde9580abe",
+  "started_utc": "2026-12-07T12:04:56.536959+00:00",
+  "raw_response": {
+    "id": "gen-1796645096-RVZq9e9EAPBItnttWRVE",
+    "object": "chat.completion",
+    "created": 1796645096,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer adds 'individual' and 'business equipment' as examples, which are not supported by the evidence. The evidence only mentions 'firm' and does not list 'business equipment' as a common asset in the relevant passages.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 616,
+      "completion_tokens": 63,
+      "total_tokens": 679,
+      "cost": 0.00017578,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017578,
+        "upstream_inference_prompt_cost": 0.00015184,
+        "upstream_inference_completions_cost": 2.394e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 7.638649300002726
+}

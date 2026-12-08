@@ -1,0 +1,51 @@
+{
+  "attempt_id": "0675f900237b474f8eb5898d4ec5f9be",
+  "started_utc": "2026-12-07T11:59:41.623855+00:00",
+  "raw_response": {
+    "id": "gen-1796644781-bvJcKESXLXLtYBnfWnvo",
+    "object": "chat.completion",
+    "created": 1796644781,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Wheat contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists wheat as a gluten-containing grain.\"\n    },\n    {\n      \"text\": \"Wheatberries contain gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists wheatberries as a derivative of wheat.\"\n    },\n    {\n      \"text\": \"Durum contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists durum as a derivative of wheat.\"\n    },\n    {\n      \"text\": \"Whole wheat flour contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists whole wheat flour as a derivative of wheat.\"\n    },\n    {\n      \"text\": \"White flour contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists white flour as a derivative of wheat.\"\n    },\n    {\n      \"text\": \"Bran contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists bran as a derivative of wheat.\"\n    },\n    {\n      \"text\": \"Germ contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists germ as a derivative of wheat.\"\n    },\n    {\n      \"text\": \"Sprouted wheat contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists sprouted wheat as a derivative of wheat.\"\n    },\n    {\n      \"text\": \"Cereals containing wheat contain gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists cereals containing wheat as a derivative of wheat.\"\n    },\n    {\n      \"text\": \"Rye contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists rye as a gluten-containing grain.\"\n    },\n    {\n      \"text\": \"Rye berries contain gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists rye berries as a derivative of rye.\"\n    },\n    {\n      \"text\": \"Rye flour contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists rye flour as a derivative of rye.\"\n    },\n    {\n      \"text\": \"Malted rye flour contains gluten.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence lists malted barley flour, not malted rye flour.\"\n    },\n    {\n      \"text\": \"Barley contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists barley as a gluten-containing grain.\"\n    },\n    {\n      \"text\": \"Barley flour contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists barley flour as a derivative of barley.\"\n    },\n    {\n      \"text\": \"Malted barley flour contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists malted barley flour as a malt form.\"\n    },\n    {\n      \"text\": \"Barley grain contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists barley grain as a derivative of barley.\"\n    },\n    {\n      \"text\": \"Barley sugar contains gluten.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention barley sugar.\"\n    },\n    {\n      \"text\": \"Triticale contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists triticale as a gluten-containing grain.\"\n    },\n    {\n      \"text\": \"Triticale flour contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists triticale flour as a derivative of triticale.\"\n    },\n    {\n      \"text\": \"Triticale bread contains gluten.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention triticale bread.\"\n    },\n    {\n      \"text\": \"Pasta contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists pastas like ravioli, dumplings, couscous, gnocchi.\"\n    },\n    {\n      \"text\": \"Ravioli contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists ravioli as a pasta.\"\n    },\n    {\n      \"text\": \"Dumplings contain gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists dumplings as a pasta.\"\n    },\n    {\n      \"text\": \"Couscous contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists couscous as a pasta.\"\n    },\n    {\n      \"text\": \"Gnocchi contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists gnocchi as a pasta.\"\n    },\n    {\n      \"text\": \"Noodles contain gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists noodles like ramen, udon, soba, chow mein, egg noodles.\"\n    },\n    {\n      \"text\": \"Ramen contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists ramen as a noodle.\"\n    },\n    {\n      \"text\": \"Udon contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists udon as a noodle.\"\n    },\n    {\n      \"text\": \"Soba contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 specifies soba made with only a percentage of buckwheat flour.\"\n    },\n    {\n      \"text\": \"Chow mein contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists chow mein as a noodle.\"\n    },\n    {\n      \"text\": \"Egg noodles contain gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists egg noodles as a noodle.\"\n    },\n    {\n      \"text\": \"Breads and pastries contain gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists breads and pastries like croissants, pita, naan, bagels, etc.\"\n    },\n    {\n      \"text\": \"Croissants contain gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists croissants as a bread/pastry.\"\n    },\n    {\n      \"text\": \"Pita contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists pita as a bread/pastry.\"\n    },\n    {\n      \"text\": \"Naan contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists naan as a bread/pastry.\"\n    },\n    {\n      \"text\": \"Bagels contain gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists bagels as a bread/pastry.\"\n    },\n    {\n      \"text\": \"Flatbreads contain gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists flatbreads as a bread/pastry.\"\n    },\n    {\n      \"text\": \"Cornbread contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists cornbread as a bread/pastry.\"\n    },\n    {\n      \"text\": \"Potato bread contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists potato bread as a bread/pastry.\"\n    },\n    {\n      \"text\": \"Muffins contain gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists muffins as a bread/pastry.\"\n    },\n    {\n      \"text\": \"Donuts contain gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists donuts as a bread/pastry.\"\n    },\n    {\n      \"text\": \"Rolls contain gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists rolls as a bread/pastry.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 877,
+      "completion_tokens": 1759,
+      "total_tokens": 2636,
+      "cost": 0.0008798,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0008798,
+        "upstream_inference_prompt_cost": 0.00021138,
+        "upstream_inference_completions_cost": 0.00066842
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 70.98132269998314
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "23546bd2c2fe44ac96feee0c17594a93",
+  "started_utc": "2026-12-07T11:53:26.838443+00:00",
+  "raw_response": {
+    "id": "gen-1796644406-K4dZeQcGfWxPNZzGDCxs",
+    "object": "chat.completion",
+    "created": 1796644406,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The current temperature in Bucharest is 22°C (72°F).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Today's temperature in Bucharest is 22°C (72°F)'.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 610,
+      "completion_tokens": 79,
+      "total_tokens": 689,
+      "cost": 0.00017198,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017198,
+        "upstream_inference_prompt_cost": 0.00014196,
+        "upstream_inference_completions_cost": 3.002e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 3.396377700002631
+}

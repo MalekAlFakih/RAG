@@ -1,0 +1,51 @@
+{
+  "attempt_id": "157384549f89422a9c105deffda4b163",
+  "started_utc": "2026-12-07T11:51:27.981468+00:00",
+  "raw_response": {
+    "id": "gen-1796644287-WJ32AjyMNGGhwKsU3dxv",
+    "object": "chat.completion",
+    "created": 1796644287,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Signs that your male coworker may be flirting with you include avoiding physical contact that can be misconstrued as fondling.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence advises avoiding such contact, not that avoiding it is a sign of flirting.\"\n    },\n    {\n      \"text\": \"Signs that your male coworker may be flirting with you include feeling uncomfortable or suggesting to stop flirting.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence says to stop if the guy seems uncomfortable, not that discomfort is a sign he is flirting.\"\n    },\n    {\n      \"text\": \"Signs that your male coworker may be flirting with you include constantly staring at you.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states staring is a sign a co-worker likes you.\"\n    },\n    {\n      \"text\": \"Signs that your male coworker may be flirting with you include finding reasons to be near you or seeking you out discreetly.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says seeking you out discreetly is a guarantee the person likes you.\"\n    },\n    {\n      \"text\": \"Signs that your male coworker may be flirting with you include smiling at you for no apparent reason.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states smiling for no good reason is a sign a co-worker is flirting.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 832,
+      "completion_tokens": 332,
+      "total_tokens": 1164,
+      "cost": 0.00032584,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00032584,
+        "upstream_inference_prompt_cost": 0.00019968,
+        "upstream_inference_completions_cost": 0.00012616
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.310465400019893
+}

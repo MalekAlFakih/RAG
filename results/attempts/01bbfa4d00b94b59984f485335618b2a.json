@@ -1,0 +1,51 @@
+{
+  "attempt_id": "01bbfa4d00b94b59984f485335618b2a",
+  "started_utc": "2026-12-07T11:51:45.306799+00:00",
+  "raw_response": {
+    "id": "gen-1796644305-YOO5zUla5fS4Jfr1hyhH",
+    "object": "chat.completion",
+    "created": 1796644305,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"SMS is limited to sending text-only messages.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states SMS sends text up to 160 characters. Passage 2 says SMS is restricted to text-only.\"\n    },\n    {\n      \"text\": \"MMS allows for sending multimedia content such as images, videos, and audio files, in addition to text.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says MMS includes pictures, video, or audio. Passage 3 says MMS allows pictures, sounds, videos, text.\"\n    },\n    {\n      \"text\": \"SMS messages are limited to 160 characters.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says SMS can send up to 160 characters.\"\n    },\n    {\n      \"text\": \"SMS messages can be split into multiple parts if they are longer.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says longer SMS messages automatically split into several parts.\"\n    },\n    {\n      \"text\": \"MMS messages can carry a larger size of content.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says MMS can carry larger size content up to 300KB.\"\n    },\n    {\n      \"text\": \"MMS messages have a maximum size of 300KB.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states MMS can carry content up to 300KB.\"\n    },\n    {\n      \"text\": \"SMS is a premium service offered by mobile companies.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says SMS was the first premium service offered by mobile companies.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 930,
+      "completion_tokens": 387,
+      "total_tokens": 1317,
+      "cost": 0.00037222,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00037222,
+        "upstream_inference_prompt_cost": 0.00022516,
+        "upstream_inference_completions_cost": 0.00014706
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 27.862604299996747
+}

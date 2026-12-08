@@ -1,0 +1,51 @@
+{
+  "attempt_id": "2bfecc26787a4f7fb07f195036656863",
+  "started_utc": "2026-12-07T11:51:08.020019+00:00",
+  "raw_response": {
+    "id": "gen-1796644268-00fypyGcoib233edgoUY",
+    "object": "chat.completion",
+    "created": 1796644268,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer correctly states that the passages do not provide information about what a UPC description means, and therefore it cannot answer the question. This is a valid abstention based on the evidence.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 608,
+      "completion_tokens": 53,
+      "total_tokens": 661,
+      "cost": 0.0001699,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001699,
+        "upstream_inference_prompt_cost": 0.00014976,
+        "upstream_inference_completions_cost": 2.014e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 6.026230799994664
+}

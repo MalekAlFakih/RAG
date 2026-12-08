@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f5b091d5e9074c8f98f659c546db4982",
+  "started_utc": "2026-12-07T11:53:40.652786+00:00",
+  "raw_response": {
+    "id": "gen-1796644420-Hb52o8VSthCcrgVdMOxt",
+    "object": "chat.completion",
+    "created": 1796644420,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims excessive consumption may cause stomach irritation, nausea, and diarrhea, but the evidence passages do not mention any side effects or risks from drinking clove tea.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 535,
+      "completion_tokens": 49,
+      "total_tokens": 584,
+      "cost": 0.0001494,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001494,
+        "upstream_inference_prompt_cost": 0.00013078,
+        "upstream_inference_completions_cost": 1.862e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 4.907995799992932
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f714304691b1460ea022064aaf4a7fb1",
+  "started_utc": "2026-12-07T11:52:57.923660+00:00",
+  "raw_response": {
+    "id": "gen-1796644377-954s7oXIjmNtA47uv29O",
+    "object": "chat.completion",
+    "created": 1796644377,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims to use 'Passage 3' exclusively, but it adds 'click on the Select All button' and 'locate the Sort & Filter group,' which are not present in passage 3. Passage 3 mentions 'Select All button' and 'Sort & Filter group,' but the answer incorrectly cites passage 3 as the sole source.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 511,
+      "completion_tokens": 88,
+      "total_tokens": 599,
+      "cost": 0.00015798,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00015798,
+        "upstream_inference_prompt_cost": 0.00012454,
+        "upstream_inference_completions_cost": 3.344e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.157411700027296
+}

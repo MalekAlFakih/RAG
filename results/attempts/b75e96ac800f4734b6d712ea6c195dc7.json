@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b75e96ac800f4734b6d712ea6c195dc7",
+  "started_utc": "2026-12-07T12:06:49.361661+00:00",
+  "raw_response": {
+    "id": "gen-1796645209-nnLbJd5NljOBL8qx2qhX",
+    "object": "chat.completion",
+    "created": 1796645209,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Having muscle is essential for having a toned body.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 state 'It is when you have muscle'.\"\n    },\n    {\n      \"text\": \"If you don't have enough muscle mass, you won't be able to see definition or tone, even with low body fat.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence only says muscle is needed; it does not discuss insufficient muscle mass with low fat.\"\n    },\n    {\n      \"text\": \"Having too much fat covering your muscles can hide their definition and make them appear flabby instead of toned.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 say less fat covering muscles leads to more tone/definition.\"\n    },\n    {\n      \"text\": \"If you have a high body fat percentage, it could be difficult to achieve a toned appearance, regardless of exercise.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'The fatter you are, the less tone/definition you’ll see.'\"\n    },\n    {\n      \"text\": \"To build muscle and burn fat, your workouts need to be intense enough to challenge muscles and raise heart rate.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence mentions workout intensity, duration, or heart rate.\"\n    },\n    {\n      \"text\": \"If workouts are too easy or short, you may not stimulate enough growth and fat loss for a toned body.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not discuss workout difficulty, duration, or their effects.\"\n    },\n    {\n      \"text\": \"Adequate nutrition is crucial for building muscle and losing fat.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence mentions nutrition, protein, calories, or nutrients.\"\n    },\n    {\n      \"text\": \"If not consuming enough protein, calories, and essential nutrients, muscle growth and fat loss may be limited, making it harder to achieve a toned body.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not discuss nutrition or its impact.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 733,
+      "completion_tokens": 480,
+      "total_tokens": 1213,
+      "cost": 0.00035634,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035634,
+        "upstream_inference_prompt_cost": 0.00017394,
+        "upstream_inference_completions_cost": 0.0001824
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 18.610743700002786
+}

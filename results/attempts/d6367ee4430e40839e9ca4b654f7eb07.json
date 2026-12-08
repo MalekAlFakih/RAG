@@ -1,0 +1,51 @@
+{
+  "attempt_id": "d6367ee4430e40839e9ca4b654f7eb07",
+  "started_utc": "2026-12-07T12:06:18.351612+00:00",
+  "raw_response": {
+    "id": "gen-1796645178-5Rc1Up3TkIAywd71OGl7",
+    "object": "chat.completion",
+    "created": 1796645178,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Monoamniotic twins occur when the split takes place after the ninth day after fertilization.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Monoamniotic twins occur when the split takes place after the ninth day after fertilization.'\"\n    },\n    {\n      \"text\": \"Conjoined twins occur when the division of the developing zygote into 2 embryos happens within 8 days of fertilization.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'When the division...occurs, 99% of the time it is within 8 days of fertilization.'\"\n    },\n    {\n      \"text\": \"Mortality is highest for conjoined twins due to the many complications resulting from shared organs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Mortality is highest for conjoined twins due to the many complications resulting from shared organs.'\"\n    },\n    {\n      \"text\": \"Dizygotic twin pregnancies are slightly more likely to occur in women who are of West African descent (especially Yoruba).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists 'She is of West African descent (especially Yoruba)' as a factor.\"\n    },\n    {\n      \"text\": \"Dizygotic twin pregnancies are slightly more likely to occur in women between the ages of 30 and 40.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists 'She is between the age of 30 and 40 years' as a factor.\"\n    },\n    {\n      \"text\": \"Dizygotic twin pregnancies are slightly more likely to occur in women who are taller and heavier than average.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists 'She is greater than average height and weight' as a factor.\"\n    },\n    {\n      \"text\": \"Dizygotic twin pregnancies are slightly more likely to occur in women who have had several previous pregnancies.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists 'She has had several previous pregnancies' as a factor.\"\n    },\n    {\n      \"text\": \"Identical twins (monozygotic) develop from one zygote, which splits and forms two embryos.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'monozygotic (identical), meaning that they develop from one zygote, which splits and forms two embryos.'\"\n    },\n    {\n      \"text\": \"Fraternal twins (dizygotic) develop from two different eggs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'dizygotic (fraternal), meaning that they develop from two different eggs.'\"\n    },\n    {\n      \"text\": \"In fraternal twins, each twin is fertilized by its own sperm cell.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'In fraternal twins, each twin is fertilized by its own sperm cell.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 763,
+      "completion_tokens": 675,
+      "total_tokens": 1438,
+      "cost": 0.00043824,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00043824,
+        "upstream_inference_prompt_cost": 0.00018174,
+        "upstream_inference_completions_cost": 0.0002565
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 39.06023139998433
+}

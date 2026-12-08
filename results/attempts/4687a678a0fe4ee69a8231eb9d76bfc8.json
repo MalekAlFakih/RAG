@@ -1,0 +1,51 @@
+{
+  "attempt_id": "4687a678a0fe4ee69a8231eb9d76bfc8",
+  "started_utc": "2026-12-07T11:55:15.388925+00:00",
+  "raw_response": {
+    "id": "gen-1796644515-1xua33UiyUFG3sN2vGKK",
+    "object": "chat.completion",
+    "created": 1796644515,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer's steps are all present in the evidence: preheating grill, mixing spices, seasoning chops, letting stand, and grilling over indirect heat for 12 minutes per side.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 576,
+      "completion_tokens": 54,
+      "total_tokens": 630,
+      "cost": 0.00016196,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00016196,
+        "upstream_inference_prompt_cost": 0.00014144,
+        "upstream_inference_completions_cost": 2.052e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.983994399983203
+}

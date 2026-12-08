@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f35684b7da4e4857b1691a4fdc910e29",
+  "started_utc": "2026-12-07T11:56:04.807798+00:00",
+  "raw_response": {
+    "id": "gen-1796644564-WDpVfe0qRtMn49lNCbNO",
+    "object": "chat.completion",
+    "created": 1796644564,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Interest in form and structure\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'You have a great interest in, and eye for, form and structure.'\"\n    },\n    {\n      \"text\": \"Success-oriented and charming\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'You are a success-oriented, charming, and personally powerful individual.'\"\n    },\n    {\n      \"text\": \"Personal power and impatience\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'You are...personally powerful...although occasionally your impatience comes through!'\"\n    },\n    {\n      \"text\": \"Crave stability and security\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'you are a person who craves stability and security.'\"\n    },\n    {\n      \"text\": \"These are generalizations based on astrological signs\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'What follows are general characteristics...based on Astrology, Numerology, and Cartomancy.'\"\n    },\n    {\n      \"text\": \"There is no information about specific personality traits or characteristics of people born in October\",\n      \"supported\": false,\n      \"explanation\": \"The evidence provides specific traits for October 1, 5, and 14.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 644,
+      "completion_tokens": 322,
+      "total_tokens": 966,
+      "cost": 0.00027316,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027316,
+        "upstream_inference_prompt_cost": 0.0001508,
+        "upstream_inference_completions_cost": 0.00012236
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.094741500011878
+}

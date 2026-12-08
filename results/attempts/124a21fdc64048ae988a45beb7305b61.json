@@ -1,0 +1,51 @@
+{
+  "attempt_id": "124a21fdc64048ae988a45beb7305b61",
+  "started_utc": "2026-12-07T12:06:24.356124+00:00",
+  "raw_response": {
+    "id": "gen-1796645184-ZId0EUkGW1h3bZqYZvHe",
+    "object": "chat.completion",
+    "created": 1796645184,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"An adverb clause modifies a verb, adjective, or another adverb.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states adverb clause modifies a verb, adjective or another adverb.\"\n    },\n    {\n      \"text\": \"An adverb clause is introduced by subordinate conjunctions such as after, although, as, as if, before, because, if, since, so that, than, though, unless, until, when, where, and while.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 lists these subordinate conjunctions as introducing adverb clauses.\"\n    },\n    {\n      \"text\": \"An adjective clause modifies a noun or pronoun.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 and 3 state adjective clause modifies a noun or a pronoun.\"\n    },\n    {\n      \"text\": \"An adjective clause begins with a relative pronoun (who, whose, whom, which, and that) or a subordinate conjunction (when and where).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says it begins with those relative pronouns or subordinate conjunctions.\"\n    },\n    {\n      \"text\": \"The main difference is that adverb clauses modify verbs, adjectives, or other adverbs, while adjective clauses modify nouns or pronouns.\",\n      \"supported\": true,\n      \"explanation\": \"This is a direct inference from the supported claims about each clause's function.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 731,
+      "completion_tokens": 322,
+      "total_tokens": 1053,
+      "cost": 0.00029578,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00029578,
+        "upstream_inference_prompt_cost": 0.00017342,
+        "upstream_inference_completions_cost": 0.00012236
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 16.36965659999987
+}

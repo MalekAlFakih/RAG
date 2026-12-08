@@ -1,0 +1,51 @@
+{
+  "attempt_id": "d1d6f5ba76e74a1baf6c293d3d5707f8",
+  "started_utc": "2026-12-07T11:59:03.541474+00:00",
+  "raw_response": {
+    "id": "gen-1796644743-IXxlBc0ARKQCG6WbwRzE",
+    "object": "chat.completion",
+    "created": 1796644743,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Google Voice offers free virtual phone numbers.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states Google offers free virtual phone numbers.\"\n    },\n    {\n      \"text\": \"You can sign up for a free Google Voice number by visiting the Google Voice website and following prompts.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 2 mentions getting a free number from Google, but not the specific website or sign-up process.\"\n    },\n    {\n      \"text\": \"Cloud VoIP service offers toll-free and US local numbers that can be forwarded to any US number, including cell phones.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states it offers toll-free and US local numbers forwardable to any US number like a cell phone.\"\n    },\n    {\n      \"text\": \"Cloud VoIP service allows outgoing calls to US numbers using SIP devices.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says you can use SIP devices to make outgoing calls to US numbers.\"\n    },\n    {\n      \"text\": \"The cost for Cloud VoIP service has been lowered.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions 'NEW: Lower pricing announced.'\"\n    },\n    {\n      \"text\": \"The exact pricing for Cloud VoIP service is not specified in the passage.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 does not specify exact pricing.\"\n    },\n    {\n      \"text\": \"Several companies offer free DID (incoming numbers) from around the world for a flat yearly rate or monthly fee.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions companies offering DID for a flat yearly rate or monthly fee.\"\n    },\n    {\n      \"text\": \"These free DID numbers can be used to receive calls from PSTN or mobile phones.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states DID numbers allow others to phone you from PSTN or mobile phones.\"\n    },\n    {\n      \"text\": \"Examples of companies offering free DID services include Twilio, Vonage, and RingCentral.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 1 does not list any specific company names.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 969,
+      "completion_tokens": 499,
+      "total_tokens": 1468,
+      "cost": 0.00042492,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00042492,
+        "upstream_inference_prompt_cost": 0.0002353,
+        "upstream_inference_completions_cost": 0.00018962
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 25.58309050000389
+}

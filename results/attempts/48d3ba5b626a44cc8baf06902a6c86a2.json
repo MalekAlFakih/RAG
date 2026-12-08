@@ -1,0 +1,51 @@
+{
+  "attempt_id": "48d3ba5b626a44cc8baf06902a6c86a2",
+  "started_utc": "2026-12-07T12:08:06.126740+00:00",
+  "raw_response": {
+    "id": "gen-1796645286-q1EzbM8A9dHvN62vmvP9",
+    "object": "chat.completion",
+    "created": 1796645286,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer includes 'tap the end of a chisel under the door stop on the striker side of the jamb' and 'pry it up until it comes loose and remove it', but the evidence only mentions tapping a chisel under the door stop and prying it up; it does not mention removing the door stop.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 834,
+      "completion_tokens": 82,
+      "total_tokens": 916,
+      "cost": 0.00023968,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00023968,
+        "upstream_inference_prompt_cost": 0.00020852,
+        "upstream_inference_completions_cost": 3.116e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 9.87476420000894
+}

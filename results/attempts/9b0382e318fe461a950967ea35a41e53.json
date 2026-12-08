@@ -1,0 +1,51 @@
+{
+  "attempt_id": "9b0382e318fe461a950967ea35a41e53",
+  "started_utc": "2026-12-07T11:57:16.429748+00:00",
+  "raw_response": {
+    "id": "gen-1796644636-pcTou3dHAYyZzG5flS9P",
+    "object": "chat.completion",
+    "created": 1796644636,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Raffles are games of chance where participants buy tickets for a chance to win a prize.\",\n      \"supported\": true,\n      \"explanation\": \"All passages describe raffles as involving tickets and prizes.\"\n    },\n    {\n      \"text\": \"The reverse raffle is a type of raffle where the winner is determined by subtracting their ticket number from the highest number in the game.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence says reverse raffle is 'backwards' but does not describe this subtraction method.\"\n    },\n    {\n      \"text\": \"For example, if the highest number in the game is 55 and your ticket number is 47, then you would win the game.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions numbers 1-55 but does not support this example as a winning rule.\"\n    },\n    {\n      \"text\": \"Tickets are usually sold at a fixed price, such as $50 per ticket.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states reverse raffle tickets are $50 each.\"\n    },\n    {\n      \"text\": \"The 50-50 draw is another type of raffle that takes place during an event.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 describes 50-50 draw as a raffle held during an event.\"\n    },\n    {\n      \"text\": \"Participants can buy tickets by roaming staff who use handheld electronic mobile devices to sell them.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states tickets sold by roaming staff with handheld devices.\"\n    },\n    {\n      \"text\": \"The gross proceeds of ticket sales are used to create a prize pool.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says gross proceeds go into a prize pool.\"\n    },\n    {\n      \"text\": \"At the end of the event, 50% of the prize pool is randomly awarded to one winner, while the other 50% is set aside for a charitable cause.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 50% to winner, 50% for charitable purpose.\"\n    },\n    {\n      \"text\": \"In some cases, participants may also have the opportunity to participate in cash tip board raffles.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions opportunity to participate in cash tip board raffles.\"\n    },\n    {\n      \"text\": \"These raffles offer a chance to win large sums of money, such as $10,000.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states chance to win $10,000.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 751,
+      "completion_tokens": 596,
+      "total_tokens": 1347,
+      "cost": 0.0004051,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004051,
+        "upstream_inference_prompt_cost": 0.00017862,
+        "upstream_inference_completions_cost": 0.00022648
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 23.979166899982374
+}

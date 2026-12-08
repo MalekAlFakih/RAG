@@ -1,0 +1,51 @@
+{
+  "attempt_id": "ac8b1f8139e246398352955459a1ffef",
+  "started_utc": "2026-12-07T11:48:09.294472+00:00",
+  "raw_response": {
+    "id": "gen-1796644089-ZKMiGXFVfmnYgNFg97n3",
+    "object": "chat.completion",
+    "created": 1796644089,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Open iTunes on your computer.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions launching iTunes on your computer.\"\n    },\n    {\n      \"text\": \"Turn on the Manually manage music setting in iTunes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states to turn on the Manually manage music setting in iTunes.\"\n    },\n    {\n      \"text\": \"Download the audiobook from iTunes onto your iPhone.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence says download audiobook from iTunes to computer, not to iPhone.\"\n    },\n    {\n      \"text\": \"Connect your iPhone to the USB cable and plug the other end of the USB cable into a USB port on the computer.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 describes connecting iPhone via USB cable to computer.\"\n    },\n    {\n      \"text\": \"Wait for iTunes to sync the audiobook to your iPhone.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says wait for iTunes to sync, and after sync, audiobook will be on iPhone.\"\n    },\n    {\n      \"text\": \"After the sync is complete, the audiobook will be on your iPhone.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states after sync complete, audiobook will be on iPhone.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 838,
+      "completion_tokens": 314,
+      "total_tokens": 1152,
+      "cost": 0.00032056,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00032056,
+        "upstream_inference_prompt_cost": 0.00020124,
+        "upstream_inference_completions_cost": 0.00011932
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 15.022103800001787
+}

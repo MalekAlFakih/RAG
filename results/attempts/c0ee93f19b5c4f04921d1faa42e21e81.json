@@ -1,0 +1,51 @@
+{
+  "attempt_id": "c0ee93f19b5c4f04921d1faa42e21e81",
+  "started_utc": "2026-12-07T11:56:02.205209+00:00",
+  "raw_response": {
+    "id": "gen-1796644562-VOizJF41qtGqJqJF87Sy",
+    "object": "chat.completion",
+    "created": 1796644562,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims 'oven cleaner, goop hand cleaner, and carburetor cleaner' are methods from Passage 1, but the passage only mentions comparing them, not recommending them. It also adds 'commercial-grade cleaner' from Passage 3 without noting it's part of a specific method involving a pressure washer, which the answer simplifies incorrectly.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 774,
+      "completion_tokens": 86,
+      "total_tokens": 860,
+      "cost": 0.0002256,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002256,
+        "upstream_inference_prompt_cost": 0.00019292,
+        "upstream_inference_completions_cost": 3.268e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 4.715078899986111
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "d0205d5fa35849f1ae59838b11b7bda0",
+  "started_utc": "2026-12-07T12:04:11.403533+00:00",
+  "raw_response": {
+    "id": "gen-1796645051-DLGGcUQ9HdZyxOdQUjno",
+    "object": "chat.completion",
+    "created": 1796645051,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Take immediate action to get rid of mice as soon as possible\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'the best way to get rid of the mice is do it fast. You need to take immediate action.'\"\n    },\n    {\n      \"text\": \"Mice can quickly take up residence in your home and start nesting\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says 'Mice can very quickly take up residence in your home and start nesting.'\"\n    },\n    {\n      \"text\": \"Seal off all entry points into your home, including holes around pipes and vents\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions entry points like pipes/vents and sealing them off.\"\n    },\n    {\n      \"text\": \"Use steel wool to prevent mice from getting back in\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says 'Steel wool pads will prevent mice from using the hole to get back into your house.'\"\n    },\n    {\n      \"text\": \"Get rid of any sources of food for mice and rats\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 'Get Rid of Rats and Mice' and mentions eliminating food sources.\"\n    },\n    {\n      \"text\": \"Mice and rats will quickly take advantage of any food left behind by humans\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says they 'will quickly take advantage of any source of food' and 'consume any food discarded by humans.'\"\n    },\n    {\n      \"text\": \"The passages do not provide specific instructions on how to quickly get rid of mice once they have entered a home\",\n      \"supported\": true,\n      \"explanation\": \"The passages mention general steps (seal entry points, remove food) but no specific quick-elimination methods.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 627,
+      "completion_tokens": 430,
+      "total_tokens": 1057,
+      "cost": 0.00030146,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030146,
+        "upstream_inference_prompt_cost": 0.00013806,
+        "upstream_inference_completions_cost": 0.0001634
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 19.285676300001796
+}

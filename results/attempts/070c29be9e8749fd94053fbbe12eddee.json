@@ -1,0 +1,51 @@
+{
+  "attempt_id": "070c29be9e8749fd94053fbbe12eddee",
+  "started_utc": "2026-12-07T11:48:21.798468+00:00",
+  "raw_response": {
+    "id": "gen-1796644101-cD8E66ShVrXMbz3517jQ",
+    "object": "chat.completion",
+    "created": 1796644101,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Global egalitarianism refers to the idea that all individuals should have equal rights and opportunities regardless of their background, location, or culture.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 discusses global egalitarianism as a conception of global justice involving equality of resources and opportunities.\"\n    },\n    {\n      \"text\": \"Achieving global egalitarianism is challenging due to difficulties in measuring resources and opportunities across different cultures.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states we cannot measure resources or opportunities neutrally between cultures.\"\n    },\n    {\n      \"text\": \"The passages hint that there may be different types of egalitarianism, such as instrumental and non-instrumental.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 defines instrumental and non-instrumental egalitarianism.\"\n    },\n    {\n      \"text\": \"The passages do not provide further explanation or clarification of different types of egalitarianism.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 only defines the types; it does not elaborate further.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 642,
+      "completion_tokens": 250,
+      "total_tokens": 892,
+      "cost": 0.00024528,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00024528,
+        "upstream_inference_prompt_cost": 0.00015028,
+        "upstream_inference_completions_cost": 9.5e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 16.413075499993283
+}

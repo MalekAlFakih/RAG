@@ -1,0 +1,51 @@
+{
+  "attempt_id": "bbea145f60704445af6403a9c9fa1875",
+  "started_utc": "2026-12-07T12:06:48.942662+00:00",
+  "raw_response": {
+    "id": "gen-1796645208-OT6vVFPXeUo45QQql2xG",
+    "object": "chat.completion",
+    "created": 1796645208,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Hugging reduces stress and anxiety.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 1 mentions hugs make you feel good and have physiological benefits, but does not explicitly state they reduce stress and anxiety.\"\n    },\n    {\n      \"text\": \"Hugging releases oxytocin, which can lower blood pressure and heart rate, and reduce stress and anxiety.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 1 does not mention oxytocin, blood pressure, or heart rate.\"\n    },\n    {\n      \"text\": \"Hugging improves mood and well-being.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states hugs make you feel good and affect the entire body positively.\"\n    },\n    {\n      \"text\": \"Hugs can boost feelings of happiness and social connection, leading to improved overall mood and well-being.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 1 does not mention happiness, social connection, or improved overall mood and well-being.\"\n    },\n    {\n      \"text\": \"Hugging enhances empathy and listening skills.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 2 discusses empathy and listening skills leading to psychological hugs, not hugging enhancing these skills.\"\n    },\n    {\n      \"text\": \"Physical touch, such as hugging, can increase empathy and improve listening skills, leading to better relationships and emotional intimacy.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 2 does not state that physical touch or hugging increases empathy or improves listening skills.\"\n    },\n    {\n      \"text\": \"Hugging soothes existential fears.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states hugs reduce worry of mortality and soothe existential fears.\"\n    },\n    {\n      \"text\": \"Hugging can help alleviate fears of mortality and provide a sense of comfort and security.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says hugs reduce worry of mortality and soothe existential fears, implying comfort and security.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 654,
+      "completion_tokens": 456,
+      "total_tokens": 1110,
+      "cost": 0.00032668,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00032668,
+        "upstream_inference_prompt_cost": 0.0001534,
+        "upstream_inference_completions_cost": 0.00017328
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 18.672673799999757
+}

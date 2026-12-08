@@ -1,0 +1,51 @@
+{
+  "attempt_id": "69a0df021b8d4adb86943af6c6de2854",
+  "started_utc": "2026-12-07T11:55:35.683542+00:00",
+  "raw_response": {
+    "id": "gen-1796644535-1y3zKtLYbANGj1YoRI1d",
+    "object": "chat.completion",
+    "created": 1796644535,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Crab traps are large square structures made of wire or flat metal mesh.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states crab pots are large metal cages made of wire or flat metal mesh.\"\n    },\n    {\n      \"text\": \"Crab traps have two ends that angle into the trap from the sides and bottom, leading to a narrow slit about 2 feet into the pot.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 describes two ends with lead-ins angling to a narrow slit about 2 feet into the pot.\"\n    },\n    {\n      \"text\": \"This slit is the only entrance into the trap.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 explicitly says this slit is the only entrance.\"\n    },\n    {\n      \"text\": \"Crabs are attracted to bait inside the pot and must crawl up the leads to reach it.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions crabs crawl up the leads to get to a free meal (bait).\"\n    },\n    {\n      \"text\": \"Once crabs enter, they cannot escape due to the narrow opening.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states traps are designed to allow crabs in but not let them out.\"\n    },\n    {\n      \"text\": \"The pot is designed to allow crabs in but not let them out, making it an effective tool for catching crabs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 directly says traps are designed to allow crabs in but not out.\"\n    },\n    {\n      \"text\": \"Crab traps work by using a system of nets inside a large metal cage with a narrow entrance that allows crabs to enter but not exit.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 describes a system of nets inside a large metal cage with a narrow entrance.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 822,
+      "completion_tokens": 433,
+      "total_tokens": 1255,
+      "cost": 0.00036162,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00036162,
+        "upstream_inference_prompt_cost": 0.00019708,
+        "upstream_inference_completions_cost": 0.00016454
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 18.131062200001907
+}

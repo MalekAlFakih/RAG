@@ -1,0 +1,51 @@
+{
+  "attempt_id": "8ea6788a509c4e0b8b573a3e433422aa",
+  "started_utc": "2026-12-07T12:08:14.125533+00:00",
+  "raw_response": {
+    "id": "gen-1796645294-0DKlGB0nN9d0UAwcJSo0",
+    "object": "chat.completion",
+    "created": 1796645294,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer correctly states that adverb clauses modify verbs/adjectives/adverbs and are introduced by subordinate conjunctions, while adjective clauses modify nouns/pronouns and are introduced by relative pronouns or subordinate conjunctions, all supported by the evidence.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 593,
+      "completion_tokens": 62,
+      "total_tokens": 655,
+      "cost": 0.00016942,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00016942,
+        "upstream_inference_prompt_cost": 0.00014586,
+        "upstream_inference_completions_cost": 2.356e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 11.2739401999861
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "d5cc4344e93d415a88fb7d8163ecbe30",
+  "started_utc": "2026-12-07T11:59:31.774897+00:00",
+  "raw_response": {
+    "id": "gen-1796644771-24CsABXUOlZvflduLSuC",
+    "object": "chat.completion",
+    "created": 1796644771,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The cost to replace sewer lines in Michigan can vary greatly depending on the extent of the damage and the specific circumstances of the job.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states cost depends on extent of damage, location, and accessibility.\"\n    },\n    {\n      \"text\": \"A pipe camera inspection, which is necessary to determine the extent of the damage, can cost between $250 to $500.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says pipe camera inspection costs $250 to $500.\"\n    },\n    {\n      \"text\": \"The repair of the sewer line can cost from $50 per foot to double the price or more, based on the location and accessibility of the pipe.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states sewer line repair costs $50 per foot to double or more based on location/accessibility.\"\n    },\n    {\n      \"text\": \"If the entire sewer line needs to be replaced, it could cost from $3,000 to around $12,000.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says entire sewer line replacement costs $3,000 to around $12,000.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 669,
+      "completion_tokens": 272,
+      "total_tokens": 941,
+      "cost": 0.00026066,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00026066,
+        "upstream_inference_prompt_cost": 0.0001573,
+        "upstream_inference_completions_cost": 0.00010336
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 9.97001970000565
+}

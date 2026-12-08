@@ -1,0 +1,51 @@
+{
+  "attempt_id": "adb1f58aba66474ca322f953811f334b",
+  "started_utc": "2026-12-07T11:51:16.267983+00:00",
+  "raw_response": {
+    "id": "gen-1796644276-ssxkUVRnob3vplPLUxvI",
+    "object": "chat.completion",
+    "created": 1796644276,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"All three suggested methods (attaching bird netting to eaves, installing netting over light fixtures, and mounting a plastic hawk) are directly supported by the provided evidence passages.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 688,
+      "completion_tokens": 51,
+      "total_tokens": 739,
+      "cost": 0.00018994,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00018994,
+        "upstream_inference_prompt_cost": 0.00017056,
+        "upstream_inference_completions_cost": 1.938e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 11.528069199994206
+}

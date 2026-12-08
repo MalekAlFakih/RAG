@@ -1,0 +1,51 @@
+{
+  "attempt_id": "8303586a228441fea95f0727c52ebb8d",
+  "started_utc": "2026-12-07T11:57:40.426389+00:00",
+  "raw_response": {
+    "id": "gen-1796644681-RR2S9Qi1qQMFsrQOJXU2",
+    "object": "chat.completion",
+    "created": 1796644681,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"Preheat an outdoor grill for medium heat, and lightly oil the grate.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states: 'Preheat an outdoor grill for medium heat, and lightly oil the grate.'\"\n        },\n        {\n            \"text\": \"In a bowl, mix together seasoned salt, black pepper, garlic powder, onion powder, paprika, Worcestershire sauce, and smoke flavoring until thoroughly combined.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states: 'mix together the seasoned salt, black pepper, garlic powder, onion powder, paprika, Worcestershire sauce, and smoke flavoring until thoroughly combined.'\"\n        },\n        {\n            \"text\": \"Rinse pork chops, and sprinkle the wet chops on both sides with the spice mixture.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states: 'Rinse pork chops, and sprinkle the wet chops on both sides with the spice mixture.'\"\n        },\n        {\n            \"text\": \"For Oven-Fried Pork Chops, use stuffing mix for the breading.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 states: 'The secret ingredient in this top-rated recipe is stuffing mix for the breading!'\"\n        },\n        {\n            \"text\": \"The pork chops come out tender and juicy.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 states: 'The pork chops come out tender and juicy.'\"\n        },\n        {\n            \"text\": \"This recipe takes 30 minutes to prepare and 10 minutes to prep.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 states: 'these tasty chops are ready in just 30 minutes. It takes just 10 minutes to prep.'\"\n        },\n        {\n            \"text\": \"To grill pork chops over indirect heat, rinse the chops and sprinkle the wet chops on both sides with the spice mixture.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 states: 'Rinse pork chops, and sprinkle the wet chops on both sides with the spice mixture.'\"\n        },\n        {\n            \"text\": \"Massage the spice rub into the meat for 10 minutes before grilling.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 states: 'With your hands, massage the spice rub into the meat; allow to stand for 10 minutes.'\"\n        },\n        {\n            \"text\": \"Grill the chops until no longer pink inside, about 12 minutes per side.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 states: 'Grill the chops over indirect heat until no longer pink inside, about 12 minutes per side.'\"\n        },\n        {\n            \"text\": \"Therefore, to grill pork chops according to Allrecipes.com, you should preheat the grill, season the pork chops with a spice mixture, and grill them over indirect heat until they are cooked through.\",\n            \"supported\": true,\n            \"explanation\": \"This is a summary of supported claims from passages 1 and 3.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 734,
+      "completion_tokens": 684,
+      "total_tokens": 1418,
+      "cost": 0.0004258,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004258,
+        "upstream_inference_prompt_cost": 0.00016588,
+        "upstream_inference_completions_cost": 0.00025992
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 50.04369340001722
+}

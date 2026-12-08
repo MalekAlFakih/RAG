@@ -1,0 +1,51 @@
+{
+  "attempt_id": "9fa4e9caa4014310ad83dbcfa73a6daf",
+  "started_utc": "2026-12-07T11:48:24.439066+00:00",
+  "raw_response": {
+    "id": "gen-1796644104-l9bYiIlgbkdeGzeUktlH",
+    "object": "chat.completion",
+    "created": 1796644104,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To create an employee schedule, start by making a list of all employees and their duties.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'Make a list of all your employees and the duties they can perform.'\"\n    },\n    {\n      \"text\": \"Then, create a chart of the work days and the hours for each day.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'Make a chart of the work days and the hours for each day.'\"\n    },\n    {\n      \"text\": \"Print out copies of the schedule for employees or send them via email.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Print out copies for employees or send schedules to employee email accounts.'\"\n    },\n    {\n      \"text\": \"If you need to make any changes, keep a master schedule and update it as needed.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Keep a master schedule for to make any changes.'\"\n    },\n    {\n      \"text\": \"Microsoft Excel is a useful tool for creating schedules for multiple employees.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Microsoft Excel allows you to create a work schedule for multiple employees.'\"\n    },\n    {\n      \"text\": \"Microsoft Excel can be used as your business grows.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'so you can continue to use the schedule template as your business grows.'\"\n    },\n    {\n      \"text\": \"There may be other work laws that you need to follow, such as paying overtime if you schedule an employee more than 40 hours per week.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'you have to pay overtime if you schedule an employee more than 40 hours per week. There may be other laws that you have to follow.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 600,
+      "completion_tokens": 445,
+      "total_tokens": 1045,
+      "cost": 0.00030846,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030846,
+        "upstream_inference_prompt_cost": 0.00013936,
+        "upstream_inference_completions_cost": 0.0001691
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 14.9068918999983
+}

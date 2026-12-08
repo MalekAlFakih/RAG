@@ -1,0 +1,51 @@
+{
+  "attempt_id": "ddedef6bbd42497d8e758e22d4d23599",
+  "started_utc": "2026-12-07T12:06:19.391739+00:00",
+  "raw_response": {
+    "id": "gen-1796645179-J1lx9Qd9GzDsbPvkKQw6",
+    "object": "chat.completion",
+    "created": 1796645179,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"India's education system has been more focused on increasing access to education and improving infrastructure.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states India's early focus was getting children into school, looking at resources, facilities, setting up schools, training teachers.\"\n    },\n    {\n      \"text\": \"Vietnam's education system has been relatively equitable, providing the same opportunities for all students regardless of their background.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says Vietnam's system is relatively equitable, so poorer children get the same deal as those better-off.\"\n    },\n    {\n      \"text\": \"Vietnam was colonized by France.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions Vietnam's independence from France; passage 3 says France lost Indochina (Vietnam).\"\n    },\n    {\n      \"text\": \"India was colonized by the United Kingdom.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states the United Kingdom lost India in 1947.\"\n    },\n    {\n      \"text\": \"Both countries gained independence from their colonial rulers in the mid-20th century.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 indicates India lost in 1947 and Vietnam (Indochina) lost shortly after WWII in 1945.\"\n    },\n    {\n      \"text\": \"India is a diverse country with a majority of Hindus.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions Hindus in India but does not state they are a majority or that India is diverse.\"\n    },\n    {\n      \"text\": \"Vietnam has a majority of Buddhists.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence in passages mentions religion in Vietnam or a Buddhist majority.\"\n    },\n    {\n      \"text\": \"Vietnam has been ruled by the Communist Party since 1976.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence mentions the Communist Party or rule since 1976.\"\n    },\n    {\n      \"text\": \"India has been a democracy since its independence in 1947.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence mentions India's political system or democracy.\"\n    },\n    {\n      \"text\": \"Vietnam has been rapidly industrializing and has a more planned economy.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence discusses Vietnam's industrialization or planned economy.\"\n    },\n    {\n      \"text\": \"India has a more mixed economy with a growing service sector.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence discusses India's economy type or service sector.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 827,
+      "completion_tokens": 588,
+      "total_tokens": 1415,
+      "cost": 0.00042182,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00042182,
+        "upstream_inference_prompt_cost": 0.00019838,
+        "upstream_inference_completions_cost": 0.00022344
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 27.023006200004602
+}

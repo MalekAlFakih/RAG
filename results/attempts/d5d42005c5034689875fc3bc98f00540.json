@@ -1,0 +1,51 @@
+{
+  "attempt_id": "d5d42005c5034689875fc3bc98f00540",
+  "started_utc": "2026-12-07T11:53:32.889247+00:00",
+  "raw_response": {
+    "id": "gen-1796644412-07bPI9Z3HScxrTVkiWQU",
+    "object": "chat.completion",
+    "created": 1796644412,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"Rocks refer to something solid, large, and grounded, often part of the earth's crust.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 says rock refers to something solid, large, grounded. Passage 2 says a rock is the hard material of the earth's crust.\"\n        },\n        {\n            \"text\": \"Rocks are sometimes exposed on the surface or underlying the soil.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 states a rock is normally exposed on the surface or sometimes underlying the soil.\"\n        },\n        {\n            \"text\": \"Rocks are made up of smaller stones.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 says rocks are made of smaller stones.\"\n        },\n        {\n            \"text\": \"A stone is typically a small piece or pebble that can be carried in the hand.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 states stone is a small piece or pebble that can be carried in the hand.\"\n        },\n        {\n            \"text\": \"Stones are often associated with human use.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 says stone more often implies some sort of human use.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 773,
+      "completion_tokens": 289,
+      "total_tokens": 1062,
+      "cost": 0.00029416,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00029416,
+        "upstream_inference_prompt_cost": 0.00018434,
+        "upstream_inference_completions_cost": 0.00010982
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 7.750336700002663
+}

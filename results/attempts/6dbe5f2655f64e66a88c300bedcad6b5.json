@@ -1,0 +1,51 @@
+{
+  "attempt_id": "6dbe5f2655f64e66a88c300bedcad6b5",
+  "started_utc": "2026-12-07T11:57:35.910727+00:00",
+  "raw_response": {
+    "id": "gen-1796644655-BSvydhcRybThgDSN1H1u",
+    "object": "chat.completion",
+    "created": 1796644655,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"Passage 1 does not provide real-time weather data.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 is a weather forecast page title, not current data.\"\n        },\n        {\n            \"text\": \"Passage 1 does not provide the current temperature in Bucharest.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 only shows a forecast page title, not specific temperature.\"\n        },\n        {\n            \"text\": \"Passage 2 provides a map of UK weather warnings and flood warnings.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 lists UK weather warnings and flood warnings.\"\n        },\n        {\n            \"text\": \"Passage 2 does not provide information on the temperature in Bucharest.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 is about UK weather, not Bucharest temperature.\"\n        },\n        {\n            \"text\": \"Passage 3 provides general information about the climate in Bucharest.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 describes Bucharest's climate and average temperatures.\"\n        },\n        {\n            \"text\": \"Passage 3 includes average monthly weather patterns.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 gives average temperatures for winter and summer.\"\n        },\n        {\n            \"text\": \"Passage 3 does not provide the current temperature.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 only gives climate averages, not current data.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 625,
+      "completion_tokens": 349,
+      "total_tokens": 974,
+      "cost": 0.00027848,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027848,
+        "upstream_inference_prompt_cost": 0.00014586,
+        "upstream_inference_completions_cost": 0.00013262
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 10.12800719999359
+}

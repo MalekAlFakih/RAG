@@ -1,0 +1,51 @@
+{
+  "attempt_id": "8eac119beb0f41f2a1eea8d9b4c7bfa4",
+  "started_utc": "2026-12-07T11:55:35.439809+00:00",
+  "raw_response": {
+    "id": "gen-1796644535-gWYFlKNWZ8U3SlSJqtId",
+    "object": "chat.completion",
+    "created": 1796644535,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer includes 'Prick the bratwurst with a fork' and 'Place the bratwurst in a large pot with onions, butter, and beer', but the evidence does not support combining these steps with the grilling method described; evidence separates boiling with beer/onions from grilling, and pricking is only mentioned in a different context without integration.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 777,
+      "completion_tokens": 92,
+      "total_tokens": 869,
+      "cost": 0.00022866,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00022866,
+        "upstream_inference_prompt_cost": 0.0001937,
+        "upstream_inference_completions_cost": 3.496e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 6.189550299983239
+}

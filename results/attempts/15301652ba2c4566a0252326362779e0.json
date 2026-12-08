@@ -1,0 +1,51 @@
+{
+  "attempt_id": "15301652ba2c4566a0252326362779e0",
+  "started_utc": "2026-12-07T12:07:04.590415+00:00",
+  "raw_response": {
+    "id": "gen-1796645224-2G3s61IIOp3ZfespzK8d",
+    "object": "chat.completion",
+    "created": 1796645224,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To clean tarnished jewelry at home, mix a few drops of mild dish soap with warm water and dip a soft cloth in the solution.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to mix mild dish soap with warm water and dip a soft cloth.\"\n    },\n    {\n      \"text\": \"Rub the jewelry gently.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to rub the jewelry.\"\n    },\n    {\n      \"text\": \"Then rinse it in cool water.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to rinse in cool water.\"\n    },\n    {\n      \"text\": \"And buff it with a cloth until dry.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to buff with a cloth until dry.\"\n    },\n    {\n      \"text\": \"For heavier tarnish, mix a paste of three parts baking soda to one part water.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says for heavier tarnish, mix a paste of three parts baking soda to one part water.\"\n    },\n    {\n      \"text\": \"Apply it with a soft, lint-free cloth.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to apply the cleaner with a soft, lint-free cloth.\"\n    },\n    {\n      \"text\": \"You can also use a saltwater solution by pouring two cups of hot water into a bowl and submerging the jewelry in it.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says pour two cups of hot water into a bowl and submerge the jewelry.\"\n    },\n    {\n      \"text\": \"Let it sit for a while.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 3 does not specify letting it sit for a while.\"\n    },\n    {\n      \"text\": \"Then remove and rinse it with cool water.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 3 does not mention rinsing with cool water.\"\n    },\n    {\n      \"text\": \"Be sure to use a soft-bristle brush or old toothbrush to clean diamonds.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says to clean a diamond with a soft-bristle brush or old toothbrush.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 721,
+      "completion_tokens": 527,
+      "total_tokens": 1248,
+      "cost": 0.00036276,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00036276,
+        "upstream_inference_prompt_cost": 0.0001625,
+        "upstream_inference_completions_cost": 0.00020026
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 20.93906330000027
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "01b4b972f234497384fb963e3baec74c",
+  "started_utc": "2026-12-07T11:46:29.952067+00:00",
+  "raw_response": {
+    "id": "gen-1796643989-kokzlOIhCOJIMsgbldMy",
+    "object": "chat.completion",
+    "created": 1796643989,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"unsupported\": true,\n    \"explanation\": \"The evidence only states that sending and receiving snaps increases the score. It does not mention watching stories as a factor, so the claim that watching stories increases the score is unsupported.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 714,
+      "completion_tokens": 52,
+      "total_tokens": 766,
+      "cost": 0.00019708,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00019708,
+        "upstream_inference_prompt_cost": 0.00017732,
+        "upstream_inference_completions_cost": 1.976e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 2.627751400024863
+}

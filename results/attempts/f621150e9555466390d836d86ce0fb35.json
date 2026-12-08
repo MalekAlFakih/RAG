@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f621150e9555466390d836d86ce0fb35",
+  "started_utc": "2026-12-07T11:53:37.200998+00:00",
+  "raw_response": {
+    "id": "gen-1796644417-omDZPrPYVCN1kZDkoYP8",
+    "object": "chat.completion",
+    "created": 1796644417,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer incorrectly uses Passage 2's carpet installation cost ($3.74-$4.83/sq ft) and Passage 3's ground-level deck cost ($30/sq ft) as relevant estimates for a second-floor addition, which the evidence does not support. Only Passage 1 provides relevant cost data for a second-floor addition.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 907,
+      "completion_tokens": 82,
+      "total_tokens": 989,
+      "cost": 0.00025866,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025866,
+        "upstream_inference_prompt_cost": 0.0002275,
+        "upstream_inference_completions_cost": 3.116e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.689777299994603
+}

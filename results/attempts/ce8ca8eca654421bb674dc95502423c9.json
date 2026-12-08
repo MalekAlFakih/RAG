@@ -1,0 +1,51 @@
+{
+  "attempt_id": "ce8ca8eca654421bb674dc95502423c9",
+  "started_utc": "2026-12-07T11:53:52.772695+00:00",
+  "raw_response": {
+    "id": "gen-1796644432-58F32DJ1nzGFFuAKmkQr",
+    "object": "chat.completion",
+    "created": 1796644432,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Necrotizing fasciitis is primarily caused by bacteria\",\n      \"supported\": true,\n      \"explanation\": \"All passages state the condition is caused by bacteria.\"\n    },\n    {\n      \"text\": \"specifically group A beta-hemolytic streptococci (Streptococcus pyogenes)\",\n      \"supported\": true,\n      \"explanation\": \"Passages 1 and 2 explicitly name group A Streptococcus as a common cause.\"\n    },\n    {\n      \"text\": \"Other types of bacteria, such as staphylococcus, have also been associated with the disease\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions staphylococcus and others are associated.\"\n    },\n    {\n      \"text\": \"In some cases, prior trauma like cuts, scrapes, insect bites, burns, or surgical incisions can serve as a source of infection\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 lists these traumas as potential sources of infection.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 777,
+      "completion_tokens": 233,
+      "total_tokens": 1010,
+      "cost": 0.00027392,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027392,
+        "upstream_inference_prompt_cost": 0.00018538,
+        "upstream_inference_completions_cost": 8.854e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 8.755059799994342
+}

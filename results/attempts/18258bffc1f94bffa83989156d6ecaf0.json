@@ -1,0 +1,51 @@
+{
+  "attempt_id": "18258bffc1f94bffa83989156d6ecaf0",
+  "started_utc": "2026-12-07T11:51:47.468964+00:00",
+  "raw_response": {
+    "id": "gen-1796644307-OPmrR1gsUe5Vy9ceT8UY",
+    "object": "chat.completion",
+    "created": 1796644307,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Hiking as a hobby provides numerous benefits for both physical and mental health.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states hiking has benefits for body and mind.\"\n    },\n    {\n      \"text\": \"Hiking is an inexpensive and accessible form of exercise.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says hiking is inexpensive and easy to start.\"\n    },\n    {\n      \"text\": \"Hiking can improve cardiovascular fitness.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states hiking is a cardiovascular activity that increases overall fitness.\"\n    },\n    {\n      \"text\": \"Hiking can reduce the risk of heart disease.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says hiking reduces chances of heart disease.\"\n    },\n    {\n      \"text\": \"Being outside in nature has been shown to decrease stress and anxiety levels.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says hiking combats symptoms of stress and anxiety.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 547,
+      "completion_tokens": 246,
+      "total_tokens": 793,
+      "cost": 0.00021906,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021906,
+        "upstream_inference_prompt_cost": 0.00012558,
+        "upstream_inference_completions_cost": 9.348e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 11.202045400015777
+}

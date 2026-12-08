@@ -1,0 +1,51 @@
+{
+  "attempt_id": "c2e624bebc0c40738782bea593c2945b",
+  "started_utc": "2026-12-07T11:50:17.525738+00:00",
+  "raw_response": {
+    "id": "gen-1796644217-Si91Xi6BdZBra1sHfM1C",
+    "object": "chat.completion",
+    "created": 1796644217,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"All factual assertions in the answer are directly supported by the provided evidence passages regarding chemical derivation, release duration, dosing frequency, and side effects.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 772,
+      "completion_tokens": 44,
+      "total_tokens": 816,
+      "cost": 0.00020912,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020912,
+        "upstream_inference_prompt_cost": 0.0001924,
+        "upstream_inference_completions_cost": 1.672e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 4.1179750000010245
+}

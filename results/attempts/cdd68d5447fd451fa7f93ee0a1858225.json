@@ -1,0 +1,51 @@
+{
+  "attempt_id": "cdd68d5447fd451fa7f93ee0a1858225",
+  "started_utc": "2026-12-07T12:08:11.551636+00:00",
+  "raw_response": {
+    "id": "gen-1796645291-lHSJfdcsy8Vjq0vW8axX",
+    "object": "chat.completion",
+    "created": 1796645291,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Safety pins in a first aid box are used for immobilizing an injured arm.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states a safety pin can immobilize an arm by pinning a shirt cuff to the chest.\"\n    },\n    {\n      \"text\": \"Safety pins in a first aid box are used for securing a bandana over a bleeding wound.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says safety pins can secure a bandana over a wounded and bleeding arm or leg.\"\n    },\n    {\n      \"text\": \"Safety pins in a first aid box are used for helping to keep a severe wound closed.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions they can help keep a severe wound closed in place of stitches.\"\n    },\n    {\n      \"text\": \"Safety pins in a first aid box are used to remove splinters in the wilderness.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states the author has removed splinters in the wilderness using a safety pin.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 734,
+      "completion_tokens": 252,
+      "total_tokens": 986,
+      "cost": 0.00026996,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00026996,
+        "upstream_inference_prompt_cost": 0.0001742,
+        "upstream_inference_completions_cost": 9.576e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 16.658212100010132
+}

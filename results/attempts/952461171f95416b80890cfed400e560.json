@@ -1,0 +1,51 @@
+{
+  "attempt_id": "952461171f95416b80890cfed400e560",
+  "started_utc": "2026-12-07T11:50:28.469178+00:00",
+  "raw_response": {
+    "id": "gen-1796644228-LNAOPzcZn6sqXBs70ucx",
+    "object": "chat.completion",
+    "created": 1796644228,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"When you breathe in, or inhale, the intercostal muscles contract and expand the ribcage.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'the intercostal muscles contract, expanding the ribcage.'\"\n    },\n    {\n      \"text\": \"When you breathe in, the diaphragm contracts and pulls downward to increase the volume of the chest.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'the diaphragm contracts, pulling downwards to increase the volume of the chest.'\"\n    },\n    {\n      \"text\": \"This lowers the pressure inside the chest and allows air to be sucked into the lungs through the windpipe.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'pressure inside the chest is lowered and air is sucked into the lungs.'\"\n    },\n    {\n      \"text\": \"When you breathe out, or exhale, the diaphragm relaxes and moves upward into the chest cavity.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'your diaphragm relaxes and moves upward into the chest cavity.'\"\n    },\n    {\n      \"text\": \"When you breathe out, the intercostal muscles also relax.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'The intercostal muscles between the ribs also relax.'\"\n    },\n    {\n      \"text\": \"This reduces the space in the chest cavity and forces out air that is rich in carbon dioxide out of your lungs and windpipe, and then out of your nose or mouth.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'to reduce the space in the chest cavity... air rich in carbon dioxide is forced out of your lungs and windpipe, and then out of your nose or mouth.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 632,
+      "completion_tokens": 419,
+      "total_tokens": 1051,
+      "cost": 0.0003069,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003069,
+        "upstream_inference_prompt_cost": 0.00014768,
+        "upstream_inference_completions_cost": 0.00015922
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 30.699159299983876
+}

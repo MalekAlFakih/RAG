@@ -1,0 +1,51 @@
+{
+  "attempt_id": "8fd0392eb34f47c3bde03e130b8eed21",
+  "started_utc": "2026-12-07T11:55:47.784287+00:00",
+  "raw_response": {
+    "id": "gen-1796644547-WcHNcFPiX5uPIx5EIIJM",
+    "object": "chat.completion",
+    "created": 1796644547,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Salary exchange refers to an arrangement where an employee agrees to give up a portion of their salary or bonus in exchange for their employer making a pension contribution.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states employee gives up salary/bonus for employer pension payment.\"\n    },\n    {\n      \"text\": \"This allows both parties to save money.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says it could allow both employers and employees to save.\"\n    },\n    {\n      \"text\": \"The employer pays lower National Insurance Contributions (NICs) on the reduced salary.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says employers pay lower NICs due to reduced salary.\"\n    },\n    {\n      \"text\": \"The employee receives a pension contribution.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says employee gets pension payment from employer.\"\n    },\n    {\n      \"text\": \"The calculator in passage 1 suggests this can be a way to set up pension payments that can allow both employers and employees to make a saving.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions calculator and that it allows savings.\"\n    },\n    {\n      \"text\": \"Passage 3 provides specific details about how salary exchange works for members of certain pension schemes, including the University Superannuation Scheme (USS), the Universities Superannuation Scheme (USPAS), and the Scottish Universities Superannuation Scheme (SGSS).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 discusses salary exchange for USS, USPAS, SGSS.\"\n    },\n    {\n      \"text\": \"For members of USS, the regular contribution with effect from 1 October 2011 will be 7.5% of your pay.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states USS contribution is 7.5% from 1 Oct 2011.\"\n    },\n    {\n      \"text\": \"For members of USPAS, the regular contribution with effect from 1 August 2011 is 9%.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states USPAS contribution is 9% from 1 Aug 2011.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 816,
+      "completion_tokens": 507,
+      "total_tokens": 1323,
+      "cost": 0.00038818,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00038818,
+        "upstream_inference_prompt_cost": 0.00019552,
+        "upstream_inference_completions_cost": 0.00019266
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.33746670000255
+}

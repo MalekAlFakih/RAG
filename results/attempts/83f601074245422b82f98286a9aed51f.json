@@ -1,0 +1,51 @@
+{
+  "attempt_id": "83f601074245422b82f98286a9aed51f",
+  "started_utc": "2026-12-07T12:08:02.608837+00:00",
+  "raw_response": {
+    "id": "gen-1796645282-2x5VShBy0y097BJH1dne",
+    "object": "chat.completion",
+    "created": 1796645282,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Open the Settings app.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 2 Step 1 says to open Settings app.\"\n    },\n    {\n      \"text\": \"You can open Settings by opening the Start menu and clicking the Settings icon.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 2 Step 1 says open Start menu and click Settings icon.\"\n    },\n    {\n      \"text\": \"You can open Settings by using the Windows + I keyboard shortcut.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 2 Step 1 says use Windows + I keyboard shortcut.\"\n    },\n    {\n      \"text\": \"Click the first option titled System (display, notifications, apps, power).\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 2 Step 2 says click first option titled System (display, notifications, apps, power).\"\n    },\n    {\n      \"text\": \"In the left-pane, click Default apps.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 2 Step 3 says in left-pane click Default apps.\"\n    },\n    {\n      \"text\": \"On the right-side, scroll down to see the Web browser section.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 2 Step 4 says on right-side scroll down to see Web browser section.\"\n    },\n    {\n      \"text\": \"Click on the current browser entry to reveal Choose an app.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 2 Step 5 says click on browser entry to reveal Choose an app.\"\n    },\n    {\n      \"text\": \"Click the browser you want to set as default.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 2 Step 5 says click Google Chrome to set as default.\"\n    },\n    {\n      \"text\": \"These steps are applicable to any browser you want to set as default, including Google Chrome or Mozilla Firefox.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence only shows steps for Chrome; Firefox steps are different.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 736,
+      "completion_tokens": 471,
+      "total_tokens": 1207,
+      "cost": 0.0003537,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003537,
+        "upstream_inference_prompt_cost": 0.00017472,
+        "upstream_inference_completions_cost": 0.00017898
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.863040500000352
+}

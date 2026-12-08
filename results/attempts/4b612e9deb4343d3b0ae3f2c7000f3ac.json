@@ -1,0 +1,51 @@
+{
+  "attempt_id": "4b612e9deb4343d3b0ae3f2c7000f3ac",
+  "started_utc": "2026-12-07T11:47:27.488762+00:00",
+  "raw_response": {
+    "id": "gen-1796644047-d8VTwuCro0VK5HYN8Ov8",
+    "object": "chat.completion",
+    "created": 1796644047,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer states normal PSA levels range between 4.0 ng/ml and 10.0 ng/ml, but the evidence says levels in that range 'may indicate' conditions, not that they are normal. The evidence does not define a normal range.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 735,
+      "completion_tokens": 67,
+      "total_tokens": 802,
+      "cost": 0.00020824,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020824,
+        "upstream_inference_prompt_cost": 0.00018278,
+        "upstream_inference_completions_cost": 2.546e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 8.895603599987226
+}

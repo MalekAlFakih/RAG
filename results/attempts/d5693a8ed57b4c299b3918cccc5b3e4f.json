@@ -1,0 +1,51 @@
+{
+  "attempt_id": "d5693a8ed57b4c299b3918cccc5b3e4f",
+  "started_utc": "2026-12-07T11:46:18.081585+00:00",
+  "raw_response": {
+    "id": "gen-1796643978-ZBhDzfSRA9Hqy9nuVTgz",
+    "object": "chat.completion",
+    "created": 1796643978,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"Place a clean glass slide on a flat surface.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence passage 3 states: 'Place clean glass slide on a flat surface.'\"\n        },\n        {\n            \"text\": \"Add one small drop of blood to one end of the slide.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence passage 3 states: 'Add one small drop of blood to one end.'\"\n        },\n        {\n            \"text\": \"Take another clean slide and hold it at an angle of about 45 degrees.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence passage 3 states: 'Take another clean slide, and holding at an angle of about 45 deg'\"\n        },\n        {\n            \"text\": \"Touch the blood with one end of the slide so that it runs along the edge of the slide by capillary action.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence passage 3 states: 'touch the blood with one end of the slide so the blood runs along the edge of the slide by capillary action.'\"\n        },\n        {\n            \"text\": \"Push the second slide carefully along the length of the first slide to produce a thin smear of blood.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence passage 3 states: 'Push carefully along the length of the first slide to produce a thin smear of blood.'\"\n        },\n        {\n            \"text\": \"Repeat step 4 to make two smears.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence passage 3 states: 'Make 2 smears', which logically implies repeating the smearing step.\"\n        },\n        {\n            \"text\": \"Allow the smears to air dry.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence passage 3 states: 'allow to air dry'\"\n        },\n        {\n            \"text\": \"Label the slides clearly.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence passage 3 states: 'and label clearly.'\"\n        },\n        {\n            \"text\": \"Once dried, place the slides in the provided slide transport containers.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence passage 3 states: 'Once dried place in the provided slide transport containers.'\"\n        },\n        {\n            \"text\": \"It is important to sterilize the needle used to obtain the blood sample by heating it with a flame before using it.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence passage 1 states: 'First sterilize the needle with a flame.'\"\n        },\n        {\n            \"text\": \"It is essential to wear rubber gloves when handling blood to avoid coming into contact with potentially infectious materials.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence passage 2 states: 'If it is unavoidable, one should wear rubber gloves.'\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 724,
+      "completion_tokens": 626,
+      "total_tokens": 1350,
+      "cost": 0.00040948,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00040948,
+        "upstream_inference_prompt_cost": 0.0001716,
+        "upstream_inference_completions_cost": 0.00023788
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 24.8268337000045
+}

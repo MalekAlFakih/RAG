@@ -1,0 +1,51 @@
+{
+  "attempt_id": "522bcf11a6a54f4fbac333e94563caf6",
+  "started_utc": "2026-12-07T11:56:10.317805+00:00",
+  "raw_response": {
+    "id": "gen-1796644570-l8S5PvFSVd4hlEkgm294",
+    "object": "chat.completion",
+    "created": 1796644570,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer lists Group A streptococci, other bacteria, and trauma as causes, all of which are directly supported by the evidence passages.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 794,
+      "completion_tokens": 43,
+      "total_tokens": 837,
+      "cost": 0.00021446,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021446,
+        "upstream_inference_prompt_cost": 0.00019812,
+        "upstream_inference_completions_cost": 1.634e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 2.942000199982431
+}

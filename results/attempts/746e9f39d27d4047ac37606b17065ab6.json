@@ -1,0 +1,51 @@
+{
+  "attempt_id": "746e9f39d27d4047ac37606b17065ab6",
+  "started_utc": "2026-12-07T12:07:01.736869+00:00",
+  "raw_response": {
+    "id": "gen-1796645221-fbgRviCOSD7mlIFarsZC",
+    "object": "chat.completion",
+    "created": 1796645221,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Red represents the readiness of the people to shed blood during warfare\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states red stands for readiness to shed blood during warfare.\"\n    },\n    {\n      \"text\": \"Blue stands for the patriotism of the people of Tennessee\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says blue stands for the patriotism of the people of Tennessee.\"\n    },\n    {\n      \"text\": \"White symbolizes purity\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 indicates white is a symbol of purity.\"\n    },\n    {\n      \"text\": \"The 3 white stars on the flag represent the 3 disparate forms of land that divide the state (East, Middle, and West)\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says the 3 white stars symbolize the 3 disparate forms of land that divide the state.\"\n    },\n    {\n      \"text\": \"The narrow vertical stripe of blue on the left side of the flag and the thin white line on the inner side are significant symbols with their own meanings\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions these elements but does not state they have specific meanings.\"\n    },\n    {\n      \"text\": \"Without further information about the flag's history or its creator's intent, it is difficult to provide a more detailed explanation of these symbols\",\n      \"supported\": false,\n      \"explanation\": \"This is a meta-assertion about explanation difficulty, not a factual claim from evidence.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 898,
+      "completion_tokens": 353,
+      "total_tokens": 1251,
+      "cost": 0.00035098,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035098,
+        "upstream_inference_prompt_cost": 0.00021684,
+        "upstream_inference_completions_cost": 0.00013414
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 14.142984400008572
+}

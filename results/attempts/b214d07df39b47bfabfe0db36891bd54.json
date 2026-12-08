@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b214d07df39b47bfabfe0db36891bd54",
+  "started_utc": "2026-12-07T12:06:36.625354+00:00",
+  "raw_response": {
+    "id": "gen-1796645196-VRygdKM7yBuLRcDCT2RO",
+    "object": "chat.completion",
+    "created": 1796645196,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Install a recirculating pump: a recirculating pump can rapidly pull hot water from the water heater and send cool water from the hot water lines back to the water heater to be reheated and reused.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states recirculating pumps pull hot water and send cool water back.\"\n    },\n    {\n      \"text\": \"Use a demand-based system: demand systems can be controlled by the push of a button, a timer, or motion sensor.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says demand systems can be controlled by button, timer, or sensor.\"\n    },\n    {\n      \"text\": \"The pump will only run when there is a demand for hot water, rather than constantly running.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 implies demand systems run only when needed.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 669,
+      "completion_tokens": 214,
+      "total_tokens": 883,
+      "cost": 0.00023862,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00023862,
+        "upstream_inference_prompt_cost": 0.0001573,
+        "upstream_inference_completions_cost": 8.132e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 11.402911700017285
+}

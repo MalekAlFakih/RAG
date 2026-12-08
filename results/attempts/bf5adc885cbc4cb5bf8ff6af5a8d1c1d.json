@@ -1,0 +1,51 @@
+{
+  "attempt_id": "bf5adc885cbc4cb5bf8ff6af5a8d1c1d",
+  "started_utc": "2026-12-07T11:51:18.065044+00:00",
+  "raw_response": {
+    "id": "gen-1796644278-vAalZvY3JphaXOtHDtHA",
+    "object": "chat.completion",
+    "created": 1796644278,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To force remove a printer in devices and printers, you need to go to Control Panel.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 Step 2 says 'Then click on Control Panel.'\"\n    },\n    {\n      \"text\": \"Then click on Hardware and Sound.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 Step 3 says 'Then click on Hardware and Sound.'\"\n    },\n    {\n      \"text\": \"Then click on Printers.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 Step 4 says 'Then clicking Printers.'\"\n    },\n    {\n      \"text\": \"Right-click the printer that you want to remove, and click Delete.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 Step 5 says 'Right-click the printer that you want to remove, and then click Delete.'\"\n    },\n    {\n      \"text\": \"If it doesn't delete, right-click it again, click Run as administrator, and then click Delete.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 Step 5 says 'If you can't delete the printer, right-click it again, click Run as administrator, and then click Delete.'\"\n    },\n    {\n      \"text\": \"If your printer is connected to your computer via a USB, disconnect the cable.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'If your printer connects to the computer with a USB cable, disconnect the cable from the printer.'\"\n    },\n    {\n      \"text\": \"Turn the printer on and off again.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'Turn the printer off and on again.'\"\n    },\n    {\n      \"text\": \"Ensure it is in a ready state.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'and make sure that it is in a ready state.'\"\n    },\n    {\n      \"text\": \"If you used Print Manager or Printers folder to remove a printer or printer port, close these applications.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says 'if you use the Print Manager or Printers folder to remove a printer or printer port, then close Print Manager or the Printers folder.'\"\n    },\n    {\n      \"text\": \"Stop and restart the Spooler Service.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says 'stop and restart the Spooler Service.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 604,
+      "completion_tokens": 571,
+      "total_tokens": 1175,
+      "cost": 0.00035738,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035738,
+        "upstream_inference_prompt_cost": 0.0001404,
+        "upstream_inference_completions_cost": 0.00021698
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 38.16328350000549
+}

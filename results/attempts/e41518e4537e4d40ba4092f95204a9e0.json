@@ -1,0 +1,51 @@
+{
+  "attempt_id": "e41518e4537e4d40ba4092f95204a9e0",
+  "started_utc": "2026-12-07T11:59:16.205611+00:00",
+  "raw_response": {
+    "id": "gen-1796644756-07OAjUTgsJ5XF77FqaFL",
+    "object": "chat.completion",
+    "created": 1796644756,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The floor of a tropical rainforest biome is characterized by a fast rate of decay due to the heat and moisture.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 3 state plants and animals rot quickly due to heat and moisture.\"\n    },\n    {\n      \"text\": \"This decay provides rich nutrients for other plants to grow.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 3 state decay offers plenty of rich nutrients for other plants.\"\n    },\n    {\n      \"text\": \"Various types of fruits, nuts, herbs, and mushrooms grow on the rainforest floor.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states herbs and mushrooms grow on the floor, and fruits and nuts grow on plants/trees.\"\n    },\n    {\n      \"text\": \"Vines and ferns grow all over the rainforest, including the floor.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states vines and ferns grow all over the tropical rainforest biome.\"\n    },\n    {\n      \"text\": \"Vines and ferns help to connect the various layers of the biome.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states they help connect the various layers found in the biome.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 682,
+      "completion_tokens": 295,
+      "total_tokens": 977,
+      "cost": 0.00027278,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027278,
+        "upstream_inference_prompt_cost": 0.00016068,
+        "upstream_inference_completions_cost": 0.0001121
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.131807800004026
+}

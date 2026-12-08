@@ -1,0 +1,51 @@
+{
+  "attempt_id": "ddc60e8e5a4942908f0854ec872b1dfc",
+  "started_utc": "2026-12-07T11:51:06.054219+00:00",
+  "raw_response": {
+    "id": "gen-1796644266-Hs6deGbzl3faQFKKuRtu",
+    "object": "chat.completion",
+    "created": 1796644266,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Choose two or three frames of the same wood molding.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Select two or three frames of the same wood molding.'\"\n    },\n    {\n      \"text\": \"If joining two frames, use identical frames.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'For joining two together, use identical frames.'\"\n    },\n    {\n      \"text\": \"If joining three frames, choose either three of the same or one larger frame as the middle frame.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'For joining three together, choose either three of the same or one which is larger to be the middle frame.'\"\n    },\n    {\n      \"text\": \"Lay the frames beside each other to see if you like the effect.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'Lay them beside each other to see if you like the effect.'\"\n    },\n    {\n      \"text\": \"Mark the hinge placement on the connecting sides of the frames.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Put two frames together back to back, and mark the hinge placement.'\"\n    },\n    {\n      \"text\": \"The hinge placement must be the same distance from the bottom edges of each frame to ensure stability.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'The placement must be the same distance from the bottom edges of each frame to ensure that the grouped pictures stand securely on the table top.'\"\n    },\n    {\n      \"text\": \"Attach two small hinges to the connecting sides of the frames.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Attach two small hinges to the connecting sides of the frames.'\"\n    },\n    {\n      \"text\": \"Screw each frame to the backer board, repeat with each frame.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Screw the frame to the backer board. Repeat with each frame.'\"\n    },\n    {\n      \"text\": \"Save time by having the pictures ready in the frames.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Save time by having the pictures all ready in the frames.'\"\n    },\n    {\n      \"text\": \"Hang up the frames and step back to enjoy the results.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'hang it up and step back and enjoy the results.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 850,
+      "completion_tokens": 593,
+      "total_tokens": 1443,
+      "cost": 0.0004297,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004297,
+        "upstream_inference_prompt_cost": 0.00020436,
+        "upstream_inference_completions_cost": 0.00022534
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 22.680437300004996
+}

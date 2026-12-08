@@ -1,0 +1,51 @@
+{
+  "attempt_id": "d928483c4c8b4a50888da8e51b1a54c8",
+  "started_utc": "2026-12-07T11:57:01.711867+00:00",
+  "raw_response": {
+    "id": "gen-1796644621-H9gEDi316XxDQDiNgXnt",
+    "object": "chat.completion",
+    "created": 1796644621,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Snapchat may temporarily lock an account if the user has been using third-party applications to access the app.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states Snapchat may lock an account for using third-party apps.\"\n    },\n    {\n      \"text\": \"These third-party apps can compromise the security of the account and put the user and their friends at risk.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says third-party apps put user and friends at risk.\"\n    },\n    {\n      \"text\": \"Snapchat may send a warning message before locking the account.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence mentions Snapchat usually sends a message before locking.\"\n    },\n    {\n      \"text\": \"If the user continues to use third-party apps, their account may be locked.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence implies continued use after warning can lead to lock.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 788,
+      "completion_tokens": 221,
+      "total_tokens": 1009,
+      "cost": 0.00027222,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027222,
+        "upstream_inference_prompt_cost": 0.00018824,
+        "upstream_inference_completions_cost": 8.398e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 8.922828999988269
+}

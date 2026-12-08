@@ -1,0 +1,51 @@
+{
+  "attempt_id": "3c6faf2253b94a449a8d8bb3839c85ec",
+  "started_utc": "2026-12-07T12:03:50.393125+00:00",
+  "raw_response": {
+    "id": "gen-1796645030-Vqg3tN02K1iQN10OHIjL",
+    "object": "chat.completion",
+    "created": 1796645030,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Your Snapchat account may be temporarily locked due to using third-party apps to access the service.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states Snapchat may lock accounts for using third-party apps.\"\n    },\n    {\n      \"text\": \"Snapchat does not support or condone the use of third-party apps.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says Snapchat cannot guarantee security with third-party apps.\"\n    },\n    {\n      \"text\": \"Third-party apps can pose a security risk to users' accounts.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence mentions third-party apps put users at risk.\"\n    },\n    {\n      \"text\": \"The company has been known to lock out accounts that have been accessed using third-party apps.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states Snapchat may lock accounts for using third-party apps.\"\n    },\n    {\n      \"text\": \"The company may send a message warning users before locking the account.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says they usually send a message before locking.\"\n    },\n    {\n      \"text\": \"To regain access, you may need to uninstall any third-party apps and wait for an official Snapchat app.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence advises uninstalling third-party apps and waiting.\"\n    },\n    {\n      \"text\": \"It's recommended to change your password.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions changing password once, but not as a general recommendation.\"\n    },\n    {\n      \"text\": \"Ensure you're using the latest version of the Snapchat app.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention using the latest version.\"\n    },\n    {\n      \"text\": \"If still having trouble, contact Snapchat support.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention contacting support.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 880,
+      "completion_tokens": 437,
+      "total_tokens": 1317,
+      "cost": 0.00037822,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00037822,
+        "upstream_inference_prompt_cost": 0.00021216,
+        "upstream_inference_completions_cost": 0.00016606
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 19.127327199996216
+}

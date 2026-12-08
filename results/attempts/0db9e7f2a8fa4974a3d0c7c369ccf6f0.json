@@ -1,0 +1,51 @@
+{
+  "attempt_id": "0db9e7f2a8fa4974a3d0c7c369ccf6f0",
+  "started_utc": "2026-12-07T11:49:44.360543+00:00",
+  "raw_response": {
+    "id": "gen-1796644184-EPTdqe6UghjHWV1uGhVj",
+    "object": "chat.completion",
+    "created": 1796644184,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The key difference between tartrate and succinate is that succinate is derived from succinic acid, while tartrate is derived from tartaric acid.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states succinate is from succinic acid and tartrate from tartaric acid.\"\n    },\n    {\n      \"text\": \"Succinate is the long-acting form of metoprolol, which stays in the bloodstream for 24 hours.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 calls succinate long-acting; passage 2 and 3 say it stays in bloodstream 24 hours.\"\n    },\n    {\n      \"text\": \"Tartrate is the shorter-acting form of metoprolol that does not stay in the bloodstream as long.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 calls tartrate shorter-acting; passage 3 says it does not stay in bloodstream as long.\"\n    },\n    {\n      \"text\": \"Tartrate needs to be taken at regular intervals.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states metoprolol tartrate needs to be taken at regular intervals.\"\n    },\n    {\n      \"text\": \"Metoprolol succinate is taken once a day.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says Toprol (succinate) can be taken once a day.\"\n    },\n    {\n      \"text\": \"Metoprolol tartrate is usually taken at least twice a day.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states Lopressor (tartrate) is usually taken at least twice a day.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 817,
+      "completion_tokens": 386,
+      "total_tokens": 1203,
+      "cost": 0.00034246,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00034246,
+        "upstream_inference_prompt_cost": 0.00019578,
+        "upstream_inference_completions_cost": 0.00014668
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.704350899992278
+}

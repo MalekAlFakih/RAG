@@ -1,0 +1,51 @@
+{
+  "attempt_id": "36d679d43add468bbfe8272f6450eb0f",
+  "started_utc": "2026-12-07T11:54:41.639013+00:00",
+  "raw_response": {
+    "id": "gen-1796644481-tXzCXOov5QDSmF17k2cA",
+    "object": "chat.completion",
+    "created": 1796644481,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer's steps and details are directly supported by passage 3, which provides the same URL, field names, and process.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 754,
+      "completion_tokens": 42,
+      "total_tokens": 796,
+      "cost": 0.00020368,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020368,
+        "upstream_inference_prompt_cost": 0.00018772,
+        "upstream_inference_completions_cost": 1.596e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 3.215998600004241
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "4eca1e217e0e4911a8976927f697114d",
+  "started_utc": "2026-12-07T12:02:45.472809+00:00",
+  "raw_response": {
+    "id": "gen-1796644965-ROFEmBvyn8AcEmPSIaRi",
+    "object": "chat.completion",
+    "created": 1796644965,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The education system in Vietnam is relatively equitable, meaning that poorer children have the same opportunities as those who are better off.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'the education system in Vietnam is relatively equitable and this means that poorer children really get the same deal as those who are better-off than they are.'\"\n    },\n    {\n      \"text\": \"The education system in India is not as equitable, with poorer children facing challenges in accessing quality education.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 1 does not mention India's education system equity or challenges for poorer children; it only discusses India in the context of typical trends and early focus on enrollment.\"\n    },\n    {\n      \"text\": \"India was colonized by the British for over two centuries.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not specify the duration of British colonization; it only mentions the UK lost India in 1947.\"\n    },\n    {\n      \"text\": \"Vietnam was colonized by the French for a much shorter period.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not compare colonization durations; it only states France lost Indochina (Vietnam) in 1945.\"\n    },\n    {\n      \"text\": \"India supported Vietnam's independence from France.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 'India supported Vietnam's independence from France.'\"\n    },\n    {\n      \"text\": \"India opposed American involvement in the Vietnam War.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states India 'opposed American involvement in the Vietnam War.'\"\n    },\n    {\n      \"text\": \"India and Vietnam have strong bilateral relations.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 'the Republic of India and the Socialist Republic of Vietnam enjoy strong bilateral relations.'\"\n    },\n    {\n      \"text\": \"Cultural and economic links between India and Vietnam date back to the 2nd century.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 'Cultural and economic links between India and Vietnam date back to 2nd century.'\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 814,
+      "completion_tokens": 490,
+      "total_tokens": 1304,
+      "cost": 0.00037288,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00037288,
+        "upstream_inference_prompt_cost": 0.00018668,
+        "upstream_inference_completions_cost": 0.0001862
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.037427600007504
+}

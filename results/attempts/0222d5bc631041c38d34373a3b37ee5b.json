@@ -1,0 +1,51 @@
+{
+  "attempt_id": "0222d5bc631041c38d34373a3b37ee5b",
+  "started_utc": "2026-12-07T11:53:24.096911+00:00",
+  "raw_response": {
+    "id": "gen-1796644411-0uLTUVGAdxk9l8vE9N7P",
+    "object": "chat.completion",
+    "created": 1796644411,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Having a bowel movement does not result in weight loss.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states weight loss is tied to calories, not bowel movements, and you likely won't notice a difference.\"\n    },\n    {\n      \"text\": \"Weight loss is primarily determined by caloric intake and expenditure.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says caloric intake and expenditure are tied to healthy weight loss.\"\n    },\n    {\n      \"text\": \"Weight loss is not determined by bowel movements.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 explicitly states weight loss is tied to calories, not bowel movements.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 656,
+      "completion_tokens": 171,
+      "total_tokens": 827,
+      "cost": 0.00021058,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021058,
+        "upstream_inference_prompt_cost": 0.0001456,
+        "upstream_inference_completions_cost": 6.498e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.486793199990643
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "210e58fb598a418e9f6c5728794b7220",
+  "started_utc": "2026-12-07T12:02:38.455855+00:00",
+  "raw_response": {
+    "id": "gen-1796644958-s85sCIJKUuKmpal4FNmx",
+    "object": "chat.completion",
+    "created": 1796644958,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 646,
+      "completion_tokens": 15,
+      "total_tokens": 661,
+      "cost": 0.00015702,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00015702,
+        "upstream_inference_prompt_cost": 0.00015132,
+        "upstream_inference_completions_cost": 5.7e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 3.4783195000200067
+}

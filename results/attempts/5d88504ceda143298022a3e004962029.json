@@ -1,0 +1,51 @@
+{
+  "attempt_id": "5d88504ceda143298022a3e004962029",
+  "started_utc": "2026-12-07T11:46:36.347839+00:00",
+  "raw_response": {
+    "id": "gen-1796643996-QvxUXS6cERXPiDrEJoBL",
+    "object": "chat.completion",
+    "created": 1796643996,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To make a hot water heater circulate, one can install a recirculation system.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 describes a hot water circulation pump that circulates water through the water heater.\"\n    },\n    {\n      \"text\": \"The system consists of a pump that pulls hot water from the water heater and simultaneously sends cool water from the hot water lines back to the water heater to be reheated and reused.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states recirculating pumps pull hot water and send cool water back to be reheated.\"\n    },\n    {\n      \"text\": \"This ensures that hot water is always available without having to wait for it to circulate naturally.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says the continuous loop ensures hot water is always available.\"\n    },\n    {\n      \"text\": \"Recirculation systems can be controlled by a button, timer, or motion sensor.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions demand systems can be controlled by a button, timer, or motion sensor.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 585,
+      "completion_tokens": 265,
+      "total_tokens": 850,
+      "cost": 0.00023616,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00023616,
+        "upstream_inference_prompt_cost": 0.00013546,
+        "upstream_inference_completions_cost": 0.0001007
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 12.584603099996457
+}

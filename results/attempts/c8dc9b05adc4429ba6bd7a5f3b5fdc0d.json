@@ -1,0 +1,51 @@
+{
+  "attempt_id": "c8dc9b05adc4429ba6bd7a5f3b5fdc0d",
+  "started_utc": "2026-12-07T12:05:06.357507+00:00",
+  "raw_response": {
+    "id": "gen-1796645106-bWVD3L9AUN4ryvayyAP8",
+    "object": "chat.completion",
+    "created": 1796645106,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Preheat an outdoor grill for medium-high heat.\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 states 'Preheat an outdoor grill for medium-high heat.'\"\n    },\n    {\n      \"text\": \"Lightly oil the grate.\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 says 'lightly oil grate.'\"\n    },\n    {\n      \"text\": \"Combine beer, onions, red pepper flakes, garlic powder, salt, and pepper in a large pot.\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 includes 'Combine the beer and onions... add the red pepper flakes, garlic powder, salt, and pepper.'\"\n    },\n    {\n      \"text\": \"Bring the mixture to a boil.\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 states 'bring to a boil.'\"\n    },\n    {\n      \"text\": \"Submerge the bratwurst in the beer.\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 says 'Submerge the bratwurst in the beer.'\"\n    },\n    {\n      \"text\": \"Simmer for 15 to 20 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 says 'simmer for 15 to 20 minutes.'\"\n    },\n    {\n      \"text\": \"Remove the bratwurst from the pot.\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 states 'Remove the bratwurst from the beer mixture.'\"\n    },\n    {\n      \"text\": \"Reduce the heat to medium and cook the onions in the beer mixture.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence says reduce heat to low for onions, not medium.\"\n    },\n    {\n      \"text\": \"Grill the bratwurst on the preheated grill for 10 to 14 minutes, turning occasionally to brown evenly.\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 states 'Cook bratwurst on preheated grill for 10 to 14 minutes, turning occasionally.'\"\n    },\n    {\n      \"text\": \"Serve the bratwurst with the beer mixture as a topping or side.\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 says 'Serve with the beer mixture as a topping or side.'\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 854,
+      "completion_tokens": 535,
+      "total_tokens": 1389,
+      "cost": 0.0004087,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004087,
+        "upstream_inference_prompt_cost": 0.0002054,
+        "upstream_inference_completions_cost": 0.0002033
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 24.181002199999057
+}

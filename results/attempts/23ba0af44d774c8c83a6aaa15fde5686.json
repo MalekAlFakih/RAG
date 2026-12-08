@@ -1,0 +1,51 @@
+{
+  "attempt_id": "23ba0af44d774c8c83a6aaa15fde5686",
+  "started_utc": "2026-12-07T12:07:21.153741+00:00",
+  "raw_response": {
+    "id": "gen-1796645241-5uHSDAkzwzzwOHjZQl12",
+    "object": "chat.completion",
+    "created": 1796645241,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The name Teresa is of Greek origin.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states Teresa is a Greek baby name.\"\n    },\n    {\n      \"text\": \"The name Teresa means \\\"Reap; from Therasia\\\" or \\\"Harvester\\\".\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 gives Greek meaning \\\"Reap; from Therasia\\\" and Italian meaning \\\"Harvester\\\".\"\n    },\n    {\n      \"text\": \"The name Teresa is also a Spanish and Italian name.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 lists Spanish and Italian meanings, indicating it is used in those languages.\"\n    },\n    {\n      \"text\": \"The name Teresa is associated with two popular saints, Teresa of Avila and Therese of Lisieux.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 Spanish meaning mentions these two saints.\"\n    },\n    {\n      \"text\": \"The name Theresa is a variation of Teresa.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states Teresa is a form of Theresa, implying variation.\"\n    },\n    {\n      \"text\": \"The name Theresa means \\\"Reaper; from Therasia\\\".\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 gives Greek meaning for Theresa as \\\"Reaper; from Therasia\\\".\"\n    },\n    {\n      \"text\": \"The etymology of the name is uncertain.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says Theresa (and thus Teresa) has uncertain etymology.\"\n    },\n    {\n      \"text\": \"It is thought to come from the Greek words \\\"therizein\\\" meaning \\\"to harvest, harvester\\\" or \\\"theros\\\" meaning \\\"summer\\\".\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states it is thought to come from these Greek words.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 819,
+      "completion_tokens": 434,
+      "total_tokens": 1253,
+      "cost": 0.00036122,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00036122,
+        "upstream_inference_prompt_cost": 0.0001963,
+        "upstream_inference_completions_cost": 0.00016492
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 19.283494199975394
+}

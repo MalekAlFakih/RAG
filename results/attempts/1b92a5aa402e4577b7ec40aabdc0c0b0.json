@@ -1,0 +1,51 @@
+{
+  "attempt_id": "1b92a5aa402e4577b7ec40aabdc0c0b0",
+  "started_utc": "2026-12-07T12:06:49.302221+00:00",
+  "raw_response": {
+    "id": "gen-1796645209-IeLObAvGKQWth0iSiT6z",
+    "object": "chat.completion",
+    "created": 1796645209,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"An ad hominem fallacy occurs when someone attacks the character, motive, or other personal attribute of the person making an argument, rather than attacking the argument directly.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 defines ad hominem as an attack on the person making the argument instead of the argument itself.\"\n    },\n    {\n      \"text\": \"This is often done to invalidate their arguments by associating their character with the soundness of their argument.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states abusive ad hominem involves attacking traits to invalidate arguments, equating character with argument soundness.\"\n    },\n    {\n      \"text\": \"On the other hand, the poisoning the well fallacy, which is a type of ad hominem attack, occurs when a person's integrity or intelligence is attacked before the merits of a case can be considered.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 describes poisoning the well as an ad hominem attack on integrity or intelligence before considering case merits.\"\n    },\n    {\n      \"text\": \"It effectively redirects the discussion to the faults of one of the parties.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says it redirects discussion to the faults of one of the parties.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 556,
+      "completion_tokens": 299,
+      "total_tokens": 855,
+      "cost": 0.00024154,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00024154,
+        "upstream_inference_prompt_cost": 0.00012792,
+        "upstream_inference_completions_cost": 0.00011362
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 11.724302499991609
+}

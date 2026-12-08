@@ -1,0 +1,51 @@
+{
+  "attempt_id": "265b746c9c5c43be972b745c77755691",
+  "started_utc": "2026-12-07T11:46:13.125599+00:00",
+  "raw_response": {
+    "id": "gen-1796643973-zIsYvxmWUfy7BeyTwltf",
+    "object": "chat.completion",
+    "created": 1796643973,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims political effects include 'impact of immigration on shaping the nation,' but the evidence only states immigration shaped the nation historically, not as a specific political effect from the given events. The evidence does not support immigration as a political effect in this context.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 528,
+      "completion_tokens": 67,
+      "total_tokens": 595,
+      "cost": 0.00015442,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00015442,
+        "upstream_inference_prompt_cost": 0.00012896,
+        "upstream_inference_completions_cost": 2.546e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 4.9354968999978155
+}

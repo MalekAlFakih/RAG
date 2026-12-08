@@ -1,0 +1,51 @@
+{
+  "attempt_id": "ca0206d03d5d4dc8a48880036d196af7",
+  "started_utc": "2026-12-07T11:55:10.206026+00:00",
+  "raw_response": {
+    "id": "gen-1796644510-uRxpCuFrGyj7MYJGEBKA",
+    "object": "chat.completion",
+    "created": 1796644510,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"All factual assertions in the answer are directly supported by the provided evidence passages.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 746,
+      "completion_tokens": 31,
+      "total_tokens": 777,
+      "cost": 0.00019742,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00019742,
+        "upstream_inference_prompt_cost": 0.00018564,
+        "upstream_inference_completions_cost": 1.178e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 2.878710300021339
+}

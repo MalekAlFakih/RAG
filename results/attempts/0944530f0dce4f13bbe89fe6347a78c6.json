@@ -1,0 +1,51 @@
+{
+  "attempt_id": "0944530f0dce4f13bbe89fe6347a78c6",
+  "started_utc": "2026-12-07T11:58:30.484623+00:00",
+  "raw_response": {
+    "id": "gen-1796644710-EkJkZD9h81xuJV63AbnO",
+    "object": "chat.completion",
+    "created": 1796644710,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Attach bird netting to the eaves around the perimeter of your porch using a staple gun.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1:4 says to attach bird netting to the eves with a staple gun.\"\n    },\n    {\n      \"text\": \"This will prevent birds from reaching those spaces they often choose to build their nests.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1:4 states the netting keeps birds from reaching nest spaces.\"\n    },\n    {\n      \"text\": \"Bird nests can block your ventilation systems.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1:4 mentions nests can block ventilation systems.\"\n    },\n    {\n      \"text\": \"Bird nests are made from flammable materials.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1:4 says nests are made from flammable materials.\"\n    },\n    {\n      \"text\": \"Bird droppings can transmit disease.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1:4 states bird droppings can transmit disease.\"\n    },\n    {\n      \"text\": \"Install bird netting over the top of your light fixture to block the birds' access to it.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2:1 says to install netting over the light fixture.\"\n    },\n    {\n      \"text\": \"Choose a netting that is non-flammable and safe to use around light bulbs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2:1 advises choosing nonflammable, safe netting.\"\n    },\n    {\n      \"text\": \"Make sure it is installed so that it doesn't entangle birds.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2:1 warns to install netting so it doesn't entangle birds.\"\n    },\n    {\n      \"text\": \"Mount a plastic hawk on or near your porch.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3:1 says to mount a plastic hawk on or near the porch.\"\n    },\n    {\n      \"text\": \"The sight of a predator can scare the birds away from the area and keep them from inhabiting your porch.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3:1 states the predator sight can scare birds away.\"\n    },\n    {\n      \"text\": \"Move the plastic hawk periodically to keep the birds from becoming accustomed to its presence.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3:1 says to move it periodically so birds don't become accustomed.\"\n    },\n    {\n      \"text\": \"You can keep birds from building nests on your porch by using bird netting.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1:4 implies netting helps keep birds from nesting.\"\n    },\n    {\n      \"text\": \"You can keep birds from building nests on your porch by installing bird netting over your light fixture.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2:1 suggests netting over the light fixture blocks access.\"\n    },\n    {\n      \"text\": \"You can keep birds from building nests on your porch by mounting a plastic hawk near your porch.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3:1 indicates a plastic hawk can keep birds from inhabiting.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 876,
+      "completion_tokens": 753,
+      "total_tokens": 1629,
+      "cost": 0.00048894,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00048894,
+        "upstream_inference_prompt_cost": 0.0002028,
+        "upstream_inference_completions_cost": 0.00028614
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 30.479952599998796
+}

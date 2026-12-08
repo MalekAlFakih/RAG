@@ -1,0 +1,51 @@
+{
+  "attempt_id": "c7c411c032224f4cb05ba67998395424",
+  "started_utc": "2026-12-07T12:01:21.103700+00:00",
+  "raw_response": {
+    "id": "gen-1796644881-kZUdccpjUWaquIgWHaYC",
+    "object": "chat.completion",
+    "created": 1796644881,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The first step is to collect all the data you want to represent in your graph.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Collect your data. The first thing you have to do is to collect all of your data.'\"\n    },\n    {\n      \"text\": \"You can choose to make either a bar graph or a line graph.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'Two types of graphs that are often used... are bar graphs and line graphs.'\"\n    },\n    {\n      \"text\": \"A bar graph is suitable for comparing groups or types.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Bar graph. Normally used to compare groups or types...'\"\n    },\n    {\n      \"text\": \"A line graph is better suited for showing trends over time.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention line graphs for trends over time.\"\n    },\n    {\n      \"text\": \"It's important to title your graph to provide context and explain what the graph represents.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'First, you'll need to title it...'\"\n    },\n    {\n      \"text\": \"You'll need to determine the height of your graph based on the data you're presenting.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: '...find out how high your graph needs to go.'\"\n    },\n    {\n      \"text\": \"When making a bar graph, make sure to use appropriate scales on the x-axis (categories) and y-axis (values).\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not specify using scales on x-axis and y-axis for bar graphs.\"\n    },\n    {\n      \"text\": \"It's important to proportionally size the bars based on the size of the category they represent.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'each bar’s height should be proportionate to the size of the category it represents.'\"\n    },\n    {\n      \"text\": \"You may want to add colors or labels to make it more visually appealing and easy to read.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions adding color for bar graphs, but not labels.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1117,
+      "completion_tokens": 531,
+      "total_tokens": 1648,
+      "cost": 0.00047556,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00047556,
+        "upstream_inference_prompt_cost": 0.00027378,
+        "upstream_inference_completions_cost": 0.00020178
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 38.60233559997869
+}

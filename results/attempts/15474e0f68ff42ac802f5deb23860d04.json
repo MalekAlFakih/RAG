@@ -1,0 +1,51 @@
+{
+  "attempt_id": "15474e0f68ff42ac802f5deb23860d04",
+  "started_utc": "2026-12-07T11:55:49.183141+00:00",
+  "raw_response": {
+    "id": "gen-1796644549-YZtZU50VtzI3A1PGqasv",
+    "object": "chat.completion",
+    "created": 1796644549,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To fold a quilt, you should start by laying your quilt on a flat surface.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says: 'Step 1: Lay your quilt on a bed, table or other flat surface.'\"\n    },\n    {\n      \"text\": \"Then, fold the lower right corner up toward the center of the quilt, making sure the fold is on the bias.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says: 'Step 2: Fold the lower right corner up toward the center of the quilt making sure the fold is on the bias.'\"\n    },\n    {\n      \"text\": \"Next, fold the lower left corner up toward the center of the quilt, also ensuring the fold is on the bias.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says: 'Step 3: Fold the lower left corner up toward the center of the quilt making sure the fold is on the bias.'\"\n    },\n    {\n      \"text\": \"Follow this by folding the top left corner down toward the center of the quilt, again making sure the fold is on the bias.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says: 'Step 4: Fold the top left corner down toward the center of the quilt making sure the fold is on the bias.'\"\n    },\n    {\n      \"text\": \"Finally, fold the top right corner down toward the center of the quilt, ensuring the fold is on the bias.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says: 'Step 5: Making sure the fold is on the bias, fold the top right corner down toward the center of the quilt.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 614,
+      "completion_tokens": 379,
+      "total_tokens": 993,
+      "cost": 0.00028702,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00028702,
+        "upstream_inference_prompt_cost": 0.000143,
+        "upstream_inference_completions_cost": 0.00014402
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 14.899807699985104
+}

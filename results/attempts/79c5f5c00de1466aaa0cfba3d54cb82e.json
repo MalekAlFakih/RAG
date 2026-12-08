@@ -1,0 +1,51 @@
+{
+  "attempt_id": "79c5f5c00de1466aaa0cfba3d54cb82e",
+  "started_utc": "2026-12-07T12:05:06.045986+00:00",
+  "raw_response": {
+    "id": "gen-1796645106-rgE7oSdMUgUXrTkdZEOH",
+    "object": "chat.completion",
+    "created": 1796645106,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The colonists responded to the Stamp Act of 1765 with a mix of violent and non-violent protests.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states colonists reacted in many ways, violent and non-violent, including peaceful protests.\"\n    },\n    {\n      \"text\": \"They were upset about being subjected to the first direct tax imposed by Parliament.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 and 3 identify the Stamp Act as the first direct tax imposed on the colonists.\"\n    },\n    {\n      \"text\": \"They felt the tax was a violation of their rights as British subjects.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions protests and boycotts but does not state colonists felt it violated their rights.\"\n    },\n    {\n      \"text\": \"The passages mention public protests, legislative resolutions, town meetings, and citizen boycotts of British goods throughout the colonies.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists public protests, legislative resolutions, town meetings, and citizen boycotts.\"\n    },\n    {\n      \"text\": \"The colonists' reaction to the Stamp Act was significant because it marked a turning point in the relationship between the American colonies and Great Britain.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence describes events but does not state it was a turning point in the relationship.\"\n    },\n    {\n      \"text\": \"It led to further conflicts and eventually the American Revolution.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention it leading to further conflicts or the American Revolution.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 712,
+      "completion_tokens": 366,
+      "total_tokens": 1078,
+      "cost": 0.00030756,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030756,
+        "upstream_inference_prompt_cost": 0.00016848,
+        "upstream_inference_completions_cost": 0.00013908
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 22.948501600010786
+}

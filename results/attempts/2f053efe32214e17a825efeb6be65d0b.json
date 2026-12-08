@@ -1,0 +1,51 @@
+{
+  "attempt_id": "2f053efe32214e17a825efeb6be65d0b",
+  "started_utc": "2026-12-07T11:54:43.328418+00:00",
+  "raw_response": {
+    "id": "gen-1796644483-HE70HlWNRRnWXWrnzHvX",
+    "object": "chat.completion",
+    "created": 1796644483,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To perform skill moves on FIFA 16 for Xbox One, you need to use combinations of buttons on your controller.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states button combinations work on Xbox One.\"\n    },\n    {\n      \"text\": \"To do a Ball Juggle while your character is standing, hold LT and tap RB.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 lists Ball Juggle (while standing) as LT (hold) + RB (tap).\"\n    },\n    {\n      \"text\": \"Video guides showing what each skill move looks like are available at the top of the relevant page.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says video guides are at the top of the page.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 563,
+      "completion_tokens": 190,
+      "total_tokens": 753,
+      "cost": 0.00020194,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020194,
+        "upstream_inference_prompt_cost": 0.00012974,
+        "upstream_inference_completions_cost": 7.22e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 8.686397399986163
+}

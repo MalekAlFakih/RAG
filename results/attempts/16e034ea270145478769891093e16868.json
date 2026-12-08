@@ -1,0 +1,51 @@
+{
+  "attempt_id": "16e034ea270145478769891093e16868",
+  "started_utc": "2026-12-07T12:06:01.160081+00:00",
+  "raw_response": {
+    "id": "gen-1796645161-wfNbwumOsqATeXCBVhWr",
+    "object": "chat.completion",
+    "created": 1796645161,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"Global egalitarianism is a conception of global justice that values equality.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states it is a conception of global justice; passage 3 discusses valuing equality.\"\n        },\n        {\n            \"text\": \"Neither equality of resources nor equality of opportunity represents a workable principle of global justice.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 explicitly argues this.\"\n        },\n        {\n            \"text\": \"It is challenging to measure the resources or opportunities available to people across different societies in a culturally neutral way.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 says we cannot measure them in a way neutral between cultures.\"\n        },\n        {\n            \"text\": \"This principle is critiqued for its inability to account for cultural variations.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 mentions neutrality between cultures as indispensable.\"\n        },\n        {\n            \"text\": \"This principle is critiqued for its inability to account for the socio-economic inequalities in the world.\",\n            \"supported\": false,\n            \"explanation\": \"The evidence does not link the critique of measurability to socio-economic inequalities.\"\n        },\n        {\n            \"text\": \"Egalitarianism can be viewed in two ways: instrumental egalitarianism, which sees equality as a means to an end, and non-instrumental egalitarianism, which values equality for its own sake.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 defines instrumental and non-instrumental egalitarianism.\"\n        }\n    ],\n    \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 640,
+      "completion_tokens": 354,
+      "total_tokens": 994,
+      "cost": 0.00028428,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00028428,
+        "upstream_inference_prompt_cost": 0.00014976,
+        "upstream_inference_completions_cost": 0.00013452
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 15.221541200007778
+}

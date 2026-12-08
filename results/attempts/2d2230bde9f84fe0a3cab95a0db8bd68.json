@@ -1,0 +1,51 @@
+{
+  "attempt_id": "2d2230bde9f84fe0a3cab95a0db8bd68",
+  "started_utc": "2026-12-07T11:49:16.902963+00:00",
+  "raw_response": {
+    "id": "gen-1796644156-UBCg7x5M74pQslA8GR0H",
+    "object": "chat.completion",
+    "created": 1796644156,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To fix a door that won't lock, first try to align the door latch with the hole in the strike plate.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states a door latch won't catch because it doesn't align with the hole in the strike plate.\"\n    },\n    {\n      \"text\": \"If the latch is misaligned, you can perform a lipstick test to see where the latch contacts the strike plate.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence mentions doing the 'lipstick test' if misalignment isn't clear.\"\n    },\n    {\n      \"text\": \"If it contacts too high or too low, tighten all the door's hinge screws.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says if latch contacts strike plate too high/low, make sure all hinge screws are tight.\"\n    },\n    {\n      \"text\": \"You may also need to enlarge the latch hole in the jamb or move the strike plate.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states you may have to enlarge the latch hole or move the strike plate.\"\n    },\n    {\n      \"text\": \"If this doesn't work, shut the door and try to lock it.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says 'Shut the door and try to lock it.'\"\n    },\n    {\n      \"text\": \"If it won't lock, tap the end of a chisel under the door stop on the striker side of the jamb, pry it up until it comes loose and remove it.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence describes tapping chisel under door stop, prying until loose, and removing it.\"\n    },\n    {\n      \"text\": \"Replace the door stop back on the jamb, set back 1/4 inch from its original location.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says replace door stop, set back 1/4 inch from original location.\"\n    },\n    {\n      \"text\": \"Nail the side and top piece of the door stop back on.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states nail the side and top piece of door stop back on.\"\n    },\n    {\n      \"text\": \"The door should now shut and lock normally.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence concludes 'The door should now shut and lock normally.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 907,
+      "completion_tokens": 536,
+      "total_tokens": 1443,
+      "cost": 0.00042286,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00042286,
+        "upstream_inference_prompt_cost": 0.00021918,
+        "upstream_inference_completions_cost": 0.00020368
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 18.12424380000448
+}

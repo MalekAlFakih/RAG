@@ -1,0 +1,51 @@
+{
+  "attempt_id": "241d4db5fb9a46f3ae93499ba97c1917",
+  "started_utc": "2026-12-07T11:55:08.304035+00:00",
+  "raw_response": {
+    "id": "gen-1796644508-Yy4DrVvpCOhJ6js4pxBX",
+    "object": "chat.completion",
+    "created": 1796644508,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The passages do not provide any information about weight loss associated with bowel movements.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 1 and 3 discuss weight loss and bowel movements, contradicting this claim.\"\n    },\n    {\n      \"text\": \"Passage 3 specifically states that a decrease in body weight after having a bowel movement does not come from a loss of body fat in stools.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'A decrease in body weight after having a bowel movement does not come from a loss of body fat in stools.'\"\n    },\n    {\n      \"text\": \"Weight loss comes from creating a calorie deficit through a combination of diet and exercise.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Body fat loss comes from creating a calorie deficit...'\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 736,
+      "completion_tokens": 208,
+      "total_tokens": 944,
+      "cost": 0.00025376,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025376,
+        "upstream_inference_prompt_cost": 0.00017472,
+        "upstream_inference_completions_cost": 7.904e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 6.2381522999785375
+}

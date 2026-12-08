@@ -1,0 +1,51 @@
+{
+  "attempt_id": "368aeee909604a149e01b0a1f23db613",
+  "started_utc": "2026-12-07T12:06:48.041610+00:00",
+  "raw_response": {
+    "id": "gen-1796645208-2I4bLNi21YNHLKdflSOZ",
+    "object": "chat.completion",
+    "created": 1796645208,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The average temperature in Wellesey over the next 5 days is 81 degrees.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence gives temperatures for 6 different days, not a 5-day average.\"\n    },\n    {\n      \"text\": \"The probability of rain in Wellesey over the next 5 days ranges from 28% to 52%.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence shows rain chances from 28% to 52% across the days.\"\n    },\n    {\n      \"text\": \"The probability of rain in Wellesey over the next 5 days totals 36% to 52%.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not support a 'total' or combined range of 36% to 52%.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 637,
+      "completion_tokens": 197,
+      "total_tokens": 834,
+      "cost": 0.00022384,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00022384,
+        "upstream_inference_prompt_cost": 0.00014898,
+        "upstream_inference_completions_cost": 7.486e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 9.88887799999793
+}

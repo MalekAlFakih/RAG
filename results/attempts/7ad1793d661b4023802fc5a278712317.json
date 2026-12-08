@@ -1,0 +1,51 @@
+{
+  "attempt_id": "7ad1793d661b4023802fc5a278712317",
+  "started_utc": "2026-12-07T11:56:13.271049+00:00",
+  "raw_response": {
+    "id": "gen-1796644573-GTh4qllGC9D25k9EEXIf",
+    "object": "chat.completion",
+    "created": 1796644573,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"India's education system is more focused on getting children into school.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states India's early focus was 'getting children into school'.\"\n    },\n    {\n      \"text\": \"Vietnam's education system is more equitable, meaning poorer children receive the same quality of education as wealthier counterparts.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says Vietnam's system is 'relatively equitable' and 'poorer children really get the same deal'.\"\n    },\n    {\n      \"text\": \"India was a colony of the United Kingdom.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 'The United Kingdom lost India in 1947'.\"\n    },\n    {\n      \"text\": \"Vietnam was a colony of France.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'France lost the colony of Indochina, modern day Vietnam'.\"\n    },\n    {\n      \"text\": \"Both countries gained independence from their colonizers in the mid-20th century.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 indicates India lost in 1947 and Vietnam lost shortly after WWII in 1945.\"\n    },\n    {\n      \"text\": \"India supported Vietnam's independence from France.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 'India supported Vietnam's independence from France'.\"\n    },\n    {\n      \"text\": \"France opposed Indian involvement in the Vietnam War.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention France's stance on Indian involvement.\"\n    },\n    {\n      \"text\": \"Both India and Vietnam have cultural and economic ties dating back to the 2nd century.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says 'Cultural and economic links... date back to 2nd century'.\"\n    },\n    {\n      \"text\": \"The Indic Chăm Pa kingdom had some influence on Vietnamese music.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 'The Indic Chăm Pa kingdom had some influence on Vietnamese music'.\"\n    },\n    {\n      \"text\": \"After independence, India became divided between Hindus, Muslims, and Sikhs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'After The United Kingdom left India the country became divided between the Hindus, Muslims and Sikhs'.\"\n    },\n    {\n      \"text\": \"Vietnam did not experience such divisions after gaining independence from France.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not state Vietnam lacked divisions post-independence.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 821,
+      "completion_tokens": 598,
+      "total_tokens": 1419,
+      "cost": 0.00042406,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00042406,
+        "upstream_inference_prompt_cost": 0.00019682,
+        "upstream_inference_completions_cost": 0.00022724
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 25.217170199990505
+}

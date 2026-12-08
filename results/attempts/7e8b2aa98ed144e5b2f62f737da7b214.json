@@ -1,0 +1,51 @@
+{
+  "attempt_id": "7e8b2aa98ed144e5b2f62f737da7b214",
+  "started_utc": "2026-12-07T12:06:57.529788+00:00",
+  "raw_response": {
+    "id": "gen-1796645217-7Wi2zXoUzr5aFnD0olRx",
+    "object": "chat.completion",
+    "created": 1796645217,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims gas buildup from rotting is the primary factor, but the evidence does not establish rotting as the cause; passage 3 mentions rotting, but passages 1 and 2 describe external pressure and chemical procedures, not rotting as the cause.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 531,
+      "completion_tokens": 65,
+      "total_tokens": 596,
+      "cost": 0.00015444,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00015444,
+        "upstream_inference_prompt_cost": 0.00012974,
+        "upstream_inference_completions_cost": 2.47e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 4.191171599988593
+}

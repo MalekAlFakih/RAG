@@ -1,0 +1,51 @@
+{
+  "attempt_id": "ace0bb5f890b4ed7a63883072c474651",
+  "started_utc": "2026-12-07T12:07:50.838634+00:00",
+  "raw_response": {
+    "id": "gen-1796645270-J0ywCI5ReLZea0QPaLmB",
+    "object": "chat.completion",
+    "created": 1796645270,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer's step sequences incorrectly combine and reorder steps from the evidence, and it adds unsupported details like 'cook the onions after cooking the bratwurst to avoid overcooking them' as a general recommendation.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1007,
+      "completion_tokens": 61,
+      "total_tokens": 1068,
+      "cost": 0.00027668,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027668,
+        "upstream_inference_prompt_cost": 0.0002535,
+        "upstream_inference_completions_cost": 2.318e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 7.95953739999095
+}

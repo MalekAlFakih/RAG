@@ -1,0 +1,51 @@
+{
+  "attempt_id": "922ad1b5ff0f4b4e956a32f32f25c3ce",
+  "started_utc": "2026-12-07T12:05:15.129664+00:00",
+  "raw_response": {
+    "id": "gen-1796645115-Idhdn4OdTmOdsK6AFUdP",
+    "object": "chat.completion",
+    "created": 1796645115,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Collect your data: Before creating a bar graph, you need to collect all the data you will be using for the graph.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Collect your data. The first thing you have to do is to collect all of your data.'\"\n    },\n    {\n      \"text\": \"Make sure the data is relevant and relates to the purpose of your research.\",\n      \"supported\": false,\n      \"explanation\": \"The evidence does not mention relevance or relation to research purpose.\"\n    },\n    {\n      \"text\": \"Determine the categories: Identify the categories you will be comparing in your bar graph.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says a bar graph 'show comparisons among categories.'\"\n    },\n    {\n      \"text\": \"These categories should be represented by the different bars in your graph.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states a bar graph 'uses rectangular bars to represent different values to show comparisons among categories.'\"\n    },\n    {\n      \"text\": \"Choose a scale: Decide on the scale you will use for the y-axis (vertical axis) of your graph.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions 'the y-axis will have a scale.'\"\n    },\n    {\n      \"text\": \"Each bar's height should be proportionate to the size of the category it represents.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'each bar’s height should be proportionate to the size of the category it represents.'\"\n    },\n    {\n      \"text\": \"Title your graph: Give your graph a clear and descriptive title that reflects the topic of your research.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'First, you'll need to title it.'\"\n    },\n    {\n      \"text\": \"Create your graph: Use graph paper to create your bar graph.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'If you want, you may use graph paper to help you make a great graph.'\"\n    },\n    {\n      \"text\": \"Each bar should represent one category.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 indicates bars represent categories for comparison.\"\n    },\n    {\n      \"text\": \"The height of each bar should be proportional to the value of that category.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says bar height is proportionate to category size.\"\n    },\n    {\n      \"text\": \"Make sure to label each bar with the name of the category it represents.\",\n      \"supported\": false,\n      \"explanation\": \"The evidence does not mention labeling individual bars with category names.\"\n    },\n    {\n      \"text\": \"Add a key: Include a key or legend to explain the meaning of each bar.\",\n      \"supported\": false,\n      \"explanation\": \"The evidence does not mention adding a key or legend.\"\n    },\n    {\n      \"text\": \"This will help your audience understand the data displayed in your graph.\",\n      \"supported\": false,\n      \"explanation\": \"The evidence does not discuss audience understanding.\"\n    },\n    {\n      \"text\": \"Finalize your graph: Once you have created your graph, review it to ensure that the scales are accurate and the labels are clear.\",\n      \"supported\": false,\n      \"explanation\": \"The evidence does not mention reviewing for accurate scales or clear labels.\"\n    },\n    {\n      \"text\": \"Make any necessary adjustments before presenting your graph.\",\n      \"supported\": false,\n      \"explanation\": \"The evidence does not mention making adjustments before presentation.\"\n    },\n    {\n      \"text\": \"A bar graph is a great way to compare different categories and show their relationships.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states it 'show comparisons among categories.'\"\n    },\n    {\n      \"text\": \"It is important to choose appropriate scales and labels to ensure that your graph is easy to read and understand.\",\n      \"supported\": false,\n      \"explanation\": \"The evidence does not discuss importance of scales and labels for readability.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1039,
+      "completion_tokens": 918,
+      "total_tokens": 1957,
+      "cost": 0.00059402,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00059402,
+        "upstream_inference_prompt_cost": 0.00024518,
+        "upstream_inference_completions_cost": 0.00034884
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 48.485901500011096
+}

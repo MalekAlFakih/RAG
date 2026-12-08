@@ -1,0 +1,51 @@
+{
+  "attempt_id": "c805da03e7624b5d9d43f00e1183ac74",
+  "started_utc": "2026-12-07T12:03:01.648823+00:00",
+  "raw_response": {
+    "id": "gen-1796644981-emVXsJyrW60h7NFEvJ20",
+    "object": "chat.completion",
+    "created": 1796644981,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The human body cannot produce essential amino acids on its own and therefore must obtain them from the diet.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states essential amino acids cannot be made by the body and must come from diet.\"\n    },\n    {\n      \"text\": \"Non-essential amino acids can be produced by the body or obtained from the diet.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says body can make some amino acids, and Passage 3 says nonessential can be made by body.\"\n    },\n    {\n      \"text\": \"Essential amino acids are also referred to as \\\"limiting\\\" amino acids.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention the term \\\"limiting\\\" for essential amino acids.\"\n    },\n    {\n      \"text\": \"Non-essential amino acids are considered \\\"dispensable\\\".\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not use the term \\\"dispensable\\\" for non-essential amino acids.\"\n    },\n    {\n      \"text\": \"Essential amino acids are vital for various bodily functions such as protein synthesis, tissue repair, and muscle growth.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states amino acids are needed for protein building, repair, growth, and maintenance.\"\n    },\n    {\n      \"text\": \"There are nine essential amino acids that humans need to consume regularly.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says nine amino acids are essential, listing them.\"\n    },\n    {\n      \"text\": \"The nine essential amino acids are: valine, isoleucine, leucine, lysine, methionine, phenylalanine, threonine, tryptophan, and histidine.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 lists these nine, noting histidine is essential for infants.\"\n    },\n    {\n      \"text\": \"Histidine is only essential for infants.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 explicitly states histidine is only essential for infants.\"\n    },\n    {\n      \"text\": \"Non-essential amino acids are still important for various physiological processes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says not to think of nonessential as unnecessary.\"\n    },\n    {\n      \"text\": \"The body can produce non-essential amino acids independently or obtain them from the diet.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 and 3 indicate body can make them, and diet is not essential.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 935,
+      "completion_tokens": 578,
+      "total_tokens": 1513,
+      "cost": 0.0004461,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004461,
+        "upstream_inference_prompt_cost": 0.00022646,
+        "upstream_inference_completions_cost": 0.00021964
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 37.710206999996444
+}

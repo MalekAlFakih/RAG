@@ -1,0 +1,51 @@
+{
+  "attempt_id": "81350dfe76844fe29eb3947ffe811fa7",
+  "started_utc": "2026-12-07T12:07:21.853235+00:00",
+  "raw_response": {
+    "id": "gen-1796645241-njA4NqB6atCFcELQXfRM",
+    "object": "chat.completion",
+    "created": 1796645241,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims crab traps use 'a system of nets inside a large metal cage,' but the evidence only mentions nets in the context of the pot's design, not as a separate system inside the cage. The evidence describes the trap's structure with leads and a narrow slit, not an internal net system.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 749,
+      "completion_tokens": 77,
+      "total_tokens": 826,
+      "cost": 0.00021568,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021568,
+        "upstream_inference_prompt_cost": 0.00018642,
+        "upstream_inference_completions_cost": 2.926e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.857245799998054
+}

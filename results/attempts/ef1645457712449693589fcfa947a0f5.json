@@ -1,0 +1,51 @@
+{
+  "attempt_id": "ef1645457712449693589fcfa947a0f5",
+  "started_utc": "2026-12-07T11:56:26.112577+00:00",
+  "raw_response": {
+    "id": "gen-1796644586-X83NA2szqC7C1W1xWS95",
+    "object": "chat.completion",
+    "created": 1796644586,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Drinking clove tea soothes the senses and relieves stress.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states cloves 'soothes the senses and relieves stress.'\"\n    },\n    {\n      \"text\": \"Drinking clove tea provides relief from pain due to muscle, joint, or ligament injuries.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 2 mentions clove tea compresses for pain relief, not drinking it.\"\n    },\n    {\n      \"text\": \"Drinking clove tea soothes abdominal pain and aids in digestion.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states drinking clove tea soothes abdominal pain and aids digestion.\"\n    },\n    {\n      \"text\": \"No side effects of drinking clove tea are mentioned in the passages.\",\n      \"supported\": true,\n      \"explanation\": \"No side effects are mentioned in the evidence.\"\n    },\n    {\n      \"text\": \"Consuming clove tea in large quantities can cause irritation to the stomach and digestive tract.\",\n      \"supported\": false,\n      \"explanation\": \"This information is not present in the provided evidence.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 616,
+      "completion_tokens": 272,
+      "total_tokens": 888,
+      "cost": 0.00024688,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00024688,
+        "upstream_inference_prompt_cost": 0.00014352,
+        "upstream_inference_completions_cost": 0.00010336
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.536544100003084
+}

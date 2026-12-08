@@ -1,0 +1,51 @@
+{
+  "attempt_id": "3feb5faf61ba4ba6a836c18bc7ccc222",
+  "started_utc": "2026-12-07T11:47:58.154056+00:00",
+  "raw_response": {
+    "id": "gen-1796644078-Cf4clKahByOy5JeWm3IG",
+    "object": "chat.completion",
+    "created": 1796644078,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"To bake hard-boiled eggs, place the hard-boiled eggs in a single layer in a baking dish.\",\n            \"supported\": false,\n            \"explanation\": \"No evidence mentions baking or a baking dish.\"\n        },\n        {\n            \"text\": \"Bake the eggs in a preheated oven at 300°F (150°C) for 15-20 minutes.\",\n            \"supported\": false,\n            \"explanation\": \"No evidence mentions an oven, temperature, or baking time.\"\n        },\n        {\n            \"text\": \"Bake until the whites are set and the yolks are cooked through.\",\n            \"supported\": false,\n            \"explanation\": \"No evidence mentions baking or these doneness criteria.\"\n        },\n        {\n            \"text\": \"Remove the eggs from the oven and let them cool before serving.\",\n            \"supported\": false,\n            \"explanation\": \"No evidence mentions an oven, removing from oven, or cooling after baking.\"\n        }\n    ],\n    \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 223,
+      "total_tokens": 1256,
+      "cost": 0.00033668,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00033668,
+        "upstream_inference_prompt_cost": 0.00025194,
+        "upstream_inference_completions_cost": 8.474e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.170218399987789
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "acc86c74ef2a4257ac9cd807d1bdf767",
+  "started_utc": "2026-12-07T12:04:37.602613+00:00",
+  "raw_response": {
+    "id": "gen-1796645077-I42P8maAR5nh8K49oM6J",
+    "object": "chat.completion",
+    "created": 1796645077,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The color of urine can have various meanings depending on the shade and context.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence discusses different colors and their implications.\"\n    },\n    {\n      \"text\": \"Generally, a pale yellow color is considered normal.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states normal urine color is pale yellow.\"\n    },\n    {\n      \"text\": \"A darker yellow or amber color can indicate dehydration.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention dehydration or amber color.\"\n    },\n    {\n      \"text\": \"Red or pinkish urine can be a sign of blood in the urine.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says red urine is a sign of blood.\"\n    },\n    {\n      \"text\": \"Blood in urine may be caused by an infection, cancer, or other underlying conditions.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions infection or cancer as possible causes.\"\n    },\n    {\n      \"text\": \"Deep purple urine is associated with porphyria, a rare genetic disorder.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states deep purple urine identifies porphyria.\"\n    },\n    {\n      \"text\": \"Certain foods such as beets, berries, and fava beans can also temporarily change urine color.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists these foods as affecting urine color.\"\n    },\n    {\n      \"text\": \"Any persistent or significant changes in urine color should be evaluated by a healthcare professional to rule out potential health issues.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 advises visiting a doctor for serious color changes.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 568,
+      "completion_tokens": 401,
+      "total_tokens": 969,
+      "cost": 0.00028342,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00028342,
+        "upstream_inference_prompt_cost": 0.00013104,
+        "upstream_inference_completions_cost": 0.00015238
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 18.890399299998535
+}

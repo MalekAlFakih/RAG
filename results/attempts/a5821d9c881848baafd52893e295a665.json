@@ -1,0 +1,51 @@
+{
+  "attempt_id": "a5821d9c881848baafd52893e295a665",
+  "started_utc": "2026-12-07T11:55:09.008936+00:00",
+  "raw_response": {
+    "id": "gen-1796644509-TS1GI3SXhOK5xTtfegSU",
+    "object": "chat.completion",
+    "created": 1796644509,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims soaking in saltwater is gentle and removes tarnish without abrading silver, but the evidence only says it works as a gentle cleanser for light tarnish; it does not state it removes tarnish without abrasion.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 694,
+      "completion_tokens": 63,
+      "total_tokens": 757,
+      "cost": 0.00019606,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00019606,
+        "upstream_inference_prompt_cost": 0.00017212,
+        "upstream_inference_completions_cost": 2.394e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 3.3825301000033505
+}

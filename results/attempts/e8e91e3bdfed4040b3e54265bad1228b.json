@@ -1,0 +1,51 @@
+{
+  "attempt_id": "e8e91e3bdfed4040b3e54265bad1228b",
+  "started_utc": "2026-12-07T12:03:03.455908+00:00",
+  "raw_response": {
+    "id": "gen-1796644983-LOhiOogIabYiU6p8ElSH",
+    "object": "chat.completion",
+    "created": 1796644983,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To quickly get rid of mice, it is important to take immediate action.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'the best way to get rid of the mice is do it fast' and 'take immediate action'.\"\n    },\n    {\n      \"text\": \"Mice can quickly infest your home.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says 'Mice can very quickly take up residence in your home and start nesting'.\"\n    },\n    {\n      \"text\": \"One effective method is to seal off any entry points that mice can use to enter your house, such as pipes and vents.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions 'entry points as highways' and sealing them off.\"\n    },\n    {\n      \"text\": \"Placing steel wool inside these openings before sealing them can prevent mice from reentering.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 advises putting steel wool inside pipes or vents to prevent mice from using the hole.\"\n    },\n    {\n      \"text\": \"Eliminating any potential food sources and shelter can help deter mice from your home.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 notes rats and mice take advantage of food or shelter, and learning to eliminate them.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 552,
+      "completion_tokens": 311,
+      "total_tokens": 863,
+      "cost": 0.00024506,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00024506,
+        "upstream_inference_prompt_cost": 0.00012688,
+        "upstream_inference_completions_cost": 0.00011818
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.26264689999516
+}

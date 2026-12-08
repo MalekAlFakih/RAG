@@ -1,0 +1,51 @@
+{
+  "attempt_id": "53558bf48de840daa267fc1390e8e864",
+  "started_utc": "2026-12-07T12:07:33.049704+00:00",
+  "raw_response": {
+    "id": "gen-1796645253-qGq5eb0XjAjusUiXMyWg",
+    "object": "chat.completion",
+    "created": 1796645253,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer's claims about size, portability, and composition are directly supported by passages 2 and 3, which define rock as large/hard material and stone as a small, hand-carried piece, and state rocks are made of stones and vice versa.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 742,
+      "completion_tokens": 69,
+      "total_tokens": 811,
+      "cost": 0.00021082,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021082,
+        "upstream_inference_prompt_cost": 0.0001846,
+        "upstream_inference_completions_cost": 2.622e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 6.940671799995471
+}

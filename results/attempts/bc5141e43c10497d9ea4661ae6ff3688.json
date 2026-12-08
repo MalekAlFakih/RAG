@@ -1,0 +1,51 @@
+{
+  "attempt_id": "bc5141e43c10497d9ea4661ae6ff3688",
+  "started_utc": "2026-12-07T11:46:13.148878+00:00",
+  "raw_response": {
+    "id": "gen-1796643973-7Co180AQYFRBspG9KsGZ",
+    "object": "chat.completion",
+    "created": 1796643973,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Severe osteoporosis is a condition characterized by significant bone density loss\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states osteoporosis involves bone density loss weakening bones.\"\n    },\n    {\n      \"text\": \"Severe osteoporosis results in weakened bones\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says bones are weakened by bone density loss.\"\n    },\n    {\n      \"text\": \"Severe osteoporosis increases risk of fractures\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 notes fractures are likely due to weakened bones.\"\n    },\n    {\n      \"text\": \"Symptoms may include sudden and severe back pain\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 3 mention sudden, severe back pain as a symptom.\"\n    },\n    {\n      \"text\": \"Symptoms may include loss of height over time\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists loss of height over time as a symptom.\"\n    },\n    {\n      \"text\": \"Symptoms may include fractures of the vertebrae, wrists, hips, or other bones\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states fractures of vertebrae, wrists, hips, or other bones.\"\n    },\n    {\n      \"text\": \"Without treatment, fractures, particularly in the spine or hips, are likely to occur\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says without treatment, fractures most often in spine or hips are likely.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 739,
+      "completion_tokens": 349,
+      "total_tokens": 1088,
+      "cost": 0.00030812,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030812,
+        "upstream_inference_prompt_cost": 0.0001755,
+        "upstream_inference_completions_cost": 0.00013262
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.015078900003573
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f49056479c9b414cb1a43a8fcd6c150a",
+  "started_utc": "2026-12-07T11:54:55.016060+00:00",
+  "raw_response": {
+    "id": "gen-1796644495-fQKki6nE2mip4p6kvKIu",
+    "object": "chat.completion",
+    "created": 1796644495,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Elements are the purest form of a chemical substance and are composed of only one type of atom.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Elements are the purest form of a chemical substance and are composed of only one type of atom.'\"\n    },\n    {\n      \"text\": \"All the atoms in an element have the same number of protons.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'all of the atoms in an element will have the same number of protons.'\"\n    },\n    {\n      \"text\": \"Compounds are substances composed of two or more different elements.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Compounds are substances composed of two or more different elements.'\"\n    },\n    {\n      \"text\": \"Compounds are also pure substances.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Compounds are also pure substances.'\"\n    },\n    {\n      \"text\": \"Mixtures are physical combinations of elements or compounds where the parts of the mixture are not chemically bonded and so retain their own identity.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'A mixture is a physical combination of elements or compunds where the parts of the mixture are not chemically bonded and so retain their own identity.'\"\n    },\n    {\n      \"text\": \"The individual components of a mixture can be physically separated from each other.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'The individual components of a mixture can be physically separated from each other.'\"\n    },\n    {\n      \"text\": \"Mixtures have variable compositions.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'A mixture has a variable composition.'\"\n    },\n    {\n      \"text\": \"Mixtures show the properties of their constituent substances.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'A mixture shows the properties of constituent substances.'\"\n    },\n    {\n      \"text\": \"Elements and compounds just mix together to form a mixture and no new compound is formed.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'elements and compounds just mix together to form a mixture and no new compound is formed.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 733,
+      "completion_tokens": 532,
+      "total_tokens": 1265,
+      "cost": 0.0003761,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003761,
+        "upstream_inference_prompt_cost": 0.00017394,
+        "upstream_inference_completions_cost": 0.00020216
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 23.023262700007763
+}

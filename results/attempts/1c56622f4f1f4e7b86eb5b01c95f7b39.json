@@ -1,0 +1,51 @@
+{
+  "attempt_id": "1c56622f4f1f4e7b86eb5b01c95f7b39",
+  "started_utc": "2026-12-07T11:53:36.205453+00:00",
+  "raw_response": {
+    "id": "gen-1796644416-yQOLEBo5pGvQZJLB5czU",
+    "object": "chat.completion",
+    "created": 1796644416,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Red blood cells are responsible for delivering oxygen from the lungs to the body's tissues.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states red blood cells deliver oxygen from lungs to tissues.\"\n    },\n    {\n      \"text\": \"White blood cells are part of the immune system and help combat diseases and infections.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 state white blood cells are part of the immune system and combat disease.\"\n    },\n    {\n      \"text\": \"Red blood cells have a unique biconcave disk shape that maximizes surface area for gas exchange.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence mentions shape of red blood cells.\"\n    },\n    {\n      \"text\": \"White blood cells have an irregular, amoeba-like shape.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence describes the shape of white blood cells.\"\n    },\n    {\n      \"text\": \"Both red and white blood cells are formed from pluripotent stem cells in red bone marrow.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states they are formed from pluripotent stem cells in red bone marrow.\"\n    },\n    {\n      \"text\": \"Both red and white blood cells are found in the circulatory system and can be carried by blood.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states both are found in blood and carried by blood.\"\n    },\n    {\n      \"text\": \"Both red and white blood cells have a cell membrane and cytoplasm.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 'It both have cell membrane and cytoplasm.'\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 820,
+      "completion_tokens": 382,
+      "total_tokens": 1202,
+      "cost": 0.00034172,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00034172,
+        "upstream_inference_prompt_cost": 0.00019656,
+        "upstream_inference_completions_cost": 0.00014516
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 15.067010200000368
+}

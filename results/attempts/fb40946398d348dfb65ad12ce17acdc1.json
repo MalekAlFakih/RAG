@@ -1,0 +1,51 @@
+{
+  "attempt_id": "fb40946398d348dfb65ad12ce17acdc1",
+  "started_utc": "2026-12-07T11:53:03.096657+00:00",
+  "raw_response": {
+    "id": "gen-1796644383-dKi4h6pDVnmYUZ9IeeXF",
+    "object": "chat.completion",
+    "created": 1796644383,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Use a people search website specifically designed for France, such as People Search France.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions 'people search France' but not a specific website called 'People Search France'.\"\n    },\n    {\n      \"text\": \"Check the French white pages (in English) at PagesJaunes.fr.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 provides the URL http://www.pagesjaunes.fr/pb.cgi?lang=en.\"\n    },\n    {\n      \"text\": \"Instead of typing Paris in the City field, write IDF (or Ile de France) in the Dept district or region field to search for the person in Paris and its suburbs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 explicitly gives this hint for searching Paris and suburbs.\"\n    },\n    {\n      \"text\": \"Post a missed connection (MC) on Paris Craigslist.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions posting an MC on Paris Craigslist with a URL.\"\n    },\n    {\n      \"text\": \"Visit the Pages Blanches (the French version of the white pages) at PagesJaunes.fr.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 instructs to visit www.pagesjaunes.fr for Pages Blanches.\"\n    },\n    {\n      \"text\": \"Enter the last name of the person you're searching for in the Nom field.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states to enter the last name in the Nom field.\"\n    },\n    {\n      \"text\": \"Optionally enter a first name in the Prenom field.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'You can enter a first name in Prenom.'\"\n    },\n    {\n      \"text\": \"Enter address information, if known, in the Ou section.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 instructs to enter address information in the Ou section.\"\n    },\n    {\n      \"text\": \"Click Trouver to search for the name.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to click Trouver to search.\"\n    },\n    {\n      \"text\": \"The search results will display name, address, and phone number for all listings that match your search criteria.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states results display name, address, and phone number.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 911,
+      "completion_tokens": 562,
+      "total_tokens": 1473,
+      "cost": 0.00042546,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00042546,
+        "upstream_inference_prompt_cost": 0.0002119,
+        "upstream_inference_completions_cost": 0.00021356
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 24.772757900005672
+}

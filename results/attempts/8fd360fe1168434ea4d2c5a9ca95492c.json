@@ -1,0 +1,51 @@
+{
+  "attempt_id": "8fd360fe1168434ea4d2c5a9ca95492c",
+  "started_utc": "2026-12-07T11:54:16.034717+00:00",
+  "raw_response": {
+    "id": "gen-1796644456-cbnt5ctJSqy96Jl29meu",
+    "object": "chat.completion",
+    "created": 1796644456,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Fertilize at the right time of year, which is at the beginning of the growing season.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states to fertilize at the beginning of the growing season.\"\n    },\n    {\n      \"text\": \"The right time of year varies for different types of grasses.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says the beginning of the growing season is different for different types of grasses.\"\n    },\n    {\n      \"text\": \"Choose a fertilizer that is suitable for your type of grass.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says the type of grass determines what type of fertilizer to use.\"\n    },\n    {\n      \"text\": \"Choose a fertilizer that is suitable for your soil pH, as determined by a soil test.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says a soil test helps determine what pH your fertilizer should have.\"\n    },\n    {\n      \"text\": \"Apply the fertilizer in a perpendicular pattern.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to apply the rest of fertilizer in a perpendicular pattern.\"\n    },\n    {\n      \"text\": \"Avoid over-fertilization, which can be determined by checking if the leaf blades bounce back up after being stepped on.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says if the leaf blade bounces back up, the lawn is in good shape; if it lays flat, you've over-fertilized.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 592,
+      "completion_tokens": 356,
+      "total_tokens": 948,
+      "cost": 0.00027256,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027256,
+        "upstream_inference_prompt_cost": 0.00013728,
+        "upstream_inference_completions_cost": 0.00013528
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.300128400005633
+}

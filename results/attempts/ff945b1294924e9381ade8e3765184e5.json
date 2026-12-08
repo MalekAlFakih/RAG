@@ -1,0 +1,51 @@
+{
+  "attempt_id": "ff945b1294924e9381ade8e3765184e5",
+  "started_utc": "2026-12-07T11:52:13.600075+00:00",
+  "raw_response": {
+    "id": "gen-1796644333-i0fcmPaDYxrmag2b0s7l",
+    "object": "chat.completion",
+    "created": 1796644333,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The highest monthly average temperature in Sausalito is 58 degrees in September\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 states highest monthly average temperature for September is 58 degrees.\"\n    },\n    {\n      \"text\": \"The lowest monthly average temperature is 50 degrees in December\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 states lowest monthly average temperature for December is 50 degrees.\"\n    },\n    {\n      \"text\": \"The city gets 34 inches of rain per year\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 states Sausalito gets 34 inches of rain per year.\"\n    },\n    {\n      \"text\": \"The most precipitation occurs in January\",\n      \"supported\": false,\n      \"explanation\": \"passage 1 says most monthly precipitation occurs in January with 0 inches, which contradicts 'most precipitation'.\"\n    },\n    {\n      \"text\": \"Snowfall is non-existent\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 states snowfall is 0 inches, implying non-existent.\"\n    },\n    {\n      \"text\": \"On average, there are 256 sunny days per year\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 states there are 256 sunny days per year.\"\n    },\n    {\n      \"text\": \"The July high is around 69 degrees\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 states the July high is around 69 degrees.\"\n    },\n    {\n      \"text\": \"The January low is 43\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 states the January low is 43.\"\n    },\n    {\n      \"text\": \"The air quality index is 13% better than the national average\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 states air quality index is 13% better than national average.\"\n    },\n    {\n      \"text\": \"The pollution index is 61% worse than the national average\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 states pollution index is 61% worse than national average.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 713,
+      "completion_tokens": 494,
+      "total_tokens": 1207,
+      "cost": 0.00035646,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035646,
+        "upstream_inference_prompt_cost": 0.00016874,
+        "upstream_inference_completions_cost": 0.00018772
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.74388199998066
+}

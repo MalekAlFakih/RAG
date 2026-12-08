@@ -1,0 +1,51 @@
+{
+  "attempt_id": "4676eb0ef98b4de4afd404a1d5e7f270",
+  "started_utc": "2026-12-07T11:50:12.033532+00:00",
+  "raw_response": {
+    "id": "gen-1796644212-CqQN6rI5BapD5186W8f0",
+    "object": "chat.completion",
+    "created": 1796644212,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To fix a door that won't lock, one possible solution is to follow these steps.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 provides a step-by-step solution for fixing a door that won't lock.\"\n    },\n    {\n      \"text\": \"1. Close the door and try to lock it.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Shut the door and try to lock it.'\"\n    },\n    {\n      \"text\": \"2. If it won't lock, open the door.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'If it won't lock open the door.'\"\n    },\n    {\n      \"text\": \"3. Tap the end of a chisel under the door stop on the striker side of the jamb.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Tap the end of a chisel under the door stop on the striker side of the jamb.'\"\n    },\n    {\n      \"text\": \"4. Pry up on it until it comes loose and remove it.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Pry up on it until it comes loose and remove it.'\"\n    },\n    {\n      \"text\": \"5. Use the chisel to remove the door stop on top as well.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Use the chisel to remove the door stop on top as well.'\"\n    },\n    {\n      \"text\": \"6. Replace the door stop back on the jamb, setting it back about 1/4 inch from its original location.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Set it back 1/4 inch from it's original location.'\"\n    },\n    {\n      \"text\": \"7. Align the door stop using a distinctive mark in the paint, stain, or varnish.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'You should see a distinct line in the paint, stain or varnish where it came off. Use this to align the door stop.'\"\n    },\n    {\n      \"text\": \"8. Nail the side and top piece of door stop back into place.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Nail the side and top piece of door stop back on.'\"\n    },\n    {\n      \"text\": \"9. Check if the door now shuts and locks normally.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'The door should now shut and lock normally.'\"\n    },\n    {\n      \"text\": \"If the above steps do not resolve the issue, there may be other causes such as a faulty lock mechanism, a misaligned latch, or an improperly installed door stop.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions lock/latch problems; passage 3 discusses misalignment causes.\"\n    },\n    {\n      \"text\": \"It may be necessary to seek professional help to diagnose and repair the problem.\",\n      \"supported\": false,\n      \"explanation\": \"The evidence passages do not mention seeking professional help.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 956,
+      "completion_tokens": 736,
+      "total_tokens": 1692,
+      "cost": 0.0005116,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005116,
+        "upstream_inference_prompt_cost": 0.00023192,
+        "upstream_inference_completions_cost": 0.00027968
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 37.77597099999548
+}

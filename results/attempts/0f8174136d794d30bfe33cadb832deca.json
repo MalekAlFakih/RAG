@@ -1,0 +1,51 @@
+{
+  "attempt_id": "0f8174136d794d30bfe33cadb832deca",
+  "started_utc": "2026-12-07T11:57:31.873423+00:00",
+  "raw_response": {
+    "id": "gen-1796644651-5cYUiqsaLGIb3uhsmrH0",
+    "object": "chat.completion",
+    "created": 1796644651,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Average weather in Sausalito can vary depending on the time of year.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence shows temperature differences by month, indicating variation.\"\n    },\n    {\n      \"text\": \"During September, the average temperature is 58 degrees Fahrenheit (15 degrees Celsius).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states highest monthly average for September is 58°F.\"\n    },\n    {\n      \"text\": \"In January, the average temperature is only 43 degrees Fahrenheit (4 degrees Celsius).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 gives January low as 43°F, supporting average temperature.\"\n    },\n    {\n      \"text\": \"The most precipitation occurs in January with 0 inches.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says most monthly precipitation in January is 0 inches.\"\n    },\n    {\n      \"text\": \"Throughout the year, the number of days with measurable precipitation is 56.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states number of days with measurable precipitation is 56.\"\n    },\n    {\n      \"text\": \"There are an average of 256 sunny days.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says there are 256 sunny days per year on average.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 699,
+      "completion_tokens": 318,
+      "total_tokens": 1017,
+      "cost": 0.00028594,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00028594,
+        "upstream_inference_prompt_cost": 0.0001651,
+        "upstream_inference_completions_cost": 0.00012084
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.695828700001584
+}

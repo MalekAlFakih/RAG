@@ -1,0 +1,51 @@
+{
+  "attempt_id": "17b3709af1744a20ab2c503c6ad9ea2c",
+  "started_utc": "2026-12-07T11:50:21.694469+00:00",
+  "raw_response": {
+    "id": "gen-1796644221-IdErLqwEtDtlMO2zO0pX",
+    "object": "chat.completion",
+    "created": 1796644221,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"PSA, or Prostate-specific antigen, is a protein produced by cells of the prostate gland.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states PSA is a protein produced by cells of the prostate gland.\"\n    },\n    {\n      \"text\": \"The level of PSA in a man's blood is measured by the PSA test, which involves sending a blood sample to a laboratory for analysis.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says the PSA test measures PSA level and a blood sample is sent to a lab.\"\n    },\n    {\n      \"text\": \"The results are usually reported as nanograms of PSA per milliliter (ng/mL) of blood.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 reports results as nanograms of PSA per milliliter (ng/mL).\"\n    },\n    {\n      \"text\": \"Elevated PSA levels may indicate conditions such as prostate cancer, a noncancerous condition like prostatitis, or an enlarged prostate.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states elevated PSA may indicate prostate cancer, prostatitis, or enlarged prostate.\"\n    },\n    {\n      \"text\": \"Total PSA levels between 4.0 ng/ml and 10.0 ng/ml may indicate prostate cancer, benign prostate hyperplasia, or inflammation of the prostate.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says total PSA 4.0-10.0 ng/ml may indicate prostate cancer, BPH, or inflammation.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 775,
+      "completion_tokens": 352,
+      "total_tokens": 1127,
+      "cost": 0.00031862,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00031862,
+        "upstream_inference_prompt_cost": 0.00018486,
+        "upstream_inference_completions_cost": 0.00013376
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 14.878178500017384
+}

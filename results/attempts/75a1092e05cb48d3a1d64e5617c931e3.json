@@ -1,0 +1,51 @@
+{
+  "attempt_id": "75a1092e05cb48d3a1d64e5617c931e3",
+  "started_utc": "2026-12-07T11:51:07.883293+00:00",
+  "raw_response": {
+    "id": "gen-1796644267-Xh7bISX2DcMG67pNtRcs",
+    "object": "chat.completion",
+    "created": 1796644267,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Vinegar can be used to improve a dog's skin and coat by mixing 1 cup of vinegar with 2-4 cups of water and using it as a final rinse.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'For a shiny, healthy coat mix 1 cup of vinegar with 2-4 cups of water and use as a final rinse.'\"\n    },\n    {\n      \"text\": \"Vinegar can be used to normalize the pH balance of a dog's skin by spraying full-strength vinegar on its coat.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Spray vinegar full-strength on your dog’s coat to normalize the pH balance of its skin.'\"\n    },\n    {\n      \"text\": \"Vinegar can be used to repel fleas by spraying a dog's coat with apple cider vinegar.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 includes: 'Spray your dog's coat to repel fleas.'\"\n    },\n    {\n      \"text\": \"Vinegar can be used to soothe itchy ears by using a diluted solution of apple cider vinegar (50% water, 50% vinegar) on a cotton swab or gauze pad.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Diluting apple cider vinegar with 50 percent water provides a solution for... itchy ears. Just use a cotton swab or gauze pad soaked in the diluted vinegar.'\"\n    },\n    {\n      \"text\": \"Vinegar can be used to clean a dog's ears by using apple cider vinegar.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 includes: 'Clean out your dog's ears using ACV.'\"\n    },\n    {\n      \"text\": \"Vinegar can be used to fight fleas by bathing a dog in a soap mixture that includes apple cider vinegar.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 includes: 'Bathe in ACV-soap mixture to fight fleas.'\"\n    },\n    {\n      \"text\": \"Vinegar can be used to remove fleas using a flea comb after bathing a dog in an apple cider vinegar soap mixture.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 includes: 'Use a flea comb to remove the fleas.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 730,
+      "completion_tokens": 538,
+      "total_tokens": 1268,
+      "cost": 0.0003776,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003776,
+        "upstream_inference_prompt_cost": 0.00017316,
+        "upstream_inference_completions_cost": 0.00020444
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 24.021900200023083
+}

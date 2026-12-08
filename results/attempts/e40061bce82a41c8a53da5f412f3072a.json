@@ -1,0 +1,51 @@
+{
+  "attempt_id": "e40061bce82a41c8a53da5f412f3072a",
+  "started_utc": "2026-12-07T12:01:54.563229+00:00",
+  "raw_response": {
+    "id": "gen-1796644914-2jQMuDGra0SciqrkPu6V",
+    "object": "chat.completion",
+    "created": 1796644914,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"All factual assertions in the answer are directly supported by the evidence, which defines leasing, identifies lessee and lessor, and describes payments and terms.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 601,
+      "completion_tokens": 46,
+      "total_tokens": 647,
+      "cost": 0.00016542,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00016542,
+        "upstream_inference_prompt_cost": 0.00014794,
+        "upstream_inference_completions_cost": 1.748e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 3.1709335999912582
+}

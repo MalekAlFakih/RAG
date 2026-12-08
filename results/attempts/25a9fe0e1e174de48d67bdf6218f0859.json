@@ -1,0 +1,51 @@
+{
+  "attempt_id": "25a9fe0e1e174de48d67bdf6218f0859",
+  "started_utc": "2026-12-07T11:54:34.671260+00:00",
+  "raw_response": {
+    "id": "gen-1796644474-VI5gYOywHSOaOa987zyG",
+    "object": "chat.completion",
+    "created": 1796644474,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Avoid physical contact that could be misinterpreted as fondling or sexual activity.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'Avoid physical contact that eludes to sexual activity or can be misconstrued as fondling.'\"\n    },\n    {\n      \"text\": \"If your coworker is consistently staring at you, it may be a sign that they are interested in you.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'If it always seems your co-worker is staring at you... that’s a sign.'\"\n    },\n    {\n      \"text\": \"If your coworker smiles at you excessively, even when there is no apparent reason to do so, it may be a sign of flirtation.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'If you notice a co-worker always smiles at you... when there is no good reason for it, she may like you.'\"\n    },\n    {\n      \"text\": \"If your coworker consistently finds reasons to be near you or seek you out discreetly, it may indicate that they have feelings for you.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'If she, or he, is constantly at your desk and seeking you out discreetly, it’s a guarantee that the person likes you.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1007,
+      "completion_tokens": 319,
+      "total_tokens": 1326,
+      "cost": 0.0003664,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003664,
+        "upstream_inference_prompt_cost": 0.00024518,
+        "upstream_inference_completions_cost": 0.00012122
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 11.466984900005627
+}

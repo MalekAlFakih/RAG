@@ -1,0 +1,51 @@
+{
+  "attempt_id": "c82221254f564884ba36ec5cea7742b2",
+  "started_utc": "2026-12-07T11:54:25.964465+00:00",
+  "raw_response": {
+    "id": "gen-1796644465-niCsgpB8VsZgKGstQu0F",
+    "object": "chat.completion",
+    "created": 1796644465,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To breed a Shugabeats in My Singing Monsters, you need to first obtain a Shugabush monster from the Shugabush Island.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states: 'You must obtain the Shugabush Monster from the other island.'\"\n    },\n    {\n      \"text\": \"Then, hatch the eggs obtained and purchase the breeding structure.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states: 'Doing this will turn your Shugabush Monsters into an egg then you will need to hatch them and then buy the breeding structure.'\"\n    },\n    {\n      \"text\": \"Finally, use a Shugabush and a Furcorn in the breeding structure to create a Shugabeats monster.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states: 'breed them using the combination below... you need to use the Shugabush and the Furcorn in the Shugabush Island breeding structure to get this monster.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 697,
+      "completion_tokens": 243,
+      "total_tokens": 940,
+      "cost": 0.00025692,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025692,
+        "upstream_inference_prompt_cost": 0.00016458,
+        "upstream_inference_completions_cost": 9.234e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 7.410029199993005
+}

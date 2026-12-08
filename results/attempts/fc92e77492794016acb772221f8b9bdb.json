@@ -1,0 +1,51 @@
+{
+  "attempt_id": "fc92e77492794016acb772221f8b9bdb",
+  "started_utc": "2026-12-07T12:04:39.674446+00:00",
+  "raw_response": {
+    "id": "gen-1796645079-X0AwLBeNFT2duQJqdxk5",
+    "object": "chat.completion",
+    "created": 1796645079,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"You can check if your taxes were filed by using the IRS2Go smartphone application.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states IRS2Go allows handling taxes online.\"\n    },\n    {\n      \"text\": \"You can check if your taxes were filed by checking online.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says you can check online for federal returns.\"\n    },\n    {\n      \"text\": \"You can check if your taxes were filed by phoning the IRS directly.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions checking by phoning the IRS.\"\n    },\n    {\n      \"text\": \"If you e-filed your taxes, you should be able to get a refund status within 72 hours.\",\n      \"supported\": true,\n      \"explanation\": \"Passages 1 and 2 both state this 72-hour timeframe.\"\n    },\n    {\n      \"text\": \"If you mailed your taxes, you will have to wait 3 or 4 weeks after mailing in your taxes.\",\n      \"supported\": true,\n      \"explanation\": \"Passages 1 and 2 both state this 3-4 week wait.\"\n    },\n    {\n      \"text\": \"You'll need your Social Security number, your tax filing status and the amount of any refund due to check the status of your return.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists these three required items.\"\n    },\n    {\n      \"text\": \"Most tax software will send you an email confirmation when the IRS accepts your tax return.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states this, conditional on providing an email address.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 781,
+      "completion_tokens": 391,
+      "total_tokens": 1172,
+      "cost": 0.000335,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000335,
+        "upstream_inference_prompt_cost": 0.00018642,
+        "upstream_inference_completions_cost": 0.00014858
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.33934579999186
+}

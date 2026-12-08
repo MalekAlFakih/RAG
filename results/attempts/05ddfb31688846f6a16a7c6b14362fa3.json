@@ -1,0 +1,51 @@
+{
+  "attempt_id": "05ddfb31688846f6a16a7c6b14362fa3",
+  "started_utc": "2026-12-07T11:59:51.794018+00:00",
+  "raw_response": {
+    "id": "gen-1796644791-Pd8nWEzdbpUpgelZvkuF",
+    "object": "chat.completion",
+    "created": 1796644791,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"When you breathe in, the intercostal muscles contract, expanding the ribcage.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'the intercostal muscles contract, expanding the ribcage.'\"\n    },\n    {\n      \"text\": \"When you breathe in, the diaphragm contracts, pulling downwards to increase the volume of the chest.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'the diaphragm contracts, pulling downwards to increase the volume of the chest.'\"\n    },\n    {\n      \"text\": \"When you breathe in, pressure inside the chest is lowered and air is sucked into the lungs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'pressure inside the chest is lowered and air is sucked into the lungs.'\"\n    },\n    {\n      \"text\": \"When you breathe out, your diaphragm relaxes and moves upward into the chest cavity.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'your diaphragm relaxes and moves upward into the chest cavity.'\"\n    },\n    {\n      \"text\": \"When you breathe out, the intercostal muscles between the ribs also relax to reduce the space in the chest cavity.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'The intercostal muscles between the ribs also relax to reduce the space in the chest cavity.'\"\n    },\n    {\n      \"text\": \"When you breathe out, air rich in carbon dioxide is forced out of your lungs and windpipe, and then out of your nose or mouth.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'air rich in carbon dioxide is forced out of your lungs and windpipe, and then out of your nose or mouth.'\"\n    },\n    {\n      \"text\": \"When you breathe in, the lungs take in oxygen-rich air.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions 'air' or 'outside air' entering, but does not state it is oxygen-rich.\"\n    },\n    {\n      \"text\": \"When you breathe out, the lungs expel carbon dioxide-rich air.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states exhalation forces out 'air rich in carbon dioxide.'\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 700,
+      "completion_tokens": 521,
+      "total_tokens": 1221,
+      "cost": 0.00036334,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00036334,
+        "upstream_inference_prompt_cost": 0.00016536,
+        "upstream_inference_completions_cost": 0.00019798
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.010608999989927
+}

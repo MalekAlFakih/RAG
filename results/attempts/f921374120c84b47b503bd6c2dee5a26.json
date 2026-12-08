@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f921374120c84b47b503bd6c2dee5a26",
+  "started_utc": "2026-12-07T11:53:59.983557+00:00",
+  "raw_response": {
+    "id": "gen-1796644440-ytxQn1Bw01a4osohWmif",
+    "object": "chat.completion",
+    "created": 1796644440,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Hiking as a hobby has numerous benefits for both the body and the mind.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'Outdoor hiking has a myriad of benefits for both the body and the mind.'\"\n    },\n    {\n      \"text\": \"Hiking is an inexpensive and accessible activity.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says 'Hiking is inexpensive and easy to start.'\"\n    },\n    {\n      \"text\": \"Hiking can be enjoyed by individuals of all fitness levels.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'you can participate no matter how fit you currently are.'\"\n    },\n    {\n      \"text\": \"Hiking allows people to explore and discover beautiful natural areas.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions 'discovering these places' and 'wonderful hiking spots.'\"\n    },\n    {\n      \"text\": \"Hiking promotes a deeper connection with the environment.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions 'getting to know an area' and being in nature, but not a 'deeper connection.'\"\n    },\n    {\n      \"text\": \"Hiking has positive effects on mental health, reducing stress and anxiety.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states hiking has 'positive impact on combating the symptoms of stress and anxiety.'\"\n    },\n    {\n      \"text\": \"Hiking is a cardiovascular activity.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 explicitly says 'Hiking is a cardiovascular activity.'\"\n    },\n    {\n      \"text\": \"Hiking can improve overall fitness.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says hiking increases 'overall fitness.'\"\n    },\n    {\n      \"text\": \"Hiking can reduce the risk of heart disease.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states hiking reduces 'chances of heart disease.'\"\n    },\n    {\n      \"text\": \"Exposure to sunshine during hiking can increase vitamin D levels.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says 'Being exposed to sunshine will also increase your levels of vitamin D.'\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 610,
+      "completion_tokens": 519,
+      "total_tokens": 1129,
+      "cost": 0.00033918,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00033918,
+        "upstream_inference_prompt_cost": 0.00014196,
+        "upstream_inference_completions_cost": 0.00019722
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.14121899998281
+}

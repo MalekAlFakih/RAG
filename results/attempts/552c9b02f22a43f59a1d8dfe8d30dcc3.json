@@ -1,0 +1,51 @@
+{
+  "attempt_id": "552c9b02f22a43f59a1d8dfe8d30dcc3",
+  "started_utc": "2026-12-07T11:51:30.449307+00:00",
+  "raw_response": {
+    "id": "gen-1796644290-nH884G7kBYxWVTQB8hfb",
+    "object": "chat.completion",
+    "created": 1796644290,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims gas exchange occurs in the lungs before air reaches them, which contradicts evidence stating exchange happens after air is in the lungs. It also incorrectly lists gas exchange as a step in processing air before it reaches the lungs.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 709,
+      "completion_tokens": 61,
+      "total_tokens": 770,
+      "cost": 0.0001992,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001992,
+        "upstream_inference_prompt_cost": 0.00017602,
+        "upstream_inference_completions_cost": 2.318e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 6.365145999996457
+}

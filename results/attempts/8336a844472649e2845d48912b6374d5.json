@@ -1,0 +1,51 @@
+{
+  "attempt_id": "8336a844472649e2845d48912b6374d5",
+  "started_utc": "2026-12-07T11:52:54.366504+00:00",
+  "raw_response": {
+    "id": "gen-1796644374-w2BKbNPVfebvwJkpLCJC",
+    "object": "chat.completion",
+    "created": 1796644374,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"You can use the website pagesjaunes.fr to search for people in France.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 and 3 mention using pagesjaunes.fr, the French white pages.\"\n    },\n    {\n      \"text\": \"To search for someone in Paris or its suburbs, enter \\\"IDF\\\" (Ile de France) in the department or region field instead of typing Paris.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states to write IDF in the Dept/region field instead of typing Paris.\"\n    },\n    {\n      \"text\": \"Use the nom field to enter the last name of the person.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to enter the last name in the Nom field.\"\n    },\n    {\n      \"text\": \"You can also include their first name in the prenom field.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states you can enter a first name in Prenom.\"\n    },\n    {\n      \"text\": \"Provide address information, if known, in the ou section to refine your search.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to enter address information in the Ou section.\"\n    },\n    {\n      \"text\": \"Click \\\"trouver\\\" to search for the name.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 instructs to click Trouver to search.\"\n    },\n    {\n      \"text\": \"The search results will display name, address, and phone number for all listings that match your search criteria.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states results display name, address, and phone number.\"\n    },\n    {\n      \"text\": \"The effectiveness of these methods may depend on how up-to-date the information in the white pages is.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence discusses the effectiveness or timeliness of the white pages.\"\n    },\n    {\n      \"text\": \"The effectiveness of these methods may depend on whether the person has listed their contact information publicly.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence discusses effectiveness or public listing of information.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 919,
+      "completion_tokens": 500,
+      "total_tokens": 1419,
+      "cost": 0.00040398,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00040398,
+        "upstream_inference_prompt_cost": 0.00021398,
+        "upstream_inference_completions_cost": 0.00019
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 26.439374100009445
+}

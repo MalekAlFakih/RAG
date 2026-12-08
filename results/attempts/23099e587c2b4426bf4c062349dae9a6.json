@@ -1,0 +1,51 @@
+{
+  "attempt_id": "23099e587c2b4426bf4c062349dae9a6",
+  "started_utc": "2026-12-07T11:50:51.072294+00:00",
+  "raw_response": {
+    "id": "gen-1796644251-RVq8rP5DF7W5OKqUrFHa",
+    "object": "chat.completion",
+    "created": 1796644251,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"You can use the IRS2Go mobile application to check if taxes were filed.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states IRS2Go app allows handling taxes online.\"\n    },\n    {\n      \"text\": \"You can check online to see if taxes were filed.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence mentions checking status online.\"\n    },\n    {\n      \"text\": \"If you e-filed your taxes, you should be able to get a refund status within 72 hours.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says e-filing allows refund status within 72 hours.\"\n    },\n    {\n      \"text\": \"If you mailed your taxes, you will have to wait 3 or 4 weeks.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states mailing taxes requires waiting 3-4 weeks.\"\n    },\n    {\n      \"text\": \"You will need your Social Security number, tax filing status, and the amount of any refund due to check the status.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence lists these three items as required.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 749,
+      "completion_tokens": 263,
+      "total_tokens": 1012,
+      "cost": 0.00027804,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027804,
+        "upstream_inference_prompt_cost": 0.0001781,
+        "upstream_inference_completions_cost": 9.994e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 10.452406199998222
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f96d4936a14e4955ac533d9575b5f0a0",
+  "started_utc": "2026-12-07T11:48:11.334147+00:00",
+  "raw_response": {
+    "id": "gen-1796644091-IJfj3bdq43NM4GhJdCzy",
+    "object": "chat.completion",
+    "created": 1796644091,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"First, sterilize a needle with a flame as described in Passage 1.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'First sterilize the needle with a flame.'\"\n    },\n    {\n      \"text\": \"Next, obtain a blood sample by pricking your finger or using a blood donation kit.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions pricking finger but not a blood donation kit.\"\n    },\n    {\n      \"text\": \"This will require adult supervision, especially if you are doing it yourself.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'Level: Adult supervision.'\"\n    },\n    {\n      \"text\": \"Place a drop of blood towards one end of a clean glass slide as instructed in Passage 2.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Put a drop of blood toward one end of a slide.'\"\n    },\n    {\n      \"text\": \"Take another clean slide and, holding it at an angle of about 45 degrees, touch the blood with one end of the slide so that the blood runs along the edge of the slide through capillary action.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 describes holding at 45 deg and capillary action.\"\n    },\n    {\n      \"text\": \"Gently push the blood along the length of the first slide to produce a thin smear of blood.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Push carefully along the length of the first slide to produce a thin smear.'\"\n    },\n    {\n      \"text\": \"Repeat this step to make two smears.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Make 2 smears.'\"\n    },\n    {\n      \"text\": \"Allow the smears to air dry completely before labeling them clearly and placing them in the provided slide transport containers as suggested in Passage 3.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'allow to air dry, and label clearly. Once dried place in the provided slide transport containers.'\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 747,
+      "completion_tokens": 491,
+      "total_tokens": 1238,
+      "cost": 0.00036416,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00036416,
+        "upstream_inference_prompt_cost": 0.00017758,
+        "upstream_inference_completions_cost": 0.00018658
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 19.863551300019026
+}

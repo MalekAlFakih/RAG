@@ -1,0 +1,51 @@
+{
+  "attempt_id": "e95f25ebdf6247b4a1efdab0c096374b",
+  "started_utc": "2026-12-07T12:00:34.612351+00:00",
+  "raw_response": {
+    "id": "gen-1796644834-zY5V6OESE9U1IZcVD1TR",
+    "object": "chat.completion",
+    "created": 1796644834,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims dark brown Sperry shoes won't be affected by water, but the evidence only says getting them wet is 'no big deal' and not to 'think twice about it,' not that they are unaffected.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 530,
+      "completion_tokens": 60,
+      "total_tokens": 590,
+      "cost": 0.00015228,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00015228,
+        "upstream_inference_prompt_cost": 0.00012948,
+        "upstream_inference_completions_cost": 2.28e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 11.434398699988378
+}

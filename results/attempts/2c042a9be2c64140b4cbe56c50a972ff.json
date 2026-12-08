@@ -1,0 +1,51 @@
+{
+  "attempt_id": "2c042a9be2c64140b4cbe56c50a972ff",
+  "started_utc": "2026-12-07T11:49:24.306057+00:00",
+  "raw_response": {
+    "id": "gen-1796644164-uXlzShLKPn24WZ4SuXI8",
+    "object": "chat.completion",
+    "created": 1796644164,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The average temperature for Tallahassee, Florida is 79 degrees Fahrenheit.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence says average high temperature is 79°F, not average temperature.\"\n    },\n    {\n      \"text\": \"The average low temperature is 56 degrees Fahrenheit.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states average low is 56 degrees.\"\n    },\n    {\n      \"text\": \"Freezing temperatures occur sporadically from November to March.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence confirms freezing temperatures happen sporadically November to March.\"\n    },\n    {\n      \"text\": \"Two or three nights on average drop to 20 degrees Fahrenheit or lower.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says two or three nights average drop to 20°F or lower.\"\n    },\n    {\n      \"text\": \"It's a rare event for the temperature to never rise above 32 degrees Fahrenheit.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states a day when temperature never rises above 32°F is rare, typically once a decade.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 606,
+      "completion_tokens": 264,
+      "total_tokens": 870,
+      "cost": 0.00024124,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00024124,
+        "upstream_inference_prompt_cost": 0.00014092,
+        "upstream_inference_completions_cost": 0.00010032
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 9.859723800007487
+}

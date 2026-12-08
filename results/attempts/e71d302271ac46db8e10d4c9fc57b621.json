@@ -1,0 +1,51 @@
+{
+  "attempt_id": "e71d302271ac46db8e10d4c9fc57b621",
+  "started_utc": "2026-12-07T11:52:26.157956+00:00",
+  "raw_response": {
+    "id": "gen-1796644367-9k2D2phx4UNQ4AYcZh4n",
+    "object": "chat.completion",
+    "created": 1796644367,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Check inside and behind the dog's ears and around its eyes, which are common hiding places for ticks.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states to check inside and behind ears and around eyes as favorite tick hiding places.\"\n    },\n    {\n      \"text\": \"Use tick control products recommended by a veterinarian to prevent ticks from attaching to the dog.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says use tick control products and veterinarian can advise on the best product.\"\n    },\n    {\n      \"text\": \"Remove ticks from the dog using a pair of tweezers to grasp the head of the tick where it attaches to the skin.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 instructs to use tweezers to grasp the head of the tick where it attaches.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 825,
+      "completion_tokens": 204,
+      "total_tokens": 1029,
+      "cost": 0.00026706,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00026706,
+        "upstream_inference_prompt_cost": 0.00018954,
+        "upstream_inference_completions_cost": 7.752e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 33.16499310001382
+}

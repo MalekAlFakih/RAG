@@ -1,0 +1,51 @@
+{
+  "attempt_id": "d696d1baec8a43c9a38ca7cbde5f4faf",
+  "started_utc": "2026-12-07T11:47:51.528760+00:00",
+  "raw_response": {
+    "id": "gen-1796644071-CazgORDQFHnedmE9PfUh",
+    "object": "chat.completion",
+    "created": 1796644071,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"You can use your mobile phone to check the status of a tax return using the IRS2Go application available on the Apple App Store.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states you can use your mobile phone with IRS2Go, available on the Apple App Store.\"\n    },\n    {\n      \"text\": \"You can check the status online through the IRS website.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions checking online for federal tax returns.\"\n    },\n    {\n      \"text\": \"To check online, you will need your Social Security number, tax filing status, and the amount of any refund due.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists these requirements for checking status.\"\n    },\n    {\n      \"text\": \"You can call the IRS at 1-800-829-1954 to check the status of your tax return.\",\n      \"supported\": false,\n      \"explanation\": \"The evidence does not provide this specific phone number.\"\n    },\n    {\n      \"text\": \"When calling, make sure to have your Social Security number and tax filing status ready.\",\n      \"supported\": false,\n      \"explanation\": \"While likely, the evidence does not specify requirements for phone checks.\"\n    },\n    {\n      \"text\": \"If you used tax software to prepare and file your taxes, you can check the status of your return through the software's application.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says tax software typically has an application to check return status.\"\n    },\n    {\n      \"text\": \"Most tax software programs will send you an email confirmation when the IRS accepts your tax return.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states most tax software will send an email confirmation upon IRS acceptance.\"\n    },\n    {\n      \"text\": \"It takes time for the IRS to process tax returns, so it's important to give them adequate time before checking on the status of your refund.\",\n      \"supported\": true,\n      \"explanation\": \"Passages 1 and 2 both mention giving the IRS adequate time.\"\n    },\n    {\n      \"text\": \"If you e-filed your taxes, you should be able to get a refund status within 72 hours.\",\n      \"supported\": true,\n      \"explanation\": \"Passages 1 and 2 state refund status is available within 72 hours for e-filed taxes.\"\n    },\n    {\n      \"text\": \"If you mailed your taxes, you will have to wait 3 or 4 weeks after mailing in your taxes.\",\n      \"supported\": true,\n      \"explanation\": \"Passages 1 and 2 specify waiting 3 or 4 weeks after mailing.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 938,
+      "completion_tokens": 605,
+      "total_tokens": 1543,
+      "cost": 0.00045714,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00045714,
+        "upstream_inference_prompt_cost": 0.00022724,
+        "upstream_inference_completions_cost": 0.0002299
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 30.257233199983602
+}

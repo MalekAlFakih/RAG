@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b040d6d7ea9e444da18771c1351c5862",
+  "started_utc": "2026-12-07T12:01:29.016462+00:00",
+  "raw_response": {
+    "id": "gen-1796644889-GCvMoGbW4SJ7M3WRXgBr",
+    "object": "chat.completion",
+    "created": 1796644889,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"According to Matthew 22:39, we should love our neighbors as ourselves and serve others, even if they do not treat us well.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 cites Matthew 22:39 and states we show love even to those who do not treat us well.\"\n    },\n    {\n      \"text\": \"Serving others is an inherent part of living a Christian life and showing love and kindness to everyone.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says 'The Christian life is one of service to others, where we show love and kindness to everyone.'\"\n    },\n    {\n      \"text\": \"Luke 4:8 states that serving God is an obvious aspect of our relationship with Him.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says 'The fact that we should serve God is obvious in Scripture (see Luke 4:8).'\"\n    },\n    {\n      \"text\": \"The Bible teaches that our motivation for serving God should be rooted in our knowledge of Him and our desire to love and serve Him in return.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states we serve because we know Him, and knowing Him leads to a desire to serve and love Him in return.\"\n    },\n    {\n      \"text\": \"As we get to know God better, we will naturally desire to serve Him (John 16:13).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says 'Ask the Holy Spirit to reveal more of God to you (John 16:13). When we truly know God... our natural response is a desire to love and serve Him.'\"\n    },\n    {\n      \"text\": \"If we serve others solely for personal gain or recognition, we are not serving properly.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'If we are serving others for those reasons, we are not serving or loving properly.'\"\n    },\n    {\n      \"text\": \"We should serve others out of love and without any expectations of reward or recognition (Matthew 22:39).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says we should serve 'with no stipulations or expectations of anything in return.' Passage 1 cites Matthew 22:39 for love.\"\n    },\n    {\n      \"text\": \"This approach to serving others will bring greater rewards and joy, as we serve with no stipulations or expectations of anything in return.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 'our rewards are so much greater than if we were to serve with self-serving motives.'\"\n    },\n    {\n      \"text\": \"We should serve others because it is an essential part of living a Christian life.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says 'The Christian life is one of service to others.'\"\n    },\n    {\n      \"text\": \"Serving others brings us closer to God.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence states serving others brings us closer to God.\"\n    },\n    {\n      \"text\": \"Serving others is a way to demonstrate our love and kindness to others without expecting anything in return.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions showing love and kindness; Passage 3 says serve with no expectations.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 993,
+      "completion_tokens": 752,
+      "total_tokens": 1745,
+      "cost": 0.0005273,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005273,
+        "upstream_inference_prompt_cost": 0.00024154,
+        "upstream_inference_completions_cost": 0.00028576
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 30.55975600000238
+}

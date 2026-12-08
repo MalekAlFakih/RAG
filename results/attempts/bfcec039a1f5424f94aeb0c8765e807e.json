@@ -1,0 +1,51 @@
+{
+  "attempt_id": "bfcec039a1f5424f94aeb0c8765e807e",
+  "started_utc": "2026-12-07T11:53:09.410768+00:00",
+  "raw_response": {
+    "id": "gen-1796644389-JOa2KZnl9cWtuusgEgAf",
+    "object": "chat.completion",
+    "created": 1796644389,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Preheat the oven to 300 degrees F (150 degrees C).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Preheat an oven to 300 degrees F (150 degrees C).'\"\n    },\n    {\n      \"text\": \"Torn pieces of bread are pushed through the shredding disk of a food processor to create coarse crumbs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Push torn pieces of bread through the shredding disk of a food processor to make coarse crumbs.'\"\n    },\n    {\n      \"text\": \"The crumbs are spread on a baking sheet.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Spread the crumbs on a baking sheet.'\"\n    },\n    {\n      \"text\": \"The sheet is baked in the preheated oven until the crumbs are dry but not toasted, for 6 to 8 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Bake in preheated oven until crumbs are dry but not toasted, 6 to 8 minutes.'\"\n    },\n    {\n      \"text\": \"The sheet is shaken twice during baking to ensure even drying.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Shake the sheet twice during baking in order to evenly dry crumbs.'\"\n    },\n    {\n      \"text\": \"After baking, the crumbs are removed from the oven and allowed to cool completely.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Remove from the oven and cool completely.'\"\n    },\n    {\n      \"text\": \"Pushing chunks of white bread through the shredding disk of a food processor to create coarse crumbs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Push chunks of white bread through the shredding disk of a food processor to make coarse crumbs.'\"\n    },\n    {\n      \"text\": \"Spreading the crumbs on a baking sheet and baking at 300 degrees F until the crumbs are dry but not toasted, for 6 to 8 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Spread the crumbs on a baking sheet and bake at 300 F degrees until the crumbs are dry but not toasted, about 6 to 8 minutes.'\"\n    },\n    {\n      \"text\": \"Shaking the sheet twice during baking.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Shake the sheet twice during baking.'\"\n    },\n    {\n      \"text\": \"Being careful not to let the crumbs brown.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Be careful not to let the crumbs brown!'\"\n    },\n    {\n      \"text\": \"Passage 3 provides a third method for making panko crumbs, which involves blending the ingredients in a blender carafe and baking them on half sheet pans until they are crisp and lightly browned.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 describes blending ingredients in a blender carafe and baking on half sheet pans until crisp and lightly browned.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 980,
+      "completion_tokens": 712,
+      "total_tokens": 1692,
+      "cost": 0.0005004,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005004,
+        "upstream_inference_prompt_cost": 0.00022984,
+        "upstream_inference_completions_cost": 0.00027056
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 22.887191399990115
+}

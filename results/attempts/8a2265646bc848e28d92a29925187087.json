@@ -1,0 +1,51 @@
+{
+  "attempt_id": "8a2265646bc848e28d92a29925187087",
+  "started_utc": "2026-12-07T12:05:32.903934+00:00",
+  "raw_response": {
+    "id": "gen-1796645132-0UmjfjGPm3WDQuNVU3hZ",
+    "object": "chat.completion",
+    "created": 1796645132,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The weather in Wellesley varies.\",\n      \"supported\": true,\n      \"explanation\": \"The evidence shows different forecasts for different days, indicating variation.\"\n    },\n    {\n      \"text\": \"On Aug 18, the forecast was 83 degrees and sunny.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states Aug 18 forecast is 83 degrees and Sunny.\"\n    },\n    {\n      \"text\": \"On Aug 18, there was a 42% chance of rain.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states Aug 18 has 42 percentage chance of rain.\"\n    },\n    {\n      \"text\": \"On Aug 18, winds were from the West-Southwest.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states Aug 18 winds from the West-Southwest.\"\n    },\n    {\n      \"text\": \"On Aug 19, the forecast was 83 degrees and sunny.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states Aug 19 forecast is 83 degrees and Sunny.\"\n    },\n    {\n      \"text\": \"On Aug 19, there was a 42% chance of rain.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states Aug 19 has 42 percentage chance of rain.\"\n    },\n    {\n      \"text\": \"On Aug 19, winds were from the Northwest.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states Aug 19 winds from the Northwest.\"\n    },\n    {\n      \"text\": \"On Aug 21, it was expected to be 81 degrees and sunny.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states Aug 21 forecast is 81 degrees and Sunny.\"\n    },\n    {\n      \"text\": \"On Aug 21, there was a 36% chance of rain.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states Aug 21 has 36 percentage chance of rain.\"\n    },\n    {\n      \"text\": \"On Aug 21, winds were from the South.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states Aug 21 winds from the South.\"\n    },\n    {\n      \"text\": \"On Aug 22, the forecast was 77 degrees.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states Aug 22 forecast is 77 degrees.\"\n    },\n    {\n      \"text\": \"On Aug 22, the forecast was moderate or heavy rain and thunder.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states Aug 22 is Moderate or heavy rain in area with thunder.\"\n    },\n    {\n      \"text\": \"On Aug 22, there was a 52% chance of rain.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states Aug 22 has 52 percentage chance of rain.\"\n    },\n    {\n      \"text\": \"On Aug 22, winds were from the South.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states Aug 22 winds from the South.\"\n    },\n    {\n      \"text\": \"On Aug 23, it was expected to be 82 degrees and sunny.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states Aug 23 forecast is 82 degrees and Sunny.\"\n    },\n    {\n      \"text\": \"On Aug 23, there was a 39% chance of rain.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states Aug 23 has 39 percentage chance of rain.\"\n    },\n    {\n      \"text\": \"On Aug 23, winds were from the North-Northwest.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states Aug 23 winds from the North-Northwest.\"\n    },\n    {\n      \"text\": \"On Aug 24, the forecast was 79 degrees and sunny.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states Aug 24 forecast is 79 degrees and Sunny.\"\n    },\n    {\n      \"text\": \"On Aug 24, there was a 28% chance of rain.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states Aug 24 has 28 percentage chance of rain.\"\n    },\n    {\n      \"text\": \"On Aug 24, winds were from the North-Northeast.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states Aug 24 winds from the North-Northeast.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 668,
+      "completion_tokens": 1017,
+      "total_tokens": 1685,
+      "cost": 0.0005435,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005435,
+        "upstream_inference_prompt_cost": 0.00015704,
+        "upstream_inference_completions_cost": 0.00038646
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 43.66712470000493
+}

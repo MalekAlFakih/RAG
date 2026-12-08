@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f5e2d1eac3b14b5e8d4e055116ad077d",
+  "started_utc": "2026-12-07T11:57:04.453737+00:00",
+  "raw_response": {
+    "id": "gen-1796644624-BndZh77fswEbUMU0zR3P",
+    "object": "chat.completion",
+    "created": 1796644624,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Divide the number of gussets needed in half, which means 2 gussets for each side seam.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'you’ll be making two gussets: one for each side seam, so that is why you divide the number in half.'\"\n    },\n    {\n      \"text\": \"Measure out and mark two points on the left side of the dress and two points on the right side, leaving room for the zipper.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions measuring dots for gussets but not specifying 'two points on each side' or 'leaving room for the zipper'.\"\n    },\n    {\n      \"text\": \"Trace the pattern onto the remaining fabric and cut out the pieces.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'Trace all pattern to the rest of the fabric and cut.'\"\n    },\n    {\n      \"text\": \"Sew a zipper sandwich by placing a piece of lining fabric face up, followed by the zipper and then the outer fabric, right side facing down.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 describes making a zipper sandwich with lining, zipper, and outer fabric.\"\n    },\n    {\n      \"text\": \"Align the three edges and sew across the top between the edge of the zipper sandwich and the zipper teeth (closer to the zipper feet).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 'Line up the three edges. With a zipper foot sew across the top between the edge of your zipper sandwich and the zipper teeth (closer to the zipper feet).'\"\n    },\n    {\n      \"text\": \"Repeat this step for the other side of the zipper.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says 'Repeat this for the other side(edge) of the zipper.'\"\n    },\n    {\n      \"text\": \"Pin the zipper gusset to the zipper with the right sides facing each other, leaving about 1/4\\\" space from the center.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'Pin the zipper gusset to the zipper (1/4″ away from the center) with right side facing each other.'\"\n    },\n    {\n      \"text\": \"Use a zipper foot to sew a line near the seam line to secure the position.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 'Change the presser foot to zipper foot, sew a line near to the seam line to secure the position.'\"\n    },\n    {\n      \"text\": \"Flip the lining to the bottom of the main zipper gusset and stitch on the seam line.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'Flip the lining to the bottom of main zipper gusset, top stitch near the seam line.'\"\n    },\n    {\n      \"text\": \"Repeat sewing the other side of the zipper gusset.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 'Repeat sewing another side of the zipper gusset.'\"\n    },\n    {\n      \"text\": \"The width of the zipper between the gussets should measure 1/2\\\".\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'The width of the zipper in between the gusset should measure 1/2″.'\"\n    },\n    {\n      \"text\": \"Switch back to a normal foot and stitch on the seam allowance around the zipper gusset so that the main and lining fabric attach together neatly.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 'Change the presser foot back to normal foot, stitch on the seam allowance around the zipper gusset so that the main and lining fabric attach together nicely.'\"\n    },\n    {\n      \"text\": \"Stitch lightly on the piping seam allowance at the curve.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'lip lightly on the piping seam allowance at the curve.' (Likely 'slip' or 'stitch' typo; context supports stitching.)\"\n    },\n    {\n      \"text\": \"Place the zipper gusset on the pencil case body with the ends aligned to the center markings.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 'Place the zipper gusset on the pencil case body, with the ends align to the center markings.'\"\n    },\n    {\n      \"text\": \"Sew from the marking to the marking at both ends.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'Sew from marking to marking at both ends.'\"\n    },\n    {\n      \"text\": \"Add any additional decorative elements such as buttons or elastic.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention adding decorative elements like buttons or elastic.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1245,
+      "completion_tokens": 1123,
+      "total_tokens": 2368,
+      "cost": 0.0007338,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0007338,
+        "upstream_inference_prompt_cost": 0.00030706,
+        "upstream_inference_completions_cost": 0.00042674
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 51.36839150000014
+}

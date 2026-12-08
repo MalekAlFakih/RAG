@@ -1,0 +1,51 @@
+{
+  "attempt_id": "0db514877b5148d4b9e036238ed88c9f",
+  "started_utc": "2026-12-07T11:48:06.332934+00:00",
+  "raw_response": {
+    "id": "gen-1796644086-0YCE1QH7p7s0eRM1Lq7d",
+    "object": "chat.completion",
+    "created": 1796644086,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims jalapenos 'increase metabolism and burn calories' and 'improve cardiovascular health', but the evidence only states they 'may help prevent heart disease' and are 'a spicy weight loss alternative' without specifying mechanisms.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 654,
+      "completion_tokens": 62,
+      "total_tokens": 716,
+      "cost": 0.00018528,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00018528,
+        "upstream_inference_prompt_cost": 0.00016172,
+        "upstream_inference_completions_cost": 2.356e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 8.473917899973458
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "0130d6ffadeb4083bd8ad94d037da8fa",
+  "started_utc": "2026-12-07T11:54:50.800861+00:00",
+  "raw_response": {
+    "id": "gen-1796644490-WUymdcZGDibyQQFMifEN",
+    "object": "chat.completion",
+    "created": 1796644490,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Install a recirculating pump.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 describes recirculating pumps that pull hot water and return cool water.\"\n    },\n    {\n      \"text\": \"Recirculating pumps can rapidly pull hot water from the water heater and send cool water from the hot water lines back to the water heater to be reheated and reused.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states this directly.\"\n    },\n    {\n      \"text\": \"These pumps can be controlled by a button, timer, or motion sensor.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says demand systems can be controlled by a button, timer, or motion sensor.\"\n    },\n    {\n      \"text\": \"Use a hot water circulation pump.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 describes a hot water circulation pump.\"\n    },\n    {\n      \"text\": \"A hot water circulation pump can send cool water in the pipes back to the water heater through a return line.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states this directly.\"\n    },\n    {\n      \"text\": \"Running a hot water circulation pump continuously can consume a significant amount of energy.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 indicates a pump running all the time might use 400-800 KWH/year.\"\n    },\n    {\n      \"text\": \"It may be more cost-effective to only run the pump when needed, such as when you turn on the faucet.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not compare cost-effectiveness or recommend when to run the pump.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 687,
+      "completion_tokens": 388,
+      "total_tokens": 1075,
+      "cost": 0.0003011,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003011,
+        "upstream_inference_prompt_cost": 0.00015366,
+        "upstream_inference_completions_cost": 0.00014744
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 15.306199399987236
+}

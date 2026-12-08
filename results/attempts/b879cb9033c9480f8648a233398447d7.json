@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b879cb9033c9480f8648a233398447d7",
+  "started_utc": "2026-12-07T11:47:52.223246+00:00",
+  "raw_response": {
+    "id": "gen-1796644072-PDG9MvVuFUCaWe91kizQ",
+    "object": "chat.completion",
+    "created": 1796644072,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The main difference between sirloin steak and porterhouse steak is their location within the sirloin muscle.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention 'sirloin muscle' or compare locations within it.\"\n    },\n    {\n      \"text\": \"Sirloin steaks are cut from the back of the animal.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 'sirloin steak is a steak cut from the back of the animal.'\"\n    },\n    {\n      \"text\": \"Sirloin steaks continue off the short loin from which other cuts such as T-bone and porterhouse steaks are made.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says it is 'cut from the rear back portion... continuing off the short loin from which T-bone, porterhouse, and club steaks are cut.'\"\n    },\n    {\n      \"text\": \"Porterhouse steaks are specifically carved from the larger portion of the tenderloin.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 'Porterhouse... is carved from the larger portion of the tenderloin.'\"\n    },\n    {\n      \"text\": \"Porterhouse steaks have more of the tenderloin or fillet compared to T-bone steaks.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says 'Porterhouse steaks... contain a bit more of the tenderloin or fillet than T-Bone steaks.'\"\n    },\n    {\n      \"text\": \"Both sirloin and porterhouse steaks may be referred to as the same thing or as a large version of the T-bone due to their similarity in appearance and taste.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not state sirloin and porterhouse are referred to as the same or as a large T-bone.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 793,
+      "completion_tokens": 437,
+      "total_tokens": 1230,
+      "cost": 0.0003556,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003556,
+        "upstream_inference_prompt_cost": 0.00018954,
+        "upstream_inference_completions_cost": 0.00016606
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 24.68300309998449
+}

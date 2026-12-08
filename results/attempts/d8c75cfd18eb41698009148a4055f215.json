@@ -1,0 +1,51 @@
+{
+  "attempt_id": "d8c75cfd18eb41698009148a4055f215",
+  "started_utc": "2026-12-07T12:07:30.467593+00:00",
+  "raw_response": {
+    "id": "gen-1796645250-qIsYZrniLmsBhAl1kOLf",
+    "object": "chat.completion",
+    "created": 1796645250,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Apply a basecoat of flat or satin paint to the wood surface.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Paint your wood piece with a basecoat of flat or satin paint'.\"\n    },\n    {\n      \"text\": \"Satin paint is easier to work with.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'satin paint is easier to work with'.\"\n    },\n    {\n      \"text\": \"Flat paint will give a more aged look.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'flat paint results in an older look'.\"\n    },\n    {\n      \"text\": \"Mix paint that is two shades darker than the basecoat with an equal amount of glaze.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Mix paint that’s two shades darker than your basecoat with an equal amount of glaze'.\"\n    },\n    {\n      \"text\": \"Once the basecoat is dry, drizzle a crumpled rag or plastic bag in the glaze mixture to achieve an aged appearance.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Once your basecoat dries, drip a crumpled rag or plastic bag in the glaze mixture'.\"\n    },\n    {\n      \"text\": \"Layer stain on top of the paint to create a cool effect.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 1 discusses layering stain for a cool effect, but not on top of paint.\"\n    },\n    {\n      \"text\": \"This technique involves applying multiple layers of stain and allowing them to dry between coats.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 1 mentions layering stain but does not specify multiple layers drying between coats.\"\n    },\n    {\n      \"text\": \"Use a palette knife to spread a mixture of molding paste and a rust or dull color on a canvas, letting it dry before adding additional layers.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 2 describes this for a canvas, not for wood.\"\n    },\n    {\n      \"text\": \"This can help create an embossed design with an antique finish.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 2 mentions an embossed design, but not specifically for wood or an antique finish.\"\n    },\n    {\n      \"text\": \"Apply a thin layer of burnt sienna or a similar color to give the wood a vintage look.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 2 mentions burnt sienna on a canvas, not on wood.\"\n    },\n    {\n      \"text\": \"Dabbing the paint with a paper towel or cloth can help remove excess paint and achieve a more subtle, aged appearance.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 2 describes dabbing on a canvas, not on wood.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1026,
+      "completion_tokens": 655,
+      "total_tokens": 1681,
+      "cost": 0.00049902,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00049902,
+        "upstream_inference_prompt_cost": 0.00025012,
+        "upstream_inference_completions_cost": 0.0002489
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 30.696609700011322
+}

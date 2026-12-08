@@ -1,0 +1,51 @@
+{
+  "attempt_id": "e394ffbe7557467ca2806b2b3bda0a51",
+  "started_utc": "2026-12-07T11:48:10.033869+00:00",
+  "raw_response": {
+    "id": "gen-1796644090-0uyQyTq8wJIq6lJKxvs4",
+    "object": "chat.completion",
+    "created": 1796644090,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Ad hominem fallacy refers to attacking an argument by attacking the character, motive, or other attribute of the person making the argument, rather than attacking the argument directly.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 defines ad hominem as an attack on an argument by attacking the person's character, motive, or other attribute.\"\n    },\n    {\n      \"text\": \"Poisoning the well fallacy is a specific type of ad hominem attack that occurs before the merits of a case can be considered, and it redirects the discussion to the faults of one of the parties.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states poisoning the well is an ad hominem attack that happens before considering the case's merits and redirects to faults.\"\n    },\n    {\n      \"text\": \"Ad hominem fallacy is a broader term that encompasses various types of attacks on the person making the argument.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 calls poisoning the well an ad hominem attack, implying ad hominem is broader.\"\n    },\n    {\n      \"text\": \"Poisoning the well fallacy is a specific type of ad hominem attack that focuses on the person's integrity or intelligence.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 describes poisoning the well as an ad hominem attack on a person's integrity or intelligence.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 602,
+      "completion_tokens": 320,
+      "total_tokens": 922,
+      "cost": 0.00026148,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00026148,
+        "upstream_inference_prompt_cost": 0.00013988,
+        "upstream_inference_completions_cost": 0.0001216
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 12.054012699984014
+}

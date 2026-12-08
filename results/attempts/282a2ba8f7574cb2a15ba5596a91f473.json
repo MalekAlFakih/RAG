@@ -1,0 +1,51 @@
+{
+  "attempt_id": "282a2ba8f7574cb2a15ba5596a91f473",
+  "started_utc": "2026-12-07T11:49:26.492657+00:00",
+  "raw_response": {
+    "id": "gen-1796644166-Vi03l7lmxDGpP5X1rmGk",
+    "object": "chat.completion",
+    "created": 1796644166,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Severe osteoporosis refers to a condition where the bones have been significantly weakened to the point of causing symptoms such as back pain, loss of height, and fractures.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states osteoporosis symptoms include back pain, loss of height, and fractures after bones are weakened.\"\n    },\n    {\n      \"text\": \"According to passage 3, osteoporosis typically has no symptoms until significant bone damage has occurred, making it a \\\"silent disease\\\" until it reaches this advanced stage.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says osteoporosis has virtually no symptoms until severe bone damage occurs.\"\n    },\n    {\n      \"text\": \"Passage 2 also highlights that compression fractures of the spine are a common cause of osteoporosis pain, which can be severe and debilitating.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states the most common cause of osteoporosis pain is a spinal compression fracture.\"\n    },\n    {\n      \"text\": \"Therefore, severe osteoporosis is characterized by a high risk of fractures, particularly in the spine and hips, as well as persistent back pain and loss of height.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 notes fractures often occur in spine or hips, with symptoms like back pain and height loss.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 798,
+      "completion_tokens": 302,
+      "total_tokens": 1100,
+      "cost": 0.0003056,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003056,
+        "upstream_inference_prompt_cost": 0.00019084,
+        "upstream_inference_completions_cost": 0.00011476
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 11.842169899988221
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "175f1a1da3ac4c5482ed351a390e58d6",
+  "started_utc": "2026-12-07T12:05:44.536872+00:00",
+  "raw_response": {
+    "id": "gen-1796645144-hYawaZo3UhjuuzzFlJKo",
+    "object": "chat.completion",
+    "created": 1796645144,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer directly quotes the evidence, which states that patronage dividends and other distributions from a cooperative reported on Form 1099-PATR are reported on Schedule C, Schedule F, or Form 4835 of Form 1040.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 455,
+      "completion_tokens": 63,
+      "total_tokens": 518,
+      "cost": 0.00013392,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00013392,
+        "upstream_inference_prompt_cost": 0.00010998,
+        "upstream_inference_completions_cost": 2.394e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 3.7166339000104927
+}

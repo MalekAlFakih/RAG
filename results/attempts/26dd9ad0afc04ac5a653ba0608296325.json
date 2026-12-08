@@ -1,0 +1,51 @@
+{
+  "attempt_id": "26dd9ad0afc04ac5a653ba0608296325",
+  "started_utc": "2026-12-07T11:53:07.853515+00:00",
+  "raw_response": {
+    "id": "gen-1796644387-kpi4pUsoEewpFZPQlZFJ",
+    "object": "chat.completion",
+    "created": 1796644387,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"You can use a food processor or blender to shred or pulse bread into coarse crumbs.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 and 2 mention a food processor; passage 3 mentions a blender.\"\n        },\n        {\n            \"text\": \"You then bake them in a preheated oven until they are dry but not toasted.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 and 2 specify baking until dry but not toasted.\"\n        },\n        {\n            \"text\": \"Passage 1 states to push torn pieces of bread through the shredding disk of a food processor.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 line 2 matches this.\"\n        },\n        {\n            \"text\": \"Passage 1 states to spread the crumbs on a baking sheet and bake in a preheated oven until dry but not toasted, about 6 to 8 minutes.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 lines 3-4 match this.\"\n        },\n        {\n            \"text\": \"Passage 2 states to push chunks of white bread through the shredding disk of a food processor.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 line 1 matches this.\"\n        },\n        {\n            \"text\": \"Passage 2 states to spread the crumbs on a baking sheet and bake at 300°F until dry but not toasted, about 6 to 8 minutes.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 line 2 matches this.\"\n        },\n        {\n            \"text\": \"Passage 3 suggests preheating the oven to 300°F before making the crumbs.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 first line matches this.\"\n        },\n        {\n            \"text\": \"Passage 3 recommends using a blender carafe to pulse the bread until coarse crumbs form.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 line 2 matches this.\"\n        },\n        {\n            \"text\": \"Passage 3 states to spread the crumbs evenly on two half-sheet pans and bake until they just begin to brown and are crisp, about 5 minutes.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 line 3 matches this.\"\n        },\n        {\n            \"text\": \"Passage 3 states to cool the crumbs on the pans for 15 to 20 minutes.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 line 4 matches this.\"\n        },\n        {\n            \"text\": \"Passage 3 states to then transfer them to an airtight container and store at room temperature for up to 2 weeks.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 line 4 matches this.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 999,
+      "completion_tokens": 634,
+      "total_tokens": 1633,
+      "cost": 0.0004757,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004757,
+        "upstream_inference_prompt_cost": 0.00023478,
+        "upstream_inference_completions_cost": 0.00024092
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 28.33943389999331
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "de4f0cf3adf04d3382ed8729059b839c",
+  "started_utc": "2026-12-07T11:54:48.064326+00:00",
+  "raw_response": {
+    "id": "gen-1796644488-3Z622LsyKvqKt95SSbY0",
+    "object": "chat.completion",
+    "created": 1796644488,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"In Greek, the meaning of the name Teresa is \\\"reap\\\" or \\\"harvester\\\".\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'In Greek the meaning of the name Teresa is: Reap; from Therasia.'\"\n    },\n    {\n      \"text\": \"In Greek, the meaning of the name Teresa is \\\"reaper\\\".\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'In Greek the meaning of the name Theresa is: Reaper; from Therasia.'\"\n    },\n    {\n      \"text\": \"The name Teresa has uncertain etymology.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Teresa is...a name of uncertain etymology.'\"\n    },\n    {\n      \"text\": \"The name Teresa is thought to come from the Greek word \\\"therizein\\\" meaning \\\"to harvest, harvester\\\".\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'It is thought to come from the Greek “therizein” meaning “to harvest, harvester”...'\"\n    },\n    {\n      \"text\": \"The name Teresa is thought to come from the Greek word \\\"theros\\\" meaning \\\"summer\\\".\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: '...or from the Greek “theros” meaning “summer”.'\"\n    },\n    {\n      \"text\": \"The meaning of the name Teresa is related to harvesting or summer.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence supports meanings of reap, harvester, reaper, harvest, and summer.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 826,
+      "completion_tokens": 384,
+      "total_tokens": 1210,
+      "cost": 0.00034404,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00034404,
+        "upstream_inference_prompt_cost": 0.00019812,
+        "upstream_inference_completions_cost": 0.00014592
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 12.89017359999707
+}

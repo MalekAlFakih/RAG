@@ -1,0 +1,51 @@
+{
+  "attempt_id": "9dbfdafa9204440d8f786992c021b3d6",
+  "started_utc": "2026-12-07T11:56:19.628603+00:00",
+  "raw_response": {
+    "id": "gen-1796644579-8P1jh6NlS9udhqP4KMIy",
+    "object": "chat.completion",
+    "created": 1796644579,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Preheat an outdoor grill for medium-high heat.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states: 'Preheat an outdoor grill for medium-high heat.'\"\n    },\n    {\n      \"text\": \"Lightly oil the grate.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states: 'When hot, lightly oil grate.'\"\n    },\n    {\n      \"text\": \"Prick the bratwurst with a fork to prevent them from exploding as they cook.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states: 'Prick bratwurst with fork to prevent them from exploding as they cook.'\"\n    },\n    {\n      \"text\": \"Place the bratwurst in a large pot with onions, butter, and beer.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states: 'Place in a large stock pot with the onions, butter, and beer.'\"\n    },\n    {\n      \"text\": \"Place the pot over medium heat and simmer for 15 to 20 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states: 'Place pot over medium heat, and simmer for 15 to 20 minutes.'\"\n    },\n    {\n      \"text\": \"Remove the bratwurst from the beer mixture and continue cooking on the preheated grill for 10 to 14 minutes, turning occasionally.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states: 'Remove the bratwurst from the beer mixture' and 'Cook bratwurst on preheated grill for 10 to 14 minutes, turning occasionally.'\"\n    },\n    {\n      \"text\": \"Serve with the beer mixture as a topping or side.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states: 'Serve with the beer mixture as a topping or side.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 850,
+      "completion_tokens": 417,
+      "total_tokens": 1267,
+      "cost": 0.00036282,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00036282,
+        "upstream_inference_prompt_cost": 0.00020436,
+        "upstream_inference_completions_cost": 0.00015846
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 20.158294199994998
+}

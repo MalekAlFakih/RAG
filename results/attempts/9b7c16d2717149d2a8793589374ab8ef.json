@@ -1,0 +1,51 @@
+{
+  "attempt_id": "9b7c16d2717149d2a8793589374ab8ef",
+  "started_utc": "2026-12-07T11:55:26.325045+00:00",
+  "raw_response": {
+    "id": "gen-1796644526-a6cCe5NCk5vdBbWvBilG",
+    "object": "chat.completion",
+    "created": 1796644526,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Make a casing in the side seams by stitching the outer edge of the gusset and the back side seam.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'make a casing in the side seams by stitching the outer edge of the gusset and that back side seam.'\"\n    },\n    {\n      \"text\": \"Slide the boning right down into the casing.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'slide that boning right down into that casing.'\"\n    },\n    {\n      \"text\": \"Push the seam allowance to the back and tack the casing to the lining, if necessary, so it doesn't move.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'push the seam allowance to the back and tack that casing to the lining, if necessary, so it doesn’t move.'\"\n    },\n    {\n      \"text\": \"Make a zipper sandwich by placing one piece of lining fabric face up, followed by the zipper, and then the outer fabric right side facing down.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Place 1 piece of lining fabric face up, then the zipper and then the outer fabric right side facing down.'\"\n    },\n    {\n      \"text\": \"Sew across the top of the zipper sandwich with a zipper foot, making sure to line up the three edges.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Line up the three edges. With a zipper foot sew across the top...'\"\n    },\n    {\n      \"text\": \"Repeat the process for the other side of the zipper.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Repeat this for the other side(edge) of the zipper.'\"\n    },\n    {\n      \"text\": \"Trace all pattern pieces to the remaining fabric and cut them out.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Trace all pattern to the rest of the fabric and cut.'\"\n    },\n    {\n      \"text\": \"Pin the zipper gusset to the zipper, with the right sides facing each other, and sew a line near the seam line to secure the position.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Pin the zipper gusset to the zipper... with right side facing each other... sew a line near to the seam line to secure the position.'\"\n    },\n    {\n      \"text\": \"Place the zipper gusset lining on top of the zipper gusset, with the right sides facing down, and stitch along the seam line.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Place the zipper gusset lining on top of them with right side facing down. Stitch on the seam line.'\"\n    },\n    {\n      \"text\": \"Flip the lining to the bottom of the main zipper gusset and top stitch near the seam line.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Flip the lining to the bottom of main zipper gusset, top stitch near the seam line.'\"\n    },\n    {\n      \"text\": \"Repeat the process for the other side of the zipper gusset.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Repeat sewing another side of the zipper gusset.'\"\n    },\n    {\n      \"text\": \"The width of the zipper between the gusset should measure 1/2\\\".\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'The width of the zipper in between the gusset should measure 1/2\\\".'\"\n    },\n    {\n      \"text\": \"Change the presser foot back to a normal foot and stitch along the seam allowance around the zipper gusset to attach the main and lining fabrics together nicely.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Change the presser foot back to normal foot, stitch on the seam allowance around the zipper gusset so that the main and lining fabric attach together nicely.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1268,
+      "completion_tokens": 955,
+      "total_tokens": 2223,
+      "cost": 0.00066762,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00066762,
+        "upstream_inference_prompt_cost": 0.00030472,
+        "upstream_inference_completions_cost": 0.0003629
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 39.80647999999928
+}

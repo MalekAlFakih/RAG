@@ -1,0 +1,51 @@
+{
+  "attempt_id": "87b87d18722e4bad9d9594223e8eb047",
+  "started_utc": "2026-12-07T11:56:05.509289+00:00",
+  "raw_response": {
+    "id": "gen-1796644565-SVwsK6Oi2fKy90vjIAGI",
+    "object": "chat.completion",
+    "created": 1796644565,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"All factual assertions in the answer are directly supported by evidence from passage 2, which lists the required steps, and passage 1 confirms the fee and issuance of a new certificate.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 532,
+      "completion_tokens": 52,
+      "total_tokens": 584,
+      "cost": 0.00014976,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00014976,
+        "upstream_inference_prompt_cost": 0.00013,
+        "upstream_inference_completions_cost": 1.976e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 9.56358290000935
+}

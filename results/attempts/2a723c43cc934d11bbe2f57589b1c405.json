@@ -1,0 +1,51 @@
+{
+  "attempt_id": "2a723c43cc934d11bbe2f57589b1c405",
+  "started_utc": "2026-12-07T12:02:32.250444+00:00",
+  "raw_response": {
+    "id": "gen-1796644952-eTZmtZj5tPISfgzobQ0M",
+    "object": "chat.completion",
+    "created": 1796644952,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Essential amino acids are those that cannot be made by the body and must be obtained from the diet.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states essential amino acids cannot be made by the body and must be obtained from the diet.\"\n    },\n    {\n      \"text\": \"Adults need to obtain eight essential amino acids: valine, isoleucine, leucine, lysine, methionine, phenylalanine, threonine, and tryptophan.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 lists these eight amino acids as essential for adults.\"\n    },\n    {\n      \"text\": \"The ninth essential amino acid, histidine, is only essential for infants.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states histidine is the ninth essential amino acid and is only essential for infants.\"\n    },\n    {\n      \"text\": \"Nonessential amino acids can be made by the body from essential amino acids or by breaking down protein products.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 explains nonessential amino acids are made from essential amino acids or by breaking down protein products.\"\n    },\n    {\n      \"text\": \"Some examples of nonessential amino acids are alanine, asparagine, aspartic acid, glutamic acid, arginine, cysteine, glutamine, glycine, ornithine, proline, serine, and tyrosine.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists these specific amino acids as nonessential.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 818,
+      "completion_tokens": 353,
+      "total_tokens": 1171,
+      "cost": 0.00033018,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00033018,
+        "upstream_inference_prompt_cost": 0.00019604,
+        "upstream_inference_completions_cost": 0.00013414
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 23.370442099985667
+}

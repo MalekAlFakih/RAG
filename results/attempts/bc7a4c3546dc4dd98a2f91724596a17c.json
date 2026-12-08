@@ -1,0 +1,51 @@
+{
+  "attempt_id": "bc7a4c3546dc4dd98a2f91724596a17c",
+  "started_utc": "2026-12-07T12:03:34.952999+00:00",
+  "raw_response": {
+    "id": "gen-1796645014-t6Jq19wwPyEwtx7Gc0ws",
+    "object": "chat.completion",
+    "created": 1796645014,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The Reconstruction period after the Civil War brought significant political changes to the United States.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states politically important changes accompanied national unity.\"\n    },\n    {\n      \"text\": \"The South joined the market system.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says the South joined the market system.\"\n    },\n    {\n      \"text\": \"Industrialization and large economic enterprises became established.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says industrialization and large economic enterprises clearly had arrived to stay.\"\n    },\n    {\n      \"text\": \"This led to economic unity.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states the war brought economic unity to the US.\"\n    },\n    {\n      \"text\": \"Politically important changes accompanied the maintenance of national unity.\",\n      \"supported\": true,\n      \"explanation\": \"Directly stated in passage 3.\"\n    },\n    {\n      \"text\": \"The Reconstruction period after the Civil War brought economic unity to the United States.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says the war brought economic unity.\"\n    },\n    {\n      \"text\": \"The South joined the market system and abandoned their former semi-subsistence economy.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states the South joined the market system, abandoning their former semi-subsistence economy.\"\n    },\n    {\n      \"text\": \"The passage does not provide information about specific social effects on the United States.\",\n      \"supported\": true,\n      \"explanation\": \"No evidence in passages describes social effects.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 719,
+      "completion_tokens": 383,
+      "total_tokens": 1102,
+      "cost": 0.00031584,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00031584,
+        "upstream_inference_prompt_cost": 0.0001703,
+        "upstream_inference_completions_cost": 0.00014554
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 14.353186199994525
+}

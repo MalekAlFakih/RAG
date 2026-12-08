@@ -1,0 +1,51 @@
+{
+  "attempt_id": "a8d9a9e805f7409f83720100cc7c758c",
+  "started_utc": "2026-12-07T11:50:46.178169+00:00",
+  "raw_response": {
+    "id": "gen-1796644246-DknJGLJKv32LSnvzzDMf",
+    "object": "chat.completion",
+    "created": 1796644246,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Technology has improved efficiency in the workplace.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states technology has increased productivity and efficiency.\"\n    },\n    {\n      \"text\": \"Technology has increased productivity in the workplace.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states technology has increased productivity.\"\n    },\n    {\n      \"text\": \"Technology has transformed the way businesses operate.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says technology is changing the way we do business.\"\n    },\n    {\n      \"text\": \"Technology has transformed what is perceived as possible in the workplace.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states technology changes what we perceive is possible.\"\n    },\n    {\n      \"text\": \"Technology has revolutionized the office environment.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says technology has dramatically reshaped the average workplace.\"\n    },\n    {\n      \"text\": \"Technology has made it possible for employees to work remotely or from different locations.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions 'take work out on the road' but not remote work from different locations.\"\n    },\n    {\n      \"text\": \"These changes have led to a more dynamic and flexible workplace.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not explicitly state the workplace is more dynamic or flexible.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 560,
+      "completion_tokens": 328,
+      "total_tokens": 888,
+      "cost": 0.0002536,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002536,
+        "upstream_inference_prompt_cost": 0.00012896,
+        "upstream_inference_completions_cost": 0.00012464
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 23.709298900008434
+}

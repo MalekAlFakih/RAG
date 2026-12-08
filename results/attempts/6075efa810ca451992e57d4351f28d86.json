@@ -1,0 +1,51 @@
+{
+  "attempt_id": "6075efa810ca451992e57d4351f28d86",
+  "started_utc": "2026-12-07T12:04:12.787677+00:00",
+  "raw_response": {
+    "id": "gen-1796645052-FwR3Aud3rbBL2xZIqR6x",
+    "object": "chat.completion",
+    "created": 1796645052,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The main symptoms of Irritable Bowel Syndrome (IBS) are diarrhea.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions IBS-D is IBS with diarrhea; passage 3 lists diarrhea as a symptom.\"\n    },\n    {\n      \"text\": \"The main symptoms of Irritable Bowel Syndrome (IBS) are constipation.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists constipation as a symptom.\"\n    },\n    {\n      \"text\": \"The main symptoms of Irritable Bowel Syndrome (IBS) are alternating constipation and diarrhea.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists constipation alternating with diarrhea as a symptom.\"\n    },\n    {\n      \"text\": \"The main symptoms of Irritable Bowel Syndrome (IBS) are belly pains or cramps.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists belly pains or cramps as a symptom.\"\n    },\n    {\n      \"text\": \"The main symptoms of Irritable Bowel Syndrome (IBS) are gas or bloating.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists a lot of gas or bloating as a symptom.\"\n    },\n    {\n      \"text\": \"The causes of IBS may include abnormal gastrointestinal (GI) tract movements.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions abnormal GI tract movements as a possible factor.\"\n    },\n    {\n      \"text\": \"The causes of IBS may include alterations in GI tract motility.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists alteration in GI tract motility as a factor.\"\n    },\n    {\n      \"text\": \"The causes of IBS may include abnormal nervous system signals.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists abnormal nervous system signals as a factor.\"\n    },\n    {\n      \"text\": \"The causes of IBS may include increased sensitivity to pain.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists increased sensitivity to pain as a factor.\"\n    },\n    {\n      \"text\": \"The causes of IBS may include food intolerances.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists food intolerances as a factor.\"\n    },\n    {\n      \"text\": \"The exact cause of IBS is still unknown.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and passage 2 state the cause is unknown.\"\n    },\n    {\n      \"text\": \"The exact cause of IBS may involve multiple factors.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says it results from a combination; passage 2 says due to a number of factors.\"\n    },\n    {\n      \"text\": \"The passages do not provide clear information on the specific causes of each symptom.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence lists symptoms and possible causes but does not link specific causes to each symptom.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 774,
+      "completion_tokens": 662,
+      "total_tokens": 1436,
+      "cost": 0.00043616,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00043616,
+        "upstream_inference_prompt_cost": 0.0001846,
+        "upstream_inference_completions_cost": 0.00025156
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 31.820052800001577
+}

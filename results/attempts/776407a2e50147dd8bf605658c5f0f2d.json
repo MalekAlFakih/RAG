@@ -1,0 +1,51 @@
+{
+  "attempt_id": "776407a2e50147dd8bf605658c5f0f2d",
+  "started_utc": "2026-12-07T11:54:45.706085+00:00",
+  "raw_response": {
+    "id": "gen-1796644485-0sVLnY4Uxqt3w98QBBhN",
+    "object": "chat.completion",
+    "created": 1796644485,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"A UPC description refers to the Universal Product Code, which is a barcode symbology used for tracking trade items in stores.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states UPC is a barcode symbology used for tracking trade items in stores.\"\n    },\n    {\n      \"text\": \"It consists of 12 numeric digits that are uniquely assigned to each trade item.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says UPC consists of 12 numeric digits uniquely assigned to each trade item.\"\n    },\n    {\n      \"text\": \"It is mainly used for scanning items at the point of sale.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states UPC is mainly used for scanning trade items at point of sale.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 630,
+      "completion_tokens": 191,
+      "total_tokens": 821,
+      "cost": 0.00021974,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021974,
+        "upstream_inference_prompt_cost": 0.00014716,
+        "upstream_inference_completions_cost": 7.258e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 9.33074159998796
+}

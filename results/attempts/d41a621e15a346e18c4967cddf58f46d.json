@@ -1,0 +1,51 @@
+{
+  "attempt_id": "d41a621e15a346e18c4967cddf58f46d",
+  "started_utc": "2026-12-07T11:47:31.710459+00:00",
+  "raw_response": {
+    "id": "gen-1796644051-grgqIIzQzwBQp4MVp9ZG",
+    "object": "chat.completion",
+    "created": 1796644051,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Locate the dryer vent cover on the outside of your house and remove it.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 describes locating and removing the outside cover.\"\n    },\n    {\n      \"text\": \"Use a special lint brush with an extendable handle to clean the inside of the pipe.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions using a special lint brush with an extendable handle.\"\n    },\n    {\n      \"text\": \"Remove the vent from the back of the dryer by unscrewing the vent clamp and sliding the vent out of the elbow-shaped joint.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 details unscrewing the clamp and sliding the vent out.\"\n    },\n    {\n      \"text\": \"Clean the vent as well as the hole in the back of the dryer using the lint brush.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to use the brush on the vent and the hole.\"\n    },\n    {\n      \"text\": \"Reconnect the vent and move the dryer back against the wall.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 includes reconnecting the vent and moving the dryer back.\"\n    },\n    {\n      \"text\": \"You may also want to remove the bottom front panel of the dryer and clean the area around the lint filter for a more thorough cleaning.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 suggests removing the bottom panel and cleaning around the lint filter.\"\n    },\n    {\n      \"text\": \"Cleaning the dryer vent regularly can prevent dangerous house fires caused by clogged vents.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states clogged vents can result in dangerous house fires.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 890,
+      "completion_tokens": 407,
+      "total_tokens": 1297,
+      "cost": 0.00036942,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00036942,
+        "upstream_inference_prompt_cost": 0.00021476,
+        "upstream_inference_completions_cost": 0.00015466
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 19.808275499992305
+}

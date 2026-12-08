@@ -1,0 +1,51 @@
+{
+  "attempt_id": "0ad8525c6fde4d8eb2fba3b8dadb48fe",
+  "started_utc": "2026-12-07T12:01:31.786315+00:00",
+  "raw_response": {
+    "id": "gen-1796644891-7YLxYIjRdt6RamVBZQoz",
+    "object": "chat.completion",
+    "created": 1796644891,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"As your vehicle enters the toll lane, the toll tag mounted on your windshield is read by the antennae.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states toll tag on windshield is read by antennae as vehicle enters toll lane.\"\n    },\n    {\n      \"text\": \"Your E-ZPass account is then charged the appropriate amount for the toll.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says E-ZPass account is charged the proper amount as vehicle passes through.\"\n    },\n    {\n      \"text\": \"If your vehicle does not have a toll tag, cameras take photos of your license plate for processing.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states cameras take photos of license plate if no toll tag.\"\n    },\n    {\n      \"text\": \"You will be considered a violator if your vehicle does not have a toll tag.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says system classifies you as a violator if no toll tag.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 581,
+      "completion_tokens": 236,
+      "total_tokens": 817,
+      "cost": 0.0002241,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002241,
+        "upstream_inference_prompt_cost": 0.00013442,
+        "upstream_inference_completions_cost": 8.968e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 12.589979599986691
+}

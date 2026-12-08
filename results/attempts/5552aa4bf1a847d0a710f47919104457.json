@@ -1,0 +1,51 @@
+{
+  "attempt_id": "5552aa4bf1a847d0a710f47919104457",
+  "started_utc": "2026-12-07T12:07:27.038291+00:00",
+  "raw_response": {
+    "id": "gen-1796645247-BX83pY5rovSKLqWRcf7p",
+    "object": "chat.completion",
+    "created": 1796645247,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Click on the start menu to open the help center.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'Click Start Menu to load the Help Center.'\"\n    },\n    {\n      \"text\": \"In the search field, type \\\"Power Management Settings\\\" and click on \\\"Change Power Management Settings\\\".\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'Enter Power Management Settings in the search field. Step 3: Click Change Power Management settings.'\"\n    },\n    {\n      \"text\": \"This will open the Power Options window.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'The Power Options window will then appear.'\"\n    },\n    {\n      \"text\": \"On the left side of the window, click \\\"Change when the computer sleeps\\\".\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'On the left side of the window, click Change when the computer sleeps.'\"\n    },\n    {\n      \"text\": \"Here, you can set the sleep time by selecting the appropriate option from the drop-down menu or entering a custom value in seconds.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions selecting time, but not specifying 'drop-down menu' or 'entering a custom value in seconds'.\"\n    },\n    {\n      \"text\": \"After making your changes, click \\\"Apply\\\" and then \\\"OK\\\" to save them.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention clicking 'Apply' and 'OK' for these settings.\"\n    },\n    {\n      \"text\": \"If you're using Windows 10, you can also access the Power Options by typing \\\"power options\\\" in the search bar and selecting it.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'For Windows 10, in the search box on the taskbar, type power options and then select Power Options.'\"\n    },\n    {\n      \"text\": \"From there, you can simply adjust the sleep settings according to your needs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 implies adjusting settings after opening power options.\"\n    },\n    {\n      \"text\": \"If you need to adjust the sleep time for a laptop or tablet, opening the power options and setting the sleep time for closing the lid or pressing the power button may work as well.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 discusses sleep on lid close or power button press via power options.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 768,
+      "completion_tokens": 571,
+      "total_tokens": 1339,
+      "cost": 0.00040002,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00040002,
+        "upstream_inference_prompt_cost": 0.00018304,
+        "upstream_inference_completions_cost": 0.00021698
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 29.245139500009827
+}

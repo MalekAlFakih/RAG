@@ -1,0 +1,51 @@
+{
+  "attempt_id": "160b528aecf94c929125737b38554a30",
+  "started_utc": "2026-12-07T12:04:40.204309+00:00",
+  "raw_response": {
+    "id": "gen-1796645080-o0wZ3hLWqJiSnJBGEGmd",
+    "object": "chat.completion",
+    "created": 1796645080,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The Republican Party uses both proportional and winner-take-all methods to allocate delegates in their presidential nominating procedure.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states some states use winner-take-all and others use proportional allocation.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 553,
+      "completion_tokens": 78,
+      "total_tokens": 631,
+      "cost": 0.00014846,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00014846,
+        "upstream_inference_prompt_cost": 0.00011882,
+        "upstream_inference_completions_cost": 2.964e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.099025300005451
+}

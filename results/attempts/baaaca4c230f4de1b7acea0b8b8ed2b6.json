@@ -1,0 +1,51 @@
+{
+  "attempt_id": "baaaca4c230f4de1b7acea0b8b8ed2b6",
+  "started_utc": "2026-12-07T11:52:45.037931+00:00",
+  "raw_response": {
+    "id": "gen-1796644365-0dgfsfJinYu9JktfiKs0",
+    "object": "chat.completion",
+    "created": 1796644365,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"All assertions are directly supported by the provided passages, which state meanings related to harvesting, reaping, reaper, and summer.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 753,
+      "completion_tokens": 42,
+      "total_tokens": 795,
+      "cost": 0.00020342,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020342,
+        "upstream_inference_prompt_cost": 0.00018746,
+        "upstream_inference_completions_cost": 1.596e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 2.1467731000157073
+}

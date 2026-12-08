@@ -1,0 +1,51 @@
+{
+  "attempt_id": "e2361ad8a210410a8c986a3856099759",
+  "started_utc": "2026-12-07T11:56:45.259280+00:00",
+  "raw_response": {
+    "id": "gen-1796644607-3cRd0Ip6DT57e6MhOXW3",
+    "object": "chat.completion",
+    "created": 1796644607,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The Windward Islands are exposed to the wind of the northeast trade winds.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and passage 3 state they are exposed to the northeast trade winds.\"\n    },\n    {\n      \"text\": \"The Windward Islands are located on the southeastern side of the Caribbean Sea.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states they are southeastern islands of the Caribbean.\"\n    },\n    {\n      \"text\": \"The Leeward Islands are located on the northwestern side of the Lesser Antilles.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states they are the northwestern islands of the Lesser Antilles.\"\n    },\n    {\n      \"text\": \"The Leeward Islands are away from the wind.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states they are away from the wind.\"\n    },\n    {\n      \"text\": \"The windward side receives more rain and is wetter.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states windward gets more rain and is wetter.\"\n    },\n    {\n      \"text\": \"The leeward side is drier but still receives some rain.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states leeward is drier but still gets rain.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 580,
+      "completion_tokens": 315,
+      "total_tokens": 895,
+      "cost": 0.00025386,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025386,
+        "upstream_inference_prompt_cost": 0.00013416,
+        "upstream_inference_completions_cost": 0.0001197
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 14.789386999997078
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "2879f4bdf90d42518001c7c2758c5f66",
+  "started_utc": "2026-12-07T12:08:13.223565+00:00",
+  "raw_response": {
+    "id": "gen-1796645293-Xd7bq7GHXmT8HDexeqlW",
+    "object": "chat.completion",
+    "created": 1796645293,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"The main cause of necrotizing fasciitis is bacterial infection.\",\n            \"supported\": true,\n            \"explanation\": \"All passages state necrotizing fasciitis is caused by bacteria.\"\n        },\n        {\n            \"text\": \"Group A beta-hemolytic streptococci (Streptococcus pyogenes) is the most common cause.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 says many cases are caused by group A streptococci; passage 2 says commonly caused by group A Streptococcus.\"\n        },\n        {\n            \"text\": \"Other types of bacteria such as staphylococcus can cause it.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 mentions other bacterial pathogens; passage 2 specifically names staphylococcus.\"\n        },\n        {\n            \"text\": \"Prior trauma, such as cuts, scrapes, or surgical incision sites, can contribute to the development.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states many cases have a history of prior trauma like cuts, scrapes, or surgical sites.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 835,
+      "completion_tokens": 251,
+      "total_tokens": 1086,
+      "cost": 0.00029584,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00029584,
+        "upstream_inference_prompt_cost": 0.00020046,
+        "upstream_inference_completions_cost": 9.538e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 15.121543299988844
+}

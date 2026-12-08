@@ -1,0 +1,51 @@
+{
+  "attempt_id": "94369f29fa284f41a64698372164b417",
+  "started_utc": "2026-12-07T11:55:59.756894+00:00",
+  "raw_response": {
+    "id": "gen-1796644559-XLe8pRlXPbAP3NNiy8Ev",
+    "object": "chat.completion",
+    "created": 1796644559,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer specifies a 375°F oven temperature and House Seasoning, but the evidence includes conflicting instructions: passage 2 and 3 mention 450°F and seasoning only with salt and pepper, not House Seasoning. The au jus steps are supported by passage 3.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 808,
+      "completion_tokens": 73,
+      "total_tokens": 881,
+      "cost": 0.0002295,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002295,
+        "upstream_inference_prompt_cost": 0.00020176,
+        "upstream_inference_completions_cost": 2.774e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 6.362193300010404
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "e25d7dace7614e7a93a6ccbaf2398f40",
+  "started_utc": "2026-12-07T11:55:18.052696+00:00",
+  "raw_response": {
+    "id": "gen-1796644518-IJoqFh2cNqcDQRos233e",
+    "object": "chat.completion",
+    "created": 1796644518,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Select the Data tab from the toolbar at the top of the screen.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'select the Data tab from the toolbar at the top of the screen.'\"\n    },\n    {\n      \"text\": \"Click on the Sort button and select Custom Sort from the popup menu.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'click on the Sort button and select Custom Sort from the popup menu.'\"\n    },\n    {\n      \"text\": \"Select the data that you wish to sort by (in this case, the Product column (column B)) and choose alphabetical order (A to Z).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'select the data that you wish to sort by... we want to sort by the Product column (column B) in alphabetical order (A to Z).'\"\n    },\n    {\n      \"text\": \"Click on the OK button.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Click on the OK button.'\"\n    },\n    {\n      \"text\": \"Click on the Select All button at the intersection of your row and column headings to select all the cells in the worksheet.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Click on the Select All button at the intersection of your row and column headings. The cells in your worksheet highlight to confirm they're selected.'\"\n    },\n    {\n      \"text\": \"Switch to the Data tab in the Microsoft Excel ribbon and locate the Sort & Filter group.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Switch to the Data tab in the Microsoft Excel ribbon and locate the Sort & Filter group.'\"\n    },\n    {\n      \"text\": \"Click on the Sort option.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Click on the Sort option.'\"\n    },\n    {\n      \"text\": \"Click on the Sort By drop-down menu to select a column by name. The names correspond to the headings typed in the first row of your data.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Click on the Sort By drop-down menu to select a column by name. The names correspond to the headings typed in the first row of your data.'\"\n    },\n    {\n      \"text\": \"Therefore, to arrange an Excel sheet alphabetically, you can use either method described above.\",\n      \"supported\": true,\n      \"explanation\": \"Both passages 2 and 3 describe methods for sorting data alphabetically in Excel.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 748,
+      "completion_tokens": 597,
+      "total_tokens": 1345,
+      "cost": 0.00039638,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00039638,
+        "upstream_inference_prompt_cost": 0.00016952,
+        "upstream_inference_completions_cost": 0.00022686
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 29.02392089998466
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f8186b7521d948ae9c5131057e4442c8",
+  "started_utc": "2026-12-07T11:53:56.904379+00:00",
+  "raw_response": {
+    "id": "gen-1796644436-hnHcvZa6WBpnwcTRkf40",
+    "object": "chat.completion",
+    "created": 1796644436,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"SMS stands for Short Message Service\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'SMS stands for Short Message Service'.\"\n    },\n    {\n      \"text\": \"SMS allows you to send a message of up to 160 characters to another device\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says 'With a SMS, you can send a message of up to 160 characters to another device'.\"\n    },\n    {\n      \"text\": \"MMS stands for Multimedia Messaging Service\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'MMS stands for Multimedia Messaging Service'.\"\n    },\n    {\n      \"text\": \"MMS allows you to send a message including pictures, videos, sounds, text, or any combination of the four\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'MMS allows you to send pictures, sounds, videos, text, or any combination of the four'.\"\n    },\n    {\n      \"text\": \"The content of an MMS message has a maximum size of 300KB in extensions of WAV, JPEG, GIF, etc.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 'MMS message can carry a larger size of content up to 300KB in extensions of WAV, JPEG, Gif etc.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 763,
+      "completion_tokens": 327,
+      "total_tokens": 1090,
+      "cost": 0.000306,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000306,
+        "upstream_inference_prompt_cost": 0.00018174,
+        "upstream_inference_completions_cost": 0.00012426
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 15.003603500023019
+}

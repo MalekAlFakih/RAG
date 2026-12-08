@@ -1,0 +1,51 @@
+{
+  "attempt_id": "2067b04707224fd49f106e4d13f54f9f",
+  "started_utc": "2026-12-07T12:07:40.448845+00:00",
+  "raw_response": {
+    "id": "gen-1796645260-PnMycz1JcIuO6NWj0Ig5",
+    "object": "chat.completion",
+    "created": 1796645260,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"There are several companies offering free or paid VoIP services that provide incoming numbers from around the world.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states companies offer DID/incoming numbers for a flat yearly rate or monthly fee.\"\n    },\n    {\n      \"text\": \"These numbers can be obtained by signing up for a VoIP service provider and paying a flat yearly rate or monthly fee.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says companies offer DID/incoming numbers for a flat yearly rate or monthly fee.\"\n    },\n    {\n      \"text\": \"Google offers free virtual phone numbers that can be used to place and receive calls using the internet.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 'Get your free number today from a respected company named Google.'\"\n    },\n    {\n      \"text\": \"To get a free number, visit the author's YouTube channel and follow the instructions provided.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says the video on the YouTube channel shows how to get a free Virtual Phone Number.\"\n    },\n    {\n      \"text\": \"The passage mentions a cloud VoIP service that provides toll-free numbers and US local numbers that can be forwarded to any US number (including cell phones) or used with a SIP device.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 describes the service offering toll-free and US local numbers with those capabilities.\"\n    },\n    {\n      \"text\": \"While there is no direct mention of free service, the passage does indicate that the pricing has been lowered.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 ends with 'NEW: Lower pricing announced.'\"\n    },\n    {\n      \"text\": \"None of the passages provide detailed information on how to get free VoIP service and phone numbers without any additional costs or requirements.\",\n      \"supported\": true,\n      \"explanation\": \"Passages mention fees for DIDs, a free number from Google, and lowered pricing for cloud service.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 940,
+      "completion_tokens": 457,
+      "total_tokens": 1397,
+      "cost": 0.0003931,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003931,
+        "upstream_inference_prompt_cost": 0.00021944,
+        "upstream_inference_completions_cost": 0.00017366
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 29.20871690000058
+}

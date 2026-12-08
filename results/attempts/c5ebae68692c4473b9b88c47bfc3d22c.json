@@ -1,0 +1,51 @@
+{
+  "attempt_id": "c5ebae68692c4473b9b88c47bfc3d22c",
+  "started_utc": "2026-12-07T12:05:59.488104+00:00",
+  "raw_response": {
+    "id": "gen-1796645159-gYFA3AaGKVygoXarGBnC",
+    "object": "chat.completion",
+    "created": 1796645159,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Jalapeños have pain relief benefits.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists 'Pain-killing properties of jalapeño peppers'.\"\n    },\n    {\n      \"text\": \"Jalapeños have weight loss benefits.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists 'A spicy weight loss alternative'.\"\n    },\n    {\n      \"text\": \"Jalapeños have nasal decongestion benefits.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists 'A natural nasal decongestant'.\"\n    },\n    {\n      \"text\": \"Jalapeños may help prevent heart disease.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 'Jalapeños may even help prevent heart disease'.\"\n    },\n    {\n      \"text\": \"Jalapeños may help prevent cancer.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 'Jalapeños may even help prevent... even cancer'.\"\n    },\n    {\n      \"text\": \"Jalapeños are full of vitamins, minerals, and antioxidants.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists 'Full of vitamins, minerals, and antioxidants'.\"\n    },\n    {\n      \"text\": \"Jalapeños have cardiovascular health benefits.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 discusses 'Cardiovascular Health Benefits of Jalapeno Peppers'.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 531,
+      "completion_tokens": 352,
+      "total_tokens": 883,
+      "cost": 0.00025518,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025518,
+        "upstream_inference_prompt_cost": 0.00012142,
+        "upstream_inference_completions_cost": 0.00013376
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 16.65645680000307
+}

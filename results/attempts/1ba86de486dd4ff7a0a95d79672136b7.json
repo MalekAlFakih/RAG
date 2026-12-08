@@ -1,0 +1,7 @@
+{
+  "attempt_id": "1ba86de486dd4ff7a0a95d79672136b7",
+  "started_utc": "2026-12-07T12:05:29.006589+00:00",
+  "http_status": 429,
+  "error": "HTTP 429",
+  "elapsed_seconds": 0.30089030001545325
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f3022de4c2fa44798be12302e4dd2228",
+  "started_utc": "2026-12-07T11:46:18.073077+00:00",
+  "raw_response": {
+    "id": "gen-1796643978-inkw4e6gj9WalhViRO1o",
+    "object": "chat.completion",
+    "created": 1796643978,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Shut off the water supply valve to the toilet before starting the repair.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 Step 1 says to shut off the water supply valve.\"\n    },\n    {\n      \"text\": \"Remove the old flapper valve by slipping it off the mounting arms.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 Step 2 says to remove the old flapper valve by slipping it off the mounting arms.\"\n    },\n    {\n      \"text\": \"Remove any remaining broken lift chain from the lift arm.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 Step 2 says to remove what's left of the broken lift chain from the lift arm.\"\n    },\n    {\n      \"text\": \"Open the water valve to fill the tank and flush the toilet to check for correct operation.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 Step 4 says to open the water valve to fill the tank and flush to check operation.\"\n    },\n    {\n      \"text\": \"If necessary, readjust the lift chain by moving the metal clip up or down a couple of links.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 Step 4 says if needed, readjust the lift chain by moving the metal clip up or down a couple of links.\"\n    },\n    {\n      \"text\": \"Connect the chain to the third hole on the lift arm.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to connect the chain to the third hole on the lift arm.\"\n    },\n    {\n      \"text\": \"The third hole is the hole closest to the edge of the lift arm.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says the third hole is the hole closest to the edge of the lift arm.\"\n    },\n    {\n      \"text\": \"Secure it using pliers to ensure it is tightly fastened.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to use pliers to make sure it is securely fastened.\"\n    },\n    {\n      \"text\": \"Turn the water valve back on and test the toilet's flush function.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to turn the water valve back on and test out the flush.\"\n    },\n    {\n      \"text\": \"If the toilet flushes slowly, adjust the chain to make it a little tighter on the lift arm.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says if the toilet flushes slowly, adjust the chain to make it a little tighter.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 788,
+      "completion_tokens": 589,
+      "total_tokens": 1377,
+      "cost": 0.00041206,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00041206,
+        "upstream_inference_prompt_cost": 0.00018824,
+        "upstream_inference_completions_cost": 0.00022382
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 22.50796670001
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "feac4ea2156740d18bf92f7924a3c47d",
+  "started_utc": "2026-12-07T11:48:31.804318+00:00",
+  "raw_response": {
+    "id": "gen-1796644111-SYK1GFmx7KrhzCsuyOpH",
+    "object": "chat.completion",
+    "created": 1796644111,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"Hugging has physiological benefits\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states 'The physiological benefits of hugging'.\"\n        },\n        {\n            \"text\": \"Hugging can have a similar effect on the body as certain drugs\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 says hugging affects the body 'to such an extent that many scientists claim it is equivalent to the effect of many different drugs'.\"\n        },\n        {\n            \"text\": \"Hugging can lead to emotional intimacy\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 states empathy and listening skills 'lead to good relationships, emotional intimacy, and happy marriages', and these skills can feel like a psychological hug.\"\n        },\n        {\n            \"text\": \"Hugging can lead to happy relationships\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 links empathy and listening (psychological hugs) to 'good relationships... and happy marriages'.\"\n        },\n        {\n            \"text\": \"Hugging and touch, even with inanimate objects, can help reduce existential fears\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 says hugging, even an inanimate object, 'helps soothe individuals' existential fears'.\"\n        },\n        {\n            \"text\": \"Hugging and touch, even with inanimate objects, can help reduce worry about mortality\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 states hugs and touch 'significantly reduce worry of mortality'.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 513,
+      "completion_tokens": 356,
+      "total_tokens": 869,
+      "cost": 0.00025202,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025202,
+        "upstream_inference_prompt_cost": 0.00011674,
+        "upstream_inference_completions_cost": 0.00013528
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.55979440000374
+}

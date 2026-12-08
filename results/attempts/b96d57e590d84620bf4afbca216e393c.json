@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b96d57e590d84620bf4afbca216e393c",
+  "started_utc": "2026-12-07T11:48:39.356760+00:00",
+  "raw_response": {
+    "id": "gen-1796644119-Uy7FILDvyU8AVhf9nMx0",
+    "object": "chat.completion",
+    "created": 1796644119,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Open the Settings app by clicking the Start menu and then clicking the Settings icon, or by using the Windows + I keyboard shortcut.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 2 Step 1 describes opening Settings via Start menu or Windows+I.\"\n    },\n    {\n      \"text\": \"In the Settings app, click the first option titled System (display, notifications, apps, power).\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 2 Step 2 matches clicking System option.\"\n    },\n    {\n      \"text\": \"In the left-pane, click Default apps.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 2 Step 3 matches clicking Default apps in left-pane.\"\n    },\n    {\n      \"text\": \"On the right-side, scroll down the page to see Web browser section.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 2 Step 4 matches scrolling to Web browser section.\"\n    },\n    {\n      \"text\": \"Click on the Edge browser entry (or any browser other than Chrome) to reveal Choose an app, and then click Google Chrome to set it as default browser.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 2 Step 5 matches clicking Edge entry and choosing Chrome.\"\n    },\n    {\n      \"text\": \"Open your Firefox browser.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 3 step 1 matches opening Firefox browser.\"\n    },\n    {\n      \"text\": \"Click on the Firefox menu button, represented by three horizontal lines and located in the upper right-hand corner of the browser window.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 3 step 2 matches clicking Firefox menu button with three lines.\"\n    },\n    {\n      \"text\": \"When the pop-out menu appears, select Options.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 3 step 3 matches selecting Options from pop-out menu.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 823,
+      "completion_tokens": 446,
+      "total_tokens": 1269,
+      "cost": 0.00036682,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00036682,
+        "upstream_inference_prompt_cost": 0.00019734,
+        "upstream_inference_completions_cost": 0.00016948
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.721513500000583
+}

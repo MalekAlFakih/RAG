@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b5be0ebace3645709f7caab2c1f18e92",
+  "started_utc": "2026-12-07T11:56:31.168788+00:00",
+  "raw_response": {
+    "id": "gen-1796644591-r56eiwMNwqZ31vnbO39u",
+    "object": "chat.completion",
+    "created": 1796644591,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Genetics: Oily skin can be inherited from parents, and individuals with a family history of oily skin are more likely to experience it themselves.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states oily skin is hereditary, blaming genes, and that if a parent has it, you likely will too.\"\n    },\n    {\n      \"text\": \"Hormonal changes: Hormonal fluctuations in the body can lead to oily skin, especially during puberty, menstruation, pregnancy, and menopause.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says if oily skin comes and goes, it may be due to hormonal shifts in the body.\"\n    },\n    {\n      \"text\": \"Poor hygiene and topical applications: Using heavy or oily cosmetic products, not washing the face regularly, and not removing makeup properly can contribute to oily skin.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions investigating if oiliness is due to poor hygiene and topical applications.\"\n    },\n    {\n      \"text\": \"Diet does not significantly affect oily skin, and popular beliefs about certain foods increasing oil production are not supported by evidence.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says diet doesn't cause oily skin; passage 2 says diet has limited effect and myths are unsupported.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 840,
+      "completion_tokens": 305,
+      "total_tokens": 1145,
+      "cost": 0.00031766,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00031766,
+        "upstream_inference_prompt_cost": 0.00020176,
+        "upstream_inference_completions_cost": 0.0001159
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 14.081177299987758
+}

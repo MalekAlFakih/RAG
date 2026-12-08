@@ -1,0 +1,51 @@
+{
+  "attempt_id": "e2cc419aec06479ab75b0af80c583d19",
+  "started_utc": "2026-12-07T12:05:44.566994+00:00",
+  "raw_response": {
+    "id": "gen-1796645144-61oV6fcE16A5Gmh9QXGR",
+    "object": "chat.completion",
+    "created": 1796645144,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Goodwill can be understood as a business asset that comes from a positive reputation and good connections with customers.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 defines goodwill as a business asset from reputation and customer connections.\"\n    },\n    {\n      \"text\": \"It can be increased through providing good service or products.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states goodwill is created when a business provides good service or product.\"\n    },\n    {\n      \"text\": \"Providing good service or products results in loyal and repeat customers.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says customers become repeat customers after good service or product.\"\n    },\n    {\n      \"text\": \"Providing good service or products results in customers who spread positive reviews about the business.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says customers tell others about the good experience.\"\n    },\n    {\n      \"text\": \"This goodwill attracts new customers.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 state goodwill increases customer base, implying attraction of new customers.\"\n    },\n    {\n      \"text\": \"This goodwill attracts investors.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 explicitly state goodwill attracts investors.\"\n    },\n    {\n      \"text\": \"This goodwill attracts future buyers.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 explicitly state goodwill attracts future buyers.\"\n    },\n    {\n      \"text\": \"It is an important factor in business success.\",\n      \"supported\": true,\n      \"explanation\": \"Passages 1 and 2 discuss importance, and passage 3 describes it as a valuable asset.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 570,
+      "completion_tokens": 401,
+      "total_tokens": 971,
+      "cost": 0.00028394,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00028394,
+        "upstream_inference_prompt_cost": 0.00013156,
+        "upstream_inference_completions_cost": 0.00015238
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 14.63493319999543
+}

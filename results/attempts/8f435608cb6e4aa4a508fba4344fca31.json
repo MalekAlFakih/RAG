@@ -1,0 +1,51 @@
+{
+  "attempt_id": "8f435608cb6e4aa4a508fba4344fca31",
+  "started_utc": "2026-12-07T12:02:15.361406+00:00",
+  "raw_response": {
+    "id": "gen-1796644935-92yHeJuLn7SVfEsi3f5N",
+    "object": "chat.completion",
+    "created": 1796644935,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Run the dryer on a regular setting for 20 minutes to soften the plastic.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 explicitly states: 'Run the dryer on a regular setting for 20 minutes to soften the plastic.'\"\n    },\n    {\n      \"text\": \"Scrape the plastic off with a wooden or plastic spatula or paint scraper, being careful not to damage the dryer's interior.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'Scrape the plastic off with a wooden or plastic spatula or paint scraper, taking care not to damage the dryer's interior.'\"\n    },\n    {\n      \"text\": \"Apply nail polish remover to a clean cloth and rub the plastic to dissolve it.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Apply 1 to 2 tsp. nail polish remover to a clean cloth, and rub the plastic to dissolve it.'\"\n    },\n    {\n      \"text\": \"Rinse the area with a damp cloth.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'Rub the area with a damp cloth to rinse the nail polish remover.'\"\n    },\n    {\n      \"text\": \"Mix liquid laundry soap with water.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Mix 1 tsp. liquid laundry soap with 1 cup water.'\"\n    },\n    {\n      \"text\": \"Dip a clean cloth in this solution and rub the area again.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'Dip a clean cloth in this solution, and rub the area again.'\"\n    },\n    {\n      \"text\": \"Rinse well with a cloth dipped in clean water.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 explicitly states: 'Rinse well with a cloth dipped in clean water.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 923,
+      "completion_tokens": 444,
+      "total_tokens": 1367,
+      "cost": 0.00039206,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00039206,
+        "upstream_inference_prompt_cost": 0.00022334,
+        "upstream_inference_completions_cost": 0.00016872
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 22.220418799988693
+}

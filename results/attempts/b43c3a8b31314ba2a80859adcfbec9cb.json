@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b43c3a8b31314ba2a80859adcfbec9cb",
+  "started_utc": "2026-12-07T11:55:23.616600+00:00",
+  "raw_response": {
+    "id": "gen-1796644523-PSKC9reWX27JmvIVIoEf",
+    "object": "chat.completion",
+    "created": 1796644523,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Teresa is a female given name of Spanish, Portuguese and Italian origin.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Teresa is the Spanish, Portuguese and Italian form of Theresa'.\"\n    },\n    {\n      \"text\": \"The Greek meaning of Teresa is 'reap' or 'harvester'.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says Greek meaning is 'Reap'; passage 3 says it means 'to harvest, harvester'.\"\n    },\n    {\n      \"text\": \"The name comes from either the Greek word 'therizein' meaning 'to harvest, harvester' or from 'theros' meaning 'summer'.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 explicitly states this.\"\n    },\n    {\n      \"text\": \"The name has roots in Spain and Portugal pre-Middle Ages.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says usage 'can find its roots in Spain and Portugal pre-Middle Ages'.\"\n    },\n    {\n      \"text\": \"The Italian meaning of Teresa is not explicitly stated in the passages.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 1 explicitly states: 'In Italian the meaning of the name Teresa is: Harvester'.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 808,
+      "completion_tokens": 312,
+      "total_tokens": 1120,
+      "cost": 0.000312,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000312,
+        "upstream_inference_prompt_cost": 0.00019344,
+        "upstream_inference_completions_cost": 0.00011856
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.12695179998991
+}

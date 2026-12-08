@@ -1,0 +1,51 @@
+{
+  "attempt_id": "445396334aeb4e3c9fab2e5680f69a94",
+  "started_utc": "2026-12-07T11:59:29.141777+00:00",
+  "raw_response": {
+    "id": "gen-1796644769-uj2hzboxfYCVkqMb26mT",
+    "object": "chat.completion",
+    "created": 1796644769,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Passage 1 states 6-8 hours on low heat for cooking chicken.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says 'Cook on low for 6 - 8 hours or until done.'\"\n    },\n    {\n      \"text\": \"Passage 2 states 6-8 hours on low heat for cooking chicken.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says 'Cook on low for 6 - 8 hours or until done.'\"\n    },\n    {\n      \"text\": \"Passage 3 states 8 hours on low heat for chicken breasts.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'You would cook 8 chicken breasts on low for 8 hours.'\"\n    },\n    {\n      \"text\": \"The same method in Passage 3 can be used for chicken tenders.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 3 mentions chicken breasts and beef, not chicken tenders.\"\n    },\n    {\n      \"text\": \"The estimated time for chicken tenders is around 6-8 hours on low heat.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence is for chicken/vegetables or chicken breasts, not chicken tenders.\"\n    },\n    {\n      \"text\": \"The time depends on the size and number of tenders.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence discusses size/number of chicken tenders.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 813,
+      "completion_tokens": 342,
+      "total_tokens": 1155,
+      "cost": 0.0003247,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003247,
+        "upstream_inference_prompt_cost": 0.00019474,
+        "upstream_inference_completions_cost": 0.00012996
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.527798299997812
+}

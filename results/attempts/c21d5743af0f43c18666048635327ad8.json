@@ -1,0 +1,51 @@
+{
+  "attempt_id": "c21d5743af0f43c18666048635327ad8",
+  "started_utc": "2026-12-07T12:05:04.872353+00:00",
+  "raw_response": {
+    "id": "gen-1796645104-1pVoY5DX952dPhC2VN2h",
+    "object": "chat.completion",
+    "created": 1796645104,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Passage 1 suggests placing brown sugar in a plastic container with a small piece of plastic wrap or foil over it, then covering it tightly with a damp paper towel or napkin.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Place brown sugar in a plastic container with a small piece of plastic wrap or foil over the sugar. Put a damp paper towel or napkin on top of the plastic/foil. Cover tightly.'\"\n    },\n    {\n      \"text\": \"Passage 2 provides a method for softening granulated sugar by preheating the oven to the lowest temperature, placing the sugar in an ovenproof container, and warming it for approximately 15 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 describes: 'Preheat oven to lowest temperature... Remove sugar from the package and put in an ovenproof container... Place in the warm oven for approximately 15 minutes.'\"\n    },\n    {\n      \"text\": \"If the sugar starts to fall apart, it should be left in the warm oven for an hour or two to completely dry out.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'If it starts to fall apart, turn oven off and leave sugar in the oven for an hour or two to completely dry out.'\"\n    },\n    {\n      \"text\": \"Passage 3 advises keeping brown sugar soft by storing it in an airtight container with limited air exposure.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'The most efficient way to keep brown sugar soft is to keep it sealed in an airtight container. The trick is to limit the amount of air exposure as much as possible.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 655,
+      "completion_tokens": 389,
+      "total_tokens": 1044,
+      "cost": 0.00030148,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030148,
+        "upstream_inference_prompt_cost": 0.00015366,
+        "upstream_inference_completions_cost": 0.00014782
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 26.665188199986005
+}

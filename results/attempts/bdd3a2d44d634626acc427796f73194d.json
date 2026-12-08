@@ -1,0 +1,51 @@
+{
+  "attempt_id": "bdd3a2d44d634626acc427796f73194d",
+  "started_utc": "2026-12-07T11:58:26.990463+00:00",
+  "raw_response": {
+    "id": "gen-1796644730-cM7VoK8PwKdLIb6UgycY",
+    "object": "chat.completion",
+    "created": 1796644730,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The headquarters of Dove Soap is located in the Eastern Time zone.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence gives phone hours in Eastern Time, not headquarters location.\"\n    },\n    {\n      \"text\": \"The headquarters of Dove Soap is open for business operations 24/7.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence says emergency line is 24/7, not headquarters operations.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 727,
+      "completion_tokens": 115,
+      "total_tokens": 842,
+      "cost": 0.00021608,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021608,
+        "upstream_inference_prompt_cost": 0.00017238,
+        "upstream_inference_completions_cost": 4.37e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 29.438673600001493
+}

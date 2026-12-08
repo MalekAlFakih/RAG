@@ -1,0 +1,51 @@
+{
+  "attempt_id": "bac10a2c52e14405b8ea8fa0f64b8e19",
+  "started_utc": "2026-12-07T12:03:32.248983+00:00",
+  "raw_response": {
+    "id": "gen-1796645012-qjoFjvDzFzeMOD4TMN8G",
+    "object": "chat.completion",
+    "created": 1796645012,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"There are multiple ways to remove oil stains from a concrete driveway.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states there are a few different ways to remove oil stains.\"\n    },\n    {\n      \"text\": \"Some methods include using oven cleaner, goop hand cleaner, or carburetor cleaner.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions comparing oven cleaner, goop hand cleaner, and carburetor cleaner.\"\n    },\n    {\n      \"text\": \"Before starting the cleaning process, it's important to wash off any dirt and debris from the area with water from a hose or bucket.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says to wash off dirt and debris with water from a hose or bucket prior to cleaning.\"\n    },\n    {\n      \"text\": \"Avoid using high pressure as it may push the oil deeper into the pavement.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 advises not to use high pressure to avoid pushing oil deeper.\"\n    },\n    {\n      \"text\": \"Commercial-grade cleaners can also be used, applying it to the oil stain and scrubbing with a brush or broom.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to apply a commercial-grade cleaner and scrub with a brush or broom.\"\n    },\n    {\n      \"text\": \"Adding detergent to a pressure washer and spraying at an even pace is another method.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions adding detergent to a pressure washer and moving at an even pace.\"\n    },\n    {\n      \"text\": \"The size of the oil spill and how long the stain has been set will determine the best removal process.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states size and time will determine the process for removal.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 758,
+      "completion_tokens": 423,
+      "total_tokens": 1181,
+      "cost": 0.00034118,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00034118,
+        "upstream_inference_prompt_cost": 0.00018044,
+        "upstream_inference_completions_cost": 0.00016074
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 24.042443899990758
+}

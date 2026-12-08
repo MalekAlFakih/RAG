@@ -1,0 +1,51 @@
+{
+  "attempt_id": "d1134999d06a485ead5ebf81252f6294",
+  "started_utc": "2026-12-07T11:54:33.387286+00:00",
+  "raw_response": {
+    "id": "gen-1796644473-5mS3LtI1G22ZhyqmGwwj",
+    "object": "chat.completion",
+    "created": 1796644473,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The effect of carbon footprint is the environmental impact of an individual's lifestyle.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states carbon footprint measures environmental impact of lifestyle.\"\n    },\n    {\n      \"text\": \"It measures the amount of carbon dioxide and other greenhouse gases produced as a result of daily activities.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 3 confirm it measures CO2 and greenhouse gases from activities.\"\n    },\n    {\n      \"text\": \"A higher carbon footprint contributes to climate change and global warming.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence describes measurement and sources, not direct contribution to climate change.\"\n    },\n    {\n      \"text\": \"Individuals can reduce their carbon footprint by making changes in their lifestyle choices.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says you can reduce footprint by changing how you live.\"\n    },\n    {\n      \"text\": \"Even small changes can make a significant difference.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states even tiny changes can make a significant difference.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 640,
+      "completion_tokens": 264,
+      "total_tokens": 904,
+      "cost": 0.00025008,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025008,
+        "upstream_inference_prompt_cost": 0.00014976,
+        "upstream_inference_completions_cost": 0.00010032
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 9.927999800012913
+}

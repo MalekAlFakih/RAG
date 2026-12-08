@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b61c7809a283415b896f37933f84505e",
+  "started_utc": "2026-12-07T11:55:30.324881+00:00",
+  "raw_response": {
+    "id": "gen-1796644530-CpVkkV9CfCEt7CNIIpHs",
+    "object": "chat.completion",
+    "created": 1796644530,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Goodwill refers to the positive reputation and customer loyalty that a business has built over time.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 describes goodwill as the good will of customers from trust and repeat business.\"\n    },\n    {\n      \"text\": \"Goodwill is important because it can increase the customer base.\",\n      \"supported\": true,\n      \"explanation\": \"Passages 1 and 2 state goodwill will increase your customer base.\"\n    },\n    {\n      \"text\": \"Goodwill is important because it can retain old clients.\",\n      \"supported\": true,\n      \"explanation\": \"Passages 1 and 2 state goodwill will retain old clients.\"\n    },\n    {\n      \"text\": \"Goodwill is important because it can attract investors.\",\n      \"supported\": true,\n      \"explanation\": \"Passages 1 and 2 state goodwill will attract investors.\"\n    },\n    {\n      \"text\": \"Goodwill is important because it can attract future buyers.\",\n      \"supported\": true,\n      \"explanation\": \"Passages 1 and 2 state goodwill will attract future buyers.\"\n    },\n    {\n      \"text\": \"Goodwill is created when a business provides excellent service or products, leading to customer satisfaction and loyalty.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says goodwill is created when a business provides good service or product, building trust.\"\n    },\n    {\n      \"text\": \"This loyalty can lead to repeat business and positive word-of-mouth advertising, which can increase the value of the business.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states customers become repeat customers and tell others, creating goodwill as an asset.\"\n    },\n    {\n      \"text\": \"Goodwill represents the value of a business's reputation and customer relationships.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says goodwill represents the value of the attraction to customers from name and reputation.\"\n    },\n    {\n      \"text\": \"Goodwill is an important intangible asset for any business.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 calls goodwill a business asset, and passages 1-2 emphasize its importance.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 626,
+      "completion_tokens": 489,
+      "total_tokens": 1115,
+      "cost": 0.00032362,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00032362,
+        "upstream_inference_prompt_cost": 0.0001378,
+        "upstream_inference_completions_cost": 0.00018582
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 23.967908999999054
+}

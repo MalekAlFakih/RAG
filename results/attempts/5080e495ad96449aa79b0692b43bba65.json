@@ -1,0 +1,51 @@
+{
+  "attempt_id": "5080e495ad96449aa79b0692b43bba65",
+  "started_utc": "2026-12-07T11:57:53.341221+00:00",
+  "raw_response": {
+    "id": "gen-1796644673-lo1lclzJ7Mx7A9cw9xep",
+    "object": "chat.completion",
+    "created": 1796644673,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Interest in form and structure\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'You have a great interest in, and eye for, form and structure.'\"\n    },\n    {\n      \"text\": \"Success-oriented, charming, and personally powerful individuals\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'You are a success-oriented, charming, and personally powerful individual.'\"\n    },\n    {\n      \"text\": \"Crave stability and security\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'you are a person who craves stability and security.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 631,
+      "completion_tokens": 165,
+      "total_tokens": 796,
+      "cost": 0.00021012,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021012,
+        "upstream_inference_prompt_cost": 0.00014742,
+        "upstream_inference_completions_cost": 6.27e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.398718199983705
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "984cb7190c9b444a8ddd97b6a3e22292",
+  "started_utc": "2026-12-07T11:47:35.951594+00:00",
+  "raw_response": {
+    "id": "gen-1796644055-PdXCFTMc6O4VBDbKn2Wn",
+    "object": "chat.completion",
+    "created": 1796644055,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer states to click Start and select Control Panel, but the evidence only mentions Control Panel for Windows 7, not as a universal step. It also incorrectly describes toggling off Sleep mode as an alternative, which the evidence does not support.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 705,
+      "completion_tokens": 66,
+      "total_tokens": 771,
+      "cost": 0.00020006,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020006,
+        "upstream_inference_prompt_cost": 0.00017498,
+        "upstream_inference_completions_cost": 2.508e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 3.120887400000356
+}

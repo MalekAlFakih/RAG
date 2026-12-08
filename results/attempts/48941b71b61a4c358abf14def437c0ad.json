@@ -1,0 +1,51 @@
+{
+  "attempt_id": "48941b71b61a4c358abf14def437c0ad",
+  "started_utc": "2026-12-07T11:58:06.181993+00:00",
+  "raw_response": {
+    "id": "gen-1796644686-8SZHjYKY2AikuTdu15l1",
+    "object": "chat.completion",
+    "created": 1796644686,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims bananas grow on vines on the rainforest floor, but the evidence states bananas grow on vines in the biome, not specifically on the floor; the floor is described as having herbs and mushrooms, not banana vines.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 682,
+      "completion_tokens": 60,
+      "total_tokens": 742,
+      "cost": 0.0001918,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001918,
+        "upstream_inference_prompt_cost": 0.000169,
+        "upstream_inference_completions_cost": 2.28e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 3.181753699987894
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "3545a199d0a6493e80d203304b755740",
+  "started_utc": "2026-12-07T11:55:56.426171+00:00",
+  "raw_response": {
+    "id": "gen-1796644556-Tg52Oxqrkrzfqn2eCgh2",
+    "object": "chat.completion",
+    "created": 1796644556,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Season the pollock fillets with paprika and black pepper.\",\n      \"supported\": true,\n      \"explanation\": \"Passages 1 and 2 explicitly state to season with paprika and black pepper.\"\n    },\n    {\n      \"text\": \"Place the fillets on a baking sheet or in the oven.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says place on baking sheet; passage 2 says bake in oven.\"\n    },\n    {\n      \"text\": \"Cook the pollock until it flakes easily, either by baking it in the oven or on the stovetop.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence only mentions baking in oven; no stovetop method is provided.\"\n    },\n    {\n      \"text\": \"Add cheese to the pollock if desired and return it to the oven to melt the cheese.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 describes adding cheese and returning to oven to melt.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 789,
+      "completion_tokens": 234,
+      "total_tokens": 1023,
+      "cost": 0.0002691,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002691,
+        "upstream_inference_prompt_cost": 0.00018018,
+        "upstream_inference_completions_cost": 8.892e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 9.069504000013694
+}

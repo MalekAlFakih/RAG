@@ -1,0 +1,51 @@
+{
+  "attempt_id": "fe2cb45474764be0b011ccbdb920776b",
+  "started_utc": "2026-12-07T11:57:09.317924+00:00",
+  "raw_response": {
+    "id": "gen-1796644629-mRdHNpXQaAsNCEU4g2zo",
+    "object": "chat.completion",
+    "created": 1796644629,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Start by removing the membrane from the bottom of the ribs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Remove the membrane from the bottom of the ribs.'\"\n    },\n    {\n      \"text\": \"Brush both sides of the ribs with a mixture of mustard and liquid smoke.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'Mix the mustard and the liquid smoke... and brush the ribs on both sides.'\"\n    },\n    {\n      \"text\": \"Sprinkle the ribs with a dry rub and pat gently to ensure it sticks to the meat.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Sprinkle the ribs with the dry rub and pat gently to make sure the rub adheres to the rib meat.'\"\n    },\n    {\n      \"text\": \"Heat a gas or charcoal grill to medium.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'Heat a gas or charcoal grill to medium (350°F to 450°F).'\"\n    },\n    {\n      \"text\": \"Place the ribs on the grill, meaty-side up.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'place them meaty-side up on the grill.'\"\n    },\n    {\n      \"text\": \"Brush the ribs with sauce, cover the grill, and cook for 5 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'brush them with some of the sauce. Cover the grill and cook for 5 minutes.'\"\n    },\n    {\n      \"text\": \"Flip the ribs, brush with more sauce, and cook for another 5 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Flip and brush the ribs and cook another 5 minutes.'\"\n    },\n    {\n      \"text\": \"Repeat this process, flipping and brushing every 5 minutes, until the sauce thickens and the ribs are heated through with grill marks, for a total grilling time of 20 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'Continue to cook, flipping and brushing every 5 minutes, until the sauce has thickened and the ribs are heated through and have grill marks, for a total grilling time of 20 minutes.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 699,
+      "completion_tokens": 535,
+      "total_tokens": 1234,
+      "cost": 0.0003684,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003684,
+        "upstream_inference_prompt_cost": 0.0001651,
+        "upstream_inference_completions_cost": 0.0002033
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.924880299979122
+}

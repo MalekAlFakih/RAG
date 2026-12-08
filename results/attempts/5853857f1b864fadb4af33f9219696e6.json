@@ -1,0 +1,51 @@
+{
+  "attempt_id": "5853857f1b864fadb4af33f9219696e6",
+  "started_utc": "2026-12-07T11:56:19.779453+00:00",
+  "raw_response": {
+    "id": "gen-1796644579-vrqpZsmhR3jm2g2Pg4Mf",
+    "object": "chat.completion",
+    "created": 1796644579,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To guard a tall person in basketball, you should stay close to them when they are near the three-point line.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to stay as close as possible to a tall shooter near the three-point line.\"\n    },\n    {\n      \"text\": \"You should actively slide your feet to minimize shot opportunities.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to actively slide your feet to stay near your opponent and minimize shot opportunities.\"\n    },\n    {\n      \"text\": \"It is important to create a wedge between the basket and the offensive player to defend against a tall player.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to keep a wedge between the basket and the offensive player to defend against a tall player.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 514,
+      "completion_tokens": 199,
+      "total_tokens": 713,
+      "cost": 0.00019262,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00019262,
+        "upstream_inference_prompt_cost": 0.000117,
+        "upstream_inference_completions_cost": 7.562e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.50133279999136
+}

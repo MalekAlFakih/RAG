@@ -1,0 +1,51 @@
+{
+  "attempt_id": "aec6f58bca0e47aba0a11100b9d4752d",
+  "started_utc": "2026-12-07T11:48:09.871540+00:00",
+  "raw_response": {
+    "id": "gen-1796644089-V68PWlFZRUsg8t0q2cVa",
+    "object": "chat.completion",
+    "created": 1796644089,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Passage 1 provides the general steps to set the default web browser in Windows 7: 1. Open Control Panel. 2. Click on Internet Options. 3. Click on the Connections tab. 4. Select the default web browser you want to use.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 1 mentions Control Panel and Internet Options, but not the Connections tab or selecting a browser there.\"\n    },\n    {\n      \"text\": \"Passage 2 provides more detailed steps for setting the default browser in Windows 10 using the Settings app: 1. Open the Settings app by clicking on the Start menu and selecting the Settings icon or pressing the Windows + I keyboard shortcut. 2. Click on the System option in the left-hand menu. 3. Scroll down to the Default apps section and click on the Web browser option. 4. Select the browser you want to make the default browser (e.g., Edge or Mozilla Firefox). 5. Click on the Choose an app option and select the desired browser.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 2 says click 'Default apps' in left-pane, not 'System'. It says click Edge entry to reveal 'Choose an app', not click 'Web browser option' then 'Choose an app'.\"\n    },\n    {\n      \"text\": \"Passage 3 provides specific instructions for setting Mozilla Firefox as the default browser: 1. Open Mozilla Firefox. 2. Click on the Firefox menu button (three horizontal lines in the upper right-hand corner of the browser window). 3. Select Options from the pop-up menu. 4. Click on the General tab. 5. Under Browsing history, select Use the current tab. 6. Click OK to save the changes.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 3 only lists steps 1-3; it does not mention General tab, Browsing history, Use the current tab, or OK.\"\n    },\n    {\n      \"text\": \"Therefore, to set the default browser to Windows using the provided passages, follow the steps outlined in Passage 2.\",\n      \"supported\": false,\n      \"explanation\": \"The question is to set default browser to Windows, not using Windows. Passage 2 describes setting Chrome as default, not Windows.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 908,
+      "completion_tokens": 519,
+      "total_tokens": 1427,
+      "cost": 0.00041666,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00041666,
+        "upstream_inference_prompt_cost": 0.00021944,
+        "upstream_inference_completions_cost": 0.00019722
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.643760099977953
+}

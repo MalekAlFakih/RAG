@@ -1,0 +1,51 @@
+{
+  "attempt_id": "2595062133da4a848cc616d50b753d8b",
+  "started_utc": "2026-12-07T12:00:36.582632+00:00",
+  "raw_response": {
+    "id": "gen-1796644836-ljXSCeSCiTcRE3xxfhXX",
+    "object": "chat.completion",
+    "created": 1796644836,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Both systems are involved in maintaining homeostasis by coordinating and regulating the activities of other cells, tissues, organs, and systems.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states both systems maintain homeostasis by coordinating and regulating activities.\"\n    },\n    {\n      \"text\": \"Both systems use chemical messengers (neurotransmitters and hormones) to transmit signals.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says chemical messengers are important in both systems.\"\n    },\n    {\n      \"text\": \"Both systems have negative feedback mechanisms to regulate their function.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states both systems are regulated by negative feedback mechanisms.\"\n    },\n    {\n      \"text\": \"The nervous system is made up of neuron cells, while the endocrine system is composed of glands.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says nervous system is made of neuron cells, endocrine system of glands.\"\n    },\n    {\n      \"text\": \"Transmission of signals occurs through electrical impulses in the nervous system, while hormones are responsible for signal transmission in the endocrine system.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states transmission is by electrochemical pulses in nervous system, hormones in endocrine system.\"\n    },\n    {\n      \"text\": \"The nervous system has a continuous structure, with cells connected to each other, while the endocrine system consists of discrete organs not physically connected to each other.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says nervous system is continuous with interconnected cells; endocrine organs are discrete and not physically connected.\"\n    },\n    {\n      \"text\": \"The nervous system uses neurons to transmit signals, while the endocrine system relies on the circulatory system to transmit signals.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states nervous system uses neurons; endocrine system uses circulatory system.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 675,
+      "completion_tokens": 428,
+      "total_tokens": 1103,
+      "cost": 0.0003215,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003215,
+        "upstream_inference_prompt_cost": 0.00015886,
+        "upstream_inference_completions_cost": 0.00016264
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 20.16746980001335
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "82e6ac8e7f3c4260ab5741b0be628055",
+  "started_utc": "2026-12-07T11:46:47.745704+00:00",
+  "raw_response": {
+    "id": "gen-1796644007-n1X3d1KT1F8YBm9JHvDv",
+    "object": "chat.completion",
+    "created": 1796644007,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"I am unable to determine the location of Dove soap's headquarters.\",\n      \"supported\": true,\n      \"explanation\": \"The evidence provides contact information and mission statements, but no headquarters location.\"\n    },\n    {\n      \"text\": \"The passages only provide contact information and a brief statement about the company's mission and values.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence includes contact numbers and a mission statement about beauty and care.\"\n    },\n    {\n      \"text\": \"The passages do not include any information about the company's physical location.\",\n      \"supported\": true,\n      \"explanation\": \"No evidence mentions a physical address or headquarters location.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 567,
+      "completion_tokens": 162,
+      "total_tokens": 729,
+      "cost": 0.00019234,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00019234,
+        "upstream_inference_prompt_cost": 0.00013078,
+        "upstream_inference_completions_cost": 6.156e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 8.183181300002616
+}

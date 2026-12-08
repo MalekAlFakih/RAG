@@ -1,0 +1,51 @@
+{
+  "attempt_id": "92350a23765f43809f7226421cc757da",
+  "started_utc": "2026-12-07T12:04:26.762032+00:00",
+  "raw_response": {
+    "id": "gen-1796645066-laGKYsI071dHDcYmAD1F",
+    "object": "chat.completion",
+    "created": 1796645066,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"For brown sugar, place brown sugar in a plastic container with a small piece of plastic wrap or foil over the sugar.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Place brown sugar in a plastic container with a small piece of plastic wrap or foil over the sugar.'\"\n    },\n    {\n      \"text\": \"For brown sugar, put a damp paper towel or napkin on top of the plastic/foil.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Put a damp paper towel or napkin on top of the plastic/foil.'\"\n    },\n    {\n      \"text\": \"For brown sugar, cover tightly.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Cover tightly.'\"\n    },\n    {\n      \"text\": \"For brown sugar, remove damp paper towel in a couple of days.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Remove damp paper towel in a couple of days.'\"\n    },\n    {\n      \"text\": \"For granulated sugar, preheat oven to lowest temperature, 150-200 degrees.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Preheat oven to lowest temperature, 150-200 degrees.'\"\n    },\n    {\n      \"text\": \"For granulated sugar, remove sugar from the package and put in an ovenproof container that will hold the sugar.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Remove sugar from the package and put in an ovenproof container that will hold the sugar.'\"\n    },\n    {\n      \"text\": \"For granulated sugar, place in the warm oven for approximately 15 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Place in the warm oven for approximately 15 minutes.'\"\n    },\n    {\n      \"text\": \"For granulated sugar, tap sugar with a spoon.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Tap sugar with a spoon.'\"\n    },\n    {\n      \"text\": \"For granulated sugar, if it starts to fall apart, turn oven off and leave sugar in the oven for an hour or two to completely dry out.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'If it starts to fall apart, turn oven off and leave sugar in the oven for an hour or two to completely dry out.'\"\n    },\n    {\n      \"text\": \"For granulated sugar, always store granulated sugar in an airtight container.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Always store granulated sugar in an airtight container.'\"\n    },\n    {\n      \"text\": \"To keep both brown and granulated sugar soft, keep them sealed in an airtight container.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence only supports keeping brown sugar soft this way; granulated sugar storage advice is separate.\"\n    },\n    {\n      \"text\": \"To keep both brown and granulated sugar soft, limit the amount of air exposure as much as possible.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence only supports this for brown sugar; no evidence links it to granulated sugar.\"\n    },\n    {\n      \"text\": \"To keep both brown and granulated sugar soft, pack the sugar into the smallest container possible so that there is hardly any air space between the sugar and the lid.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence only supports this for brown sugar; no evidence links it to granulated sugar.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 779,
+      "completion_tokens": 808,
+      "total_tokens": 1587,
+      "cost": 0.00049294,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00049294,
+        "upstream_inference_prompt_cost": 0.0001859,
+        "upstream_inference_completions_cost": 0.00030704
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 29.75515029998496
+}

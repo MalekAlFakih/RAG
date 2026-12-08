@@ -1,0 +1,51 @@
+{
+  "attempt_id": "06e30227f5694213853a1700d169b14b",
+  "started_utc": "2026-12-07T12:06:44.942940+00:00",
+  "raw_response": {
+    "id": "gen-1796645204-lZByUGOL0ssRO8aZAtNo",
+    "object": "chat.completion",
+    "created": 1796645204,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The Weighted Average Costing (WAC) method is used to determine the average cost of inventory when a unit is sold.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states the weighted average method assigns an average cost to each piece of inventory when it is sold.\"\n    },\n    {\n      \"text\": \"This method takes the average cost of all inventories currently available and uses it to calculate the weighted average cost per unit.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says it takes the average cost of all inventories currently available and assigns that average price to the item sold.\"\n    },\n    {\n      \"text\": \"WAC is commonly used when inventory items are intermingled and it's difficult to assign a specific cost to an individual unit.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists intermingled inventory as a common situation for weighted average costing.\"\n    },\n    {\n      \"text\": \"WAC is commonly used when the accounting system is not sophisticated enough to track FIFO or LIFO inventory layers.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists insufficiently sophisticated accounting systems as a common situation for weighted average costing.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 787,
+      "completion_tokens": 285,
+      "total_tokens": 1072,
+      "cost": 0.00029628,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00029628,
+        "upstream_inference_prompt_cost": 0.00018798,
+        "upstream_inference_completions_cost": 0.0001083
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 10.803800399997272
+}

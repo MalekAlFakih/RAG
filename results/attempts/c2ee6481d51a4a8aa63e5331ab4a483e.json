@@ -1,0 +1,51 @@
+{
+  "attempt_id": "c2ee6481d51a4a8aa63e5331ab4a483e",
+  "started_utc": "2026-12-07T11:47:00.414558+00:00",
+  "raw_response": {
+    "id": "gen-1796644020-FncDO4frJ5xsxpO7wqZW",
+    "object": "chat.completion",
+    "created": 1796644020,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"The passages do not mention watching Snapchat stories as a way to increase your Snapchat score.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence only discusses sending/receiving snaps, not watching stories.\"\n        },\n        {\n            \"text\": \"The score is increased by sending and receiving more snaps.\",\n            \"supported\": true,\n            \"explanation\": \"Multiple passages state score increases with snaps sent and received.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 664,
+      "completion_tokens": 113,
+      "total_tokens": 777,
+      "cost": 0.00019894,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00019894,
+        "upstream_inference_prompt_cost": 0.000156,
+        "upstream_inference_completions_cost": 4.294e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.244349199987482
+}

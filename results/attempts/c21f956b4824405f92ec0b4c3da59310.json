@@ -1,0 +1,51 @@
+{
+  "attempt_id": "c21f956b4824405f92ec0b4c3da59310",
+  "started_utc": "2026-12-07T11:47:49.392498+00:00",
+  "raw_response": {
+    "id": "gen-1796644069-PHDmwCyMnetRGdaan9qr",
+    "object": "chat.completion",
+    "created": 1796644069,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer adds 'Restart the Spooler Service after removing the printer or printer port' as a general step, but the evidence only links restarting the spooler to using Print Manager or the Printers folder specifically.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 553,
+      "completion_tokens": 62,
+      "total_tokens": 615,
+      "cost": 0.00015902,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00015902,
+        "upstream_inference_prompt_cost": 0.00013546,
+        "upstream_inference_completions_cost": 2.356e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 8.711119200015673
+}

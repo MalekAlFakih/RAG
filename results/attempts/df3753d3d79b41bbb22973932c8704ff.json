@@ -1,0 +1,51 @@
+{
+  "attempt_id": "df3753d3d79b41bbb22973932c8704ff",
+  "started_utc": "2026-12-07T12:00:47.159185+00:00",
+  "raw_response": {
+    "id": "gen-1796644847-0ysuXnPFF9f43sya9Ft4",
+    "object": "chat.completion",
+    "created": 1796644847,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer lists 'Increased awareness of bodily functions' as a cause, but the evidence only mentions it as part of a combination thought to result from unknown causes, not as an established cause itself. The evidence states the cause is unknown and factors are 'thought to' contribute.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 653,
+      "completion_tokens": 71,
+      "total_tokens": 724,
+      "cost": 0.00018844,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00018844,
+        "upstream_inference_prompt_cost": 0.00016146,
+        "upstream_inference_completions_cost": 2.698e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 9.825584900012473
+}

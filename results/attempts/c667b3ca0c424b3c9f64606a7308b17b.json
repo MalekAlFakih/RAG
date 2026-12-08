@@ -1,0 +1,51 @@
+{
+  "attempt_id": "c667b3ca0c424b3c9f64606a7308b17b",
+  "started_utc": "2026-12-07T12:05:48.267429+00:00",
+  "raw_response": {
+    "id": "gen-1796645148-BToMNEqeVy7RXBHslUG0",
+    "object": "chat.completion",
+    "created": 1796645148,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"DMSO, or dimethyl sulfoxide, is used in a variety of ways both industrially and medically.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states DMSO has industrial and medical uses.\"\n    },\n    {\n      \"text\": \"Industrially, it is used as an antifreeze and a solvent for numerous chemicals.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says DMSO has industrial uses as an antifreeze and solvent.\"\n    },\n    {\n      \"text\": \"Medically, DMSO is applied to the skin as an anti-inflammatory and general pain reliever.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states applied to skin, DMSO is an anti-inflammatory and general pain reliever.\"\n    },\n    {\n      \"text\": \"Medically, DMSO is most commonly used for muscles and joints.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says DMSO pain relief is most frequently for muscles and joints.\"\n    },\n    {\n      \"text\": \"DMSO is used to promote healing for minor cuts, burns, soft tissue damage, local tissue death, and skin ulcers.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions DMSO used for healing minor cuts, burns, soft tissue damage, local tissue death, skin ulcers.\"\n    },\n    {\n      \"text\": \"DMSO has the unique ability to penetrate skin and tissue, allowing it to enter the bloodstream.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states DMSO can penetrate skin and tissue and enter the bloodstream.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 596,
+      "completion_tokens": 368,
+      "total_tokens": 964,
+      "cost": 0.00027816,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027816,
+        "upstream_inference_prompt_cost": 0.00013832,
+        "upstream_inference_completions_cost": 0.00013984
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.09548230000655
+}

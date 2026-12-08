@@ -1,0 +1,51 @@
+{
+  "attempt_id": "a85a626d0d8b477a82216ded27670e8c",
+  "started_utc": "2026-12-07T11:48:20.477710+00:00",
+  "raw_response": {
+    "id": "gen-1796644100-CgUlRiekDFV3kacYlcCb",
+    "object": "chat.completion",
+    "created": 1796644100,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"On August 23rd, the temperature is expected to be 82 degrees\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states Aug 23 forecast is 82 degrees.\"\n    },\n    {\n      \"text\": \"On August 23rd, there is a 39% chance of rain\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 39 percentage chance of rain for Aug 23.\"\n    },\n    {\n      \"text\": \"On August 23rd, there are 10mph winds from the North-Northwest\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 10 mph winds from North-Northwest for Aug 23.\"\n    },\n    {\n      \"text\": \"On August 24th, the temperature is expected to be 79 degrees\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states Aug 24 forecast is 79 degrees.\"\n    },\n    {\n      \"text\": \"On August 24th, there is a 28% chance of rain\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 28 percentage chance of rain for Aug 24.\"\n    },\n    {\n      \"text\": \"On August 24th, there are 5mph winds from the North-Northeast\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 5 mph winds from North-Northeast for Aug 24.\"\n    },\n    {\n      \"text\": \"On August 18th, the temperature is expected to be 83 degrees\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states Aug 18 forecast is 83 degrees.\"\n    },\n    {\n      \"text\": \"On August 18th, there is a 42% chance of rain\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 42 percentage chance of rain for Aug 18.\"\n    },\n    {\n      \"text\": \"On August 18th, there are 8mph winds from the West-Southwest\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 8 mph winds from West-Southwest for Aug 18.\"\n    },\n    {\n      \"text\": \"On August 19th, the temperature is expected to be 83 degrees\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states Aug 19 forecast is 83 degrees.\"\n    },\n    {\n      \"text\": \"On August 19th, there is a 42% chance of rain\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 42 percentage chance of rain for Aug 19.\"\n    },\n    {\n      \"text\": \"On August 19th, there are 5mph winds from the Northwest\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 5 mph winds from Northwest for Aug 19.\"\n    },\n    {\n      \"text\": \"On August 21st, the temperature is expected to be 81 degrees\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states Aug 21 forecast is 81 degrees.\"\n    },\n    {\n      \"text\": \"On August 21st, there is a 36% chance of rain\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 36 percentage chance of rain for Aug 21.\"\n    },\n    {\n      \"text\": \"On August 21st, there are 10mph winds from the South\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 10 mph winds from South for Aug 21.\"\n    },\n    {\n      \"text\": \"On August 22nd, there will be moderate to heavy rain in the area with thunder\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states Aug 22 forecast is moderate or heavy rain with thunder.\"\n    },\n    {\n      \"text\": \"On August 22nd, there is a 52% chance of rain\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 52 percentage chance of rain for Aug 22.\"\n    },\n    {\n      \"text\": \"On August 22nd, there are 8mph winds from the South\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 8 mph winds from South for Aug 22.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 732,
+      "completion_tokens": 983,
+      "total_tokens": 1715,
+      "cost": 0.00054722,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00054722,
+        "upstream_inference_prompt_cost": 0.00017368,
+        "upstream_inference_completions_cost": 0.00037354
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 46.55944219999947
+}

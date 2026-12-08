@@ -1,0 +1,51 @@
+{
+  "attempt_id": "472f8d1394b84e9fa42643ea84debe87",
+  "started_utc": "2026-12-07T12:07:39.887881+00:00",
+  "raw_response": {
+    "id": "gen-1796645260-URFSo1Hr90oRKMalXlfo",
+    "object": "chat.completion",
+    "created": 1796645260,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Rinse your hair completely with water.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 step 6 says 'Rinse the hair completely' and passage 2 step 3 says 'Thoroughly wet the hair.'\"\n    },\n    {\n      \"text\": \"Use a wide-tooth comb to remove tangles and smooth the hair.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 step 6 says 'use a wide-tooth comb to remove tangles and smooth the hair.'\"\n    },\n    {\n      \"text\": \"Apply a conditioner and allow it to remain on for a few minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 step 7 says 'Apply a conditioner... Allow the conditioner to remain on for a few minutes.'\"\n    },\n    {\n      \"text\": \"Rinse the hair with cool water and comb through it again.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 step 8 says 'Rinse the hair with cool water and comb through it again.'\"\n    },\n    {\n      \"text\": \"Dry the hair with a towel using a patting or stroking motion.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 step 9 says 'Dry the hair with a towel using a patting or stroking motion.'\"\n    },\n    {\n      \"text\": \"Avoid rubbing the hair back and forth or in circles.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 step 9 says 'Never rub the hair back and forth or in circles with a towel.'\"\n    },\n    {\n      \"text\": \"It is recommended to use a hair dryer to completely dry your hair after washing.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'Use a hair dryer Now use a hair dryer to completely dry your hair.'\"\n    },\n    {\n      \"text\": \"Be gentle when handling wet hair to prevent damage.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'Wet hair is weak... handle your hair with proper care...'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 747,
+      "completion_tokens": 484,
+      "total_tokens": 1231,
+      "cost": 0.00035318,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035318,
+        "upstream_inference_prompt_cost": 0.00016926,
+        "upstream_inference_completions_cost": 0.00018392
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 26.227908200002275
+}

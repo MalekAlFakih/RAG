@@ -1,0 +1,51 @@
+{
+  "attempt_id": "26622afbcbc34b39905f7139c5250ea8",
+  "started_utc": "2026-12-07T11:46:42.918705+00:00",
+  "raw_response": {
+    "id": "gen-1796644002-da1KwY9vBIKdA34USrYN",
+    "object": "chat.completion",
+    "created": 1796644002,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"You can track who liked your tweet by using websites like Favotter.net and Favstar.fm.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states Favotter.net and Favstar.fm are sites to track who favorited your tweets.\"\n    },\n    {\n      \"text\": \"You can set up your Twitter account to receive email notifications whenever someone marks one of your tweets as their favorite.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 describes setting up email notifications for when someone favorites a tweet.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 677,
+      "completion_tokens": 142,
+      "total_tokens": 819,
+      "cost": 0.00021334,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021334,
+        "upstream_inference_prompt_cost": 0.00015938,
+        "upstream_inference_completions_cost": 5.396e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 10.586561699979939
+}

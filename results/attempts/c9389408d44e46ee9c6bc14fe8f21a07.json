@@ -1,0 +1,51 @@
+{
+  "attempt_id": "c9389408d44e46ee9c6bc14fe8f21a07",
+  "started_utc": "2026-12-07T11:56:06.934176+00:00",
+  "raw_response": {
+    "id": "gen-1796644566-XkRDdNUwLcOpE1kZL7J4",
+    "object": "chat.completion",
+    "created": 1796644566,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The bratwurst should be cooked in the oven at 350°F.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Heat the oven to 350 F' and describes cooking brats in a casserole dish.\"\n    },\n    {\n      \"text\": \"The bratwurst should be cooked for approximately 30 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Allow the brats to cook for approximately 30 minutes.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 691,
+      "completion_tokens": 136,
+      "total_tokens": 827,
+      "cost": 0.0002147,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002147,
+        "upstream_inference_prompt_cost": 0.00016302,
+        "upstream_inference_completions_cost": 5.168e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.978481400001328
+}

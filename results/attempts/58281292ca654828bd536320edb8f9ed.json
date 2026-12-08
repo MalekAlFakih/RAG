@@ -1,0 +1,51 @@
+{
+  "attempt_id": "58281292ca654828bd536320edb8f9ed",
+  "started_utc": "2026-12-07T11:47:35.895729+00:00",
+  "raw_response": {
+    "id": "gen-1796644055-3iwPKhiAvKQQyejaRCPu",
+    "object": "chat.completion",
+    "created": 1796644055,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Republicans use \\\"winning the majority of delegates\\\" to allocate delegates in their presidential nominating procedure.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence describes winner-take-all or proportional allocation, not 'winning the majority' as the method.\"\n    },\n    {\n      \"text\": \"A candidate must win at least 1,191 delegates at the convention to become the nominee.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 and 3 state this threshold.\"\n    },\n    {\n      \"text\": \"Winning the majority of delegates can achieve winning at least 1,191 delegates.\",\n      \"supported\": true,\n      \"explanation\": \"Logical inference: majority implies meeting the threshold.\"\n    },\n    {\n      \"text\": \"Passage 1 mentions \\\"proportionate allocation\\\".\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states delegates awarded proportionally.\"\n    },\n    {\n      \"text\": \"Proportionate allocation suggests delegates are allocated based on a candidate's performance in primaries rather than simply winning the popular vote.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 explains proportional award by share of primary vote.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 554,
+      "completion_tokens": 280,
+      "total_tokens": 834,
+      "cost": 0.0002338,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002338,
+        "upstream_inference_prompt_cost": 0.0001274,
+        "upstream_inference_completions_cost": 0.0001064
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.704606000013882
+}

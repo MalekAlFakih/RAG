@@ -1,0 +1,51 @@
+{
+  "attempt_id": "97a43acd493c4f6791d3effa1315aa71",
+  "started_utc": "2026-12-07T12:06:40.740139+00:00",
+  "raw_response": {
+    "id": "gen-1796645200-78wlrHq1VxKny0UfSoub",
+    "object": "chat.completion",
+    "created": 1796645200,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer adds unsupported details: 'reverse order, starting with the last number and ending with the first number' and 'first ticket pulled' for the $500 prize, which are not in the evidence. It also misstates the 50-50 draw's prize pool as 50% of gross proceeds, while evidence says 50% of the prize pool goes to the winner.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 760,
+      "completion_tokens": 94,
+      "total_tokens": 854,
+      "cost": 0.000225,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000225,
+        "upstream_inference_prompt_cost": 0.00018928,
+        "upstream_inference_completions_cost": 3.572e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 4.119344000006095
+}

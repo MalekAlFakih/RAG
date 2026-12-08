@@ -1,0 +1,51 @@
+{
+  "attempt_id": "6a407583a9ad4967abddafa62a030516",
+  "started_utc": "2026-12-07T11:56:32.555558+00:00",
+  "raw_response": {
+    "id": "gen-1796644592-p8cYWIgXg7Od1yyHFXaV",
+    "object": "chat.completion",
+    "created": 1796644592,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"The ADA applies to all employers in the private sector that have four to fifteen employees\",\n            \"supported\": true,\n            \"explanation\": \"passage 1 states ADA applies to private sector employers with four to fifteen employees.\"\n        },\n        {\n            \"text\": \"The FEHA affects more employees than the ADA\",\n            \"supported\": true,\n            \"explanation\": \"passage 1 says FEHA affects more employees than ADA.\"\n        },\n        {\n            \"text\": \"The FEHA does not distinguish between private and public employers\",\n            \"supported\": true,\n            \"explanation\": \"passage 1 states FEHA doesn’t distinguish between private and public employers.\"\n        },\n        {\n            \"text\": \"The ADA requires a physical or mental impairment to substantially limit a major life activity\",\n            \"supported\": true,\n            \"explanation\": \"passage 3 says ADA requires impairment to substantially limit a major life activity.\"\n        },\n        {\n            \"text\": \"The FEHA only requires that a mental and physical disability limit a major life activity, without the need for it to be a substantial limit\",\n            \"supported\": true,\n            \"explanation\": \"passage 3 states FEHA requires only a limit, not a substantial limit.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 582,
+      "completion_tokens": 285,
+      "total_tokens": 867,
+      "cost": 0.00024298,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00024298,
+        "upstream_inference_prompt_cost": 0.00013468,
+        "upstream_inference_completions_cost": 0.0001083
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 18.1120417000202
+}

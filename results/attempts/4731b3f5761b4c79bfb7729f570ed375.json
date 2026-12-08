@@ -1,0 +1,51 @@
+{
+  "attempt_id": "4731b3f5761b4c79bfb7729f570ed375",
+  "started_utc": "2026-12-07T11:49:37.515401+00:00",
+  "raw_response": {
+    "id": "gen-1796644177-BnIrQqFNlqucvFgzzriM",
+    "object": "chat.completion",
+    "created": 1796644177,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Lay a towel in the sink and fill it with hot water.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says: 'Lay a towel in the sink before filling with hot water.'\"\n    },\n    {\n      \"text\": \"Wash one wine glass at a time to avoid damage.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says: 'Wash one wine glass at a time to avoid damage.'\"\n    },\n    {\n      \"text\": \"Use a small amount of mild detergent and apply it only to the bottom of the glass and around the rim.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says: 'use a small amount of detergent and use it only where it's needed -- in the bottom of the glass and around the rim.'\"\n    },\n    {\n      \"text\": \"Scrub the inside of the glass with a stemware brush that has soft-foam bristles.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says: 'use a stemware brush with soft-foam bristles.'\"\n    },\n    {\n      \"text\": \"Rinse the glass thoroughly with hot water.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says: 'After rinsing thoroughly with hot water.'\"\n    },\n    {\n      \"text\": \"If there is stubborn wine residue, dissolve a small amount of baking soda in hot water and let it stand in the glass for a few minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says: 'Dissolve a small amount of soda with hot water and let it stand in the glass for a few minutes.'\"\n    },\n    {\n      \"text\": \"Gently scrub the glass again with the stemware brush.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention scrubbing again after baking soda.\"\n    },\n    {\n      \"text\": \"Rinse the glass once more with hot water.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention a second rinse after baking soda.\"\n    },\n    {\n      \"text\": \"Dry the wine glasses with a smooth lint-free cloth, such as a microfiber or flour sack towel.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says: 'dry the wine glasses with a smooth lint-free cloth, such as a microfiber or flour sack towel.'\"\n    },\n    {\n      \"text\": \"Make sure to dry them completely to avoid any stains or spots.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions stains if left overnight, but not that drying completely avoids them.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 732,
+      "completion_tokens": 577,
+      "total_tokens": 1309,
+      "cost": 0.00039294,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00039294,
+        "upstream_inference_prompt_cost": 0.00017368,
+        "upstream_inference_completions_cost": 0.00021926
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.06904349999968
+}

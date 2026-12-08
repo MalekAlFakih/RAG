@@ -1,0 +1,51 @@
+{
+  "attempt_id": "56c2d2a002ae466183fc91280a39eb11",
+  "started_utc": "2026-12-07T12:03:03.920849+00:00",
+  "raw_response": {
+    "id": "gen-1796644983-OuecfHjzLLKeNhnzZ1Zp",
+    "object": "chat.completion",
+    "created": 1796644983,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The diaphragm muscle contracts to take air into the lungs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'The diaphragm muscle... contracts in order to take air into the lungs.'\"\n    },\n    {\n      \"text\": \"The diaphragm muscle relaxes to let air out.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'it relaxes in order to let it out again.'\"\n    },\n    {\n      \"text\": \"This movement increases the volume of the thoracic cavity and lungs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Increasing the volume of the thoracic cavity drags along with it the lungs, which increases the volume of the lungs.'\"\n    },\n    {\n      \"text\": \"This movement causes a decrease in air pressure.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'which causes a decrease in the air pressure in the lungs.'\"\n    },\n    {\n      \"text\": \"The decrease in air pressure forces air from the atmosphere into the lungs, allowing inhalation.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'forcing air from the atmosphere into the lungs, causing you to inhale.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 611,
+      "completion_tokens": 296,
+      "total_tokens": 907,
+      "cost": 0.0002547,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002547,
+        "upstream_inference_prompt_cost": 0.00014222,
+        "upstream_inference_completions_cost": 0.00011248
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.445880099985516
+}

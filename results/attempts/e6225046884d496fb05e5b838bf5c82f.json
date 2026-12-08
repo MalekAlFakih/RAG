@@ -1,0 +1,51 @@
+{
+  "attempt_id": "e6225046884d496fb05e5b838bf5c82f",
+  "started_utc": "2026-12-07T11:53:17.681090+00:00",
+  "raw_response": {
+    "id": "gen-1796644397-NkO9XZIyt7EEK7MQ0kge",
+    "object": "chat.completion",
+    "created": 1796644397,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Refined coconut oil is made from dried coconut fruit.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Refined coconut oil is made from the dried coconut fruit'.\"\n    },\n    {\n      \"text\": \"Unrefined coconut oil is made from the flesh of fresh coconuts.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'unrefined coconut oil... is made from the flesh of the fresh coconuts'.\"\n    },\n    {\n      \"text\": \"Unrefined coconut oil has a distinct coconut flavor and aroma.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says it has 'distinct aroma and flavor'; Passage 3 says it 'carries a mild coconut flavor and aroma'.\"\n    },\n    {\n      \"text\": \"Refined coconut oil has a neutral taste and odor due to deodorization.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states refined oil is deodorized and 'has no discernible taste or smell'.\"\n    },\n    {\n      \"text\": \"Refined coconut oil has a higher smoking point (450°F) than unrefined coconut oil (350°F).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 gives smoking points as 450°F for refined and 350°F for unrefined.\"\n    },\n    {\n      \"text\": \"Refined coconut oil is more suitable for high-temperature cooking methods like frying.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Because of its greater heat tolerance, refined coconut oil can be a better option for high-temperature cooking methods such as frying'.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 609,
+      "completion_tokens": 392,
+      "total_tokens": 1001,
+      "cost": 0.00029066,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00029066,
+        "upstream_inference_prompt_cost": 0.0001417,
+        "upstream_inference_completions_cost": 0.00014896
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 12.470445399987511
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "738d8b6e30a149579224f43cd90d145e",
+  "started_utc": "2026-12-07T11:47:23.326467+00:00",
+  "raw_response": {
+    "id": "gen-1796644043-FxpkHK5cz0YGofAnLsVA",
+    "object": "chat.completion",
+    "created": 1796644043,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Technology has changed the workplace by increasing efficiency and productivity.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states technology increases efficiency and productivity.\"\n    },\n    {\n      \"text\": \"Technology has changed the workplace by transforming the dynamics of the workplace.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says technology is changing the dynamics of the workplace.\"\n    },\n    {\n      \"text\": \"Technology has changed the workplace by allowing employees to interact with a global market.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions technology allows employees to interact with a global market.\"\n    },\n    {\n      \"text\": \"Technology has changed the workplace by allowing employees to work remotely.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions 'take work out on the road,' which implies mobility but not explicitly remote work.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 487,
+      "completion_tokens": 211,
+      "total_tokens": 698,
+      "cost": 0.00019016,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00019016,
+        "upstream_inference_prompt_cost": 0.00010998,
+        "upstream_inference_completions_cost": 8.018e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 8.124907799996436
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "8258e421836548ce8929e7e4a1fc1f08",
+  "started_utc": "2026-12-07T11:53:28.955745+00:00",
+  "raw_response": {
+    "id": "gen-1796644408-a1N7DjYRA3uWK2JiTkUN",
+    "object": "chat.completion",
+    "created": 1796644408,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"The word \\\"Gemini\\\" is Latin for twins\",\n            \"supported\": true,\n            \"explanation\": \"passage 1 states: 'The word “Gemini” is a Latin word for twins'\"\n        },\n        {\n            \"text\": \"Gemini is used to name one of the constellations\",\n            \"supported\": true,\n            \"explanation\": \"passage 1 says it is one of the constellations\"\n        },\n        {\n            \"text\": \"The first known reference to Gemini was in Aristotle’s Meteorologica, written over 300 years BC\",\n            \"supported\": true,\n            \"explanation\": \"passage 1: 'first known reference... in Aristotle’s Meteorologica, over 300 years BC'\"\n        },\n        {\n            \"text\": \"In the zodiac, Gemini is the third sign, following Taurus\",\n            \"supported\": true,\n            \"explanation\": \"passage 2: 'In the zodiac, it follows Taurus and takes the third 30 degrees'\"\n        },\n        {\n            \"text\": \"Gemini takes up 30 degrees of the zodiacal circle\",\n            \"supported\": true,\n            \"explanation\": \"passage 2: 'takes the third 30 degrees of the zodiacal circle'\"\n        },\n        {\n            \"text\": \"Gemini is a mutable sign\",\n            \"supported\": true,\n            \"explanation\": \"passage 2: 'Gemini is a mutable sign'\"\n        },\n        {\n            \"text\": \"Gemini indicates the end of spring and the coming change of seasons\",\n            \"supported\": true,\n            \"explanation\": \"passage 2: 'preceding the summer... announces change... Taurus spring has ended'\"\n        },\n        {\n            \"text\": \"The twins represented in Gemini mythology are Castor and Pollux of Greek mythology\",\n            \"supported\": true,\n            \"explanation\": \"passage 3: 'the twins represented... are Castor and Pollux of Greek mythology'\"\n        },\n        {\n            \"text\": \"Castor and Pollux share the same mother but have different fathers\",\n            \"supported\": true,\n            \"explanation\": \"passage 3: 'They share the same mother... but have different fathers'\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 639,
+      "completion_tokens": 498,
+      "total_tokens": 1137,
+      "cost": 0.00033874,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00033874,
+        "upstream_inference_prompt_cost": 0.0001495,
+        "upstream_inference_completions_cost": 0.00018924
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 24.24939650000306
+}

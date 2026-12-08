@@ -1,0 +1,51 @@
+{
+  "attempt_id": "1809765b47b1430e9fe505ad1452a527",
+  "started_utc": "2026-12-07T12:00:02.210081+00:00",
+  "raw_response": {
+    "id": "gen-1796644802-3T13PQI9kIlfhm5As3Mp",
+    "object": "chat.completion",
+    "created": 1796644802,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Refined coconut oil is made from dried coconut fruit\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states refined coconut oil is made from dried coconut fruit.\"\n    },\n    {\n      \"text\": \"Refined coconut oil has no discernible taste or smell\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says refined coconut oil is deodorized and has no discernible taste or smell.\"\n    },\n    {\n      \"text\": \"Refined coconut oil has a higher smoking point of 450 degrees F\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states refined coconut oil has a smoking point of 450°F.\"\n    },\n    {\n      \"text\": \"Refined coconut oil is suitable for high-temperature cooking\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says refined coconut oil can be better for high-temperature cooking like frying.\"\n    },\n    {\n      \"text\": \"Unrefined coconut oil is made from fresh coconut flesh\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states unrefined coconut oil is made from fresh coconut flesh.\"\n    },\n    {\n      \"text\": \"Unrefined coconut oil carries a mild coconut flavor and aroma\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says unrefined oil carries a mild coconut flavor and aroma.\"\n    },\n    {\n      \"text\": \"Unrefined coconut oil has a lower smoking point of 350 degrees F\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states unrefined coconut oil has a smoking point of 350°F.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 529,
+      "completion_tokens": 380,
+      "total_tokens": 909,
+      "cost": 0.0002653,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002653,
+        "upstream_inference_prompt_cost": 0.0001209,
+        "upstream_inference_completions_cost": 0.0001444
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 22.16828769998392
+}

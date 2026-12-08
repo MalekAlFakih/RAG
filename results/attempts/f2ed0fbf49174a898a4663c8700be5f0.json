@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f2ed0fbf49174a898a4663c8700be5f0",
+  "started_utc": "2026-12-07T12:02:32.500643+00:00",
+  "raw_response": {
+    "id": "gen-1796644952-LYQvCNm1uJ0xuSqcJBH0",
+    "object": "chat.completion",
+    "created": 1796644952,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims an average temperature of 23 °F (12 °C), which is a subtraction of high and low averages. The evidence provides average high (79 °F) and low (56 °F) but does not support calculating or stating a single average temperature from them.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 576,
+      "completion_tokens": 73,
+      "total_tokens": 649,
+      "cost": 0.00016918,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00016918,
+        "upstream_inference_prompt_cost": 0.00014144,
+        "upstream_inference_completions_cost": 2.774e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 9.873334900010377
+}

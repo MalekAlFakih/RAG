@@ -1,0 +1,51 @@
+{
+  "attempt_id": "edc4472b92b848a3a7761112ffddf4ca",
+  "started_utc": "2026-12-07T12:01:49.498433+00:00",
+  "raw_response": {
+    "id": "gen-1796644909-7bZP5H0zTyflM0lpMP9W",
+    "object": "chat.completion",
+    "created": 1796644909,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Start by painting the wood piece with a basecoat of flat or satin paint.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Paint your wood piece with a basecoat of flat or satin paint'.\"\n    },\n    {\n      \"text\": \"Satin paint is easier to work with, but flat paint gives an older look.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'satin paint is easier to work with, but flat paint results in an older look'.\"\n    },\n    {\n      \"text\": \"Once the basecoat dries, mix paint that's two shades darker than your basecoat with an equal amount of glaze.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 includes: 'Mix paint that’s two shades darker than your basecoat with an equal amount of glaze'.\"\n    },\n    {\n      \"text\": \"Dab a crumpled rag or plastic bag in the glaze mixture and apply it to the wood.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'drip a crumpled rag or plastic bag in the glaze mixture' (paraphrase of 'drip' to 'dab' is faithful).\"\n    },\n    {\n      \"text\": \"You can also layer stain for a cool, antique effect.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 discusses 'layering stain for a cool effect' and 'antique finish'.\"\n    },\n    {\n      \"text\": \"Apply the stain, distress the wood, then apply another layer of stain.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions layering stain but does not specify the order of distressing between stain layers.\"\n    },\n    {\n      \"text\": \"Another technique involves applying a layer of molding paste which dries white.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Apply a layer of molding paste, which dries white'.\"\n    },\n    {\n      \"text\": \"Then mixing in a rust or dull color such as yellow ochre or paynes grey.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'Mix in a rust or dull color, such as yellow ochre or paynes grey'.\"\n    },\n    {\n      \"text\": \"Spreading it over the wood, and letting it dry.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence in passage 2 says 'spread the mixture over the canvas', not wood.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 903,
+      "completion_tokens": 574,
+      "total_tokens": 1477,
+      "cost": 0.00043626,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00043626,
+        "upstream_inference_prompt_cost": 0.00021814,
+        "upstream_inference_completions_cost": 0.00021812
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 28.2661959999823
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "7913cd3445014c20b046e5429e51646d",
+  "started_utc": "2026-12-07T11:47:16.765667+00:00",
+  "raw_response": {
+    "id": "gen-1796644036-sRmwsYtmLB71XD63e5XE",
+    "object": "chat.completion",
+    "created": 1796644036,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The color of urine can indicate various health conditions.\",\n      \"supported\": true,\n      \"explanation\": \"Passages link urine color to health conditions like infections, cancer, porphyria, and kidney diseases.\"\n    },\n    {\n      \"text\": \"Normal urine is typically pale yellow.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'The normal color of urine is pale yellow.'\"\n    },\n    {\n      \"text\": \"Normal urine is pale yellow due to the pigment urochrome.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'this color is due to the pigment urochrome.'\"\n    },\n    {\n      \"text\": \"If kidney diseases are present, the filtration and re-absorption stages of urine production may be malfunctioning.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'in cases of kidney diseases, the filtration and selective re-absorption stages... are malfunctioning.'\"\n    },\n    {\n      \"text\": \"If kidney diseases are present, the malfunctioning stages may alter the pale color of urine.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'this pale color... is sometimes altered when... kidney diseases... are malfunctioning.'\"\n    },\n    {\n      \"text\": \"Red urine is typically a sign of blood in the urine.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Seeing red urine is typically a sign that there is blood in the urine.'\"\n    },\n    {\n      \"text\": \"Red urine can indicate serious conditions like infections or cancer.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'can be a sign of something serious, like an infection or cancer.'\"\n    },\n    {\n      \"text\": \"Deep purple urine is an identifying characteristic of porphyria.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Deep purple urine is an identifying characteristic of porphyria.'\"\n    },\n    {\n      \"text\": \"Porphyria is a rare, inherited disorder of red blood cells.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'a rare, inherited disorder of red blood cells.'\"\n    },\n    {\n      \"text\": \"Foods and medications can also affect urine color.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Pigments and other compounds in certain foods and medications may change your urine color.'\"\n    },\n    {\n      \"text\": \"Beets, berries, and fava beans are among the foods most likely to cause changes in urine color.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'Beets, berries and fava beans are among the foods most likely to affect urine color.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 565,
+      "completion_tokens": 640,
+      "total_tokens": 1205,
+      "cost": 0.00037346,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00037346,
+        "upstream_inference_prompt_cost": 0.00013026,
+        "upstream_inference_completions_cost": 0.0002432
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 31.696160099992994
+}

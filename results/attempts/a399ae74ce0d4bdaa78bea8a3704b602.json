@@ -1,0 +1,51 @@
+{
+  "attempt_id": "a399ae74ce0d4bdaa78bea8a3704b602",
+  "started_utc": "2026-12-07T12:04:00.703348+00:00",
+  "raw_response": {
+    "id": "gen-1796645040-5miy6kuYy0RSSgPa1Sfv",
+    "object": "chat.completion",
+    "created": 1796645040,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Patterned rollers can work effectively for creating random patterns on walls for faux finishing techniques.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states homemade texture rollers can work better for random patterns in faux finishes.\"\n    },\n    {\n      \"text\": \"Patterned rollers can work effectively for stimulating the skin and improving its appearance by using with serums or moisturizers.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 2 discusses a Dermaroller, not a patterned roller; evidence does not support patterned rollers for skin.\"\n    },\n    {\n      \"text\": \"Patterned rollers can work effectively for creating unique textures on walls by stretching and twisting rubber bands on a basic texture roller.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 describes using rubber bands on a roller to create textures on walls.\"\n    },\n    {\n      \"text\": \"Patterned rollers can work well for various purposes, depending on the context and application.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence shows patterned rollers work for wall textures and faux finishes.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 703,
+      "completion_tokens": 254,
+      "total_tokens": 957,
+      "cost": 0.00026266,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00026266,
+        "upstream_inference_prompt_cost": 0.00016614,
+        "upstream_inference_completions_cost": 9.652e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 15.766620600013994
+}

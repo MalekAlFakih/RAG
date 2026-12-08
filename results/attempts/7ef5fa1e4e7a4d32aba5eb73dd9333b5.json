@@ -1,0 +1,51 @@
+{
+  "attempt_id": "7ef5fa1e4e7a4d32aba5eb73dd9333b5",
+  "started_utc": "2026-12-07T12:02:57.278122+00:00",
+  "raw_response": {
+    "id": "gen-1796644977-LTu9fKGK7SV9KcGTFgqQ",
+    "object": "chat.completion",
+    "created": 1796644977,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"unsupported\": true,\n    \"explanation\": \"The answer claims over-fertilization can be determined by checking if leaf blades bounce back after stepping on them, but the evidence says if they lay flat, you've over-fertilized, which contradicts the answer's interpretation.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 519,
+      "completion_tokens": 61,
+      "total_tokens": 580,
+      "cost": 0.00014148,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00014148,
+        "upstream_inference_prompt_cost": 0.0001183,
+        "upstream_inference_completions_cost": 2.318e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.735989400011022
+}

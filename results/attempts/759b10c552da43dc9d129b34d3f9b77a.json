@@ -1,0 +1,51 @@
+{
+  "attempt_id": "759b10c552da43dc9d129b34d3f9b77a",
+  "started_utc": "2026-12-07T12:02:45.166545+00:00",
+  "raw_response": {
+    "id": "gen-1796644965-oz2qsXDCT2d5GcdpgidE",
+    "object": "chat.completion",
+    "created": 1796644965,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer correctly states that adverb clauses modify verbs/adjectives/adverbs and are introduced by listed subordinate conjunctions, while adjective clauses modify nouns/pronouns and are introduced by relative pronouns or subordinate conjunctions 'when' and 'where', all supported by the evidence.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 514,
+      "completion_tokens": 69,
+      "total_tokens": 583,
+      "cost": 0.00015154,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00015154,
+        "upstream_inference_prompt_cost": 0.00012532,
+        "upstream_inference_completions_cost": 2.622e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 6.776661999989301
+}

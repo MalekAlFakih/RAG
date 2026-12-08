@@ -1,0 +1,51 @@
+{
+  "attempt_id": "0fbb03664c0a40d4bee7f5038b7bf223",
+  "started_utc": "2026-12-07T11:58:28.500457+00:00",
+  "raw_response": {
+    "id": "gen-1796644729-ijFt4VK8sUgmxDC9xi9O",
+    "object": "chat.completion",
+    "created": 1796644729,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Company goodwill refers to the positive image and reputation of a business that is built over time through providing quality products or services, satisfying customers, and building strong relationships with them.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states goodwill is a business asset from customer trust due to good service/product, and the 'whole advantage of the reputation and connection with customers'.\"\n    },\n    {\n      \"text\": \"Goodwill is a valuable asset for any business.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 calls goodwill a 'business asset'.\"\n    },\n    {\n      \"text\": \"Goodwill helps to attract new customers.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says goodwill 'will increase your customer base'.\"\n    },\n    {\n      \"text\": \"Goodwill helps to retain existing customers.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says goodwill will 'retain old clients'.\"\n    },\n    {\n      \"text\": \"Goodwill helps to attract investors.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says goodwill will 'attract investors'.\"\n    },\n    {\n      \"text\": \"Goodwill helps to build trust and loyalty among customers.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says customers 'develop a trust for the business' due to good service/product, creating goodwill.\"\n    },\n    {\n      \"text\": \"Trust and loyalty lead to long-term relationships and repeat business.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states trust makes customers 'repeat customers' and describes connection as tending 'to make that connection permanent'.\"\n    },\n    {\n      \"text\": \"A strong reputation and goodwill can make a business more attractive to potential investors and buyers.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says goodwill will 'attract investors and attract future buyers'.\"\n    },\n    {\n      \"text\": \"Goodwill can help a business to stand out from its competitors.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions attracting customers/investors, but does not state it helps stand out from competitors.\"\n    },\n    {\n      \"text\": \"Goodwill can help a business establish a unique identity in the marketplace.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention establishing a unique identity.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 655,
+      "completion_tokens": 540,
+      "total_tokens": 1195,
+      "cost": 0.00035886,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035886,
+        "upstream_inference_prompt_cost": 0.00015366,
+        "upstream_inference_completions_cost": 0.0002052
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 62.28956569998991
+}

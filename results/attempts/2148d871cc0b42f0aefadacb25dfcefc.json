@@ -1,0 +1,51 @@
+{
+  "attempt_id": "2148d871cc0b42f0aefadacb25dfcefc",
+  "started_utc": "2026-12-07T11:50:55.501970+00:00",
+  "raw_response": {
+    "id": "gen-1796644255-RfFeSa31H9BBG6gn0LeP",
+    "object": "chat.completion",
+    "created": 1796644255,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer states craters can be caused by meteorite impacts, but the evidence only attributes meteorite impacts to craters in passage 2, not volcanic craters specifically, and passage 1 and 3 define volcanic craters solely as volcanic features.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 737,
+      "completion_tokens": 67,
+      "total_tokens": 804,
+      "cost": 0.00020876,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020876,
+        "upstream_inference_prompt_cost": 0.0001833,
+        "upstream_inference_completions_cost": 2.546e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 3.6463509000022896
+}

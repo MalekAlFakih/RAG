@@ -1,0 +1,51 @@
+{
+  "attempt_id": "fd79935bccd84959acbe6339fb16539b",
+  "started_utc": "2026-12-07T11:50:16.078409+00:00",
+  "raw_response": {
+    "id": "gen-1796644216-Lv1paGYjBkexHO0RkG4Q",
+    "object": "chat.completion",
+    "created": 1796644216,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The normal range for BNP (B-type Natriuretic Peptide) levels in the blood is low.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 'Normally, only a low amount of BNP is found in your blood.'\"\n    },\n    {\n      \"text\": \"The exact value [for the normal range] is not specified.\",\n      \"supported\": true,\n      \"explanation\": \"No specific numerical range is provided in the evidence.\"\n    },\n    {\n      \"text\": \"BNP values tend to increase with age.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'BNP values tend to increase with age'.\"\n    },\n    {\n      \"text\": \"BNP values are higher in women than men.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'are higher in women than men'.\"\n    },\n    {\n      \"text\": \"High levels of BNP are indicative of heart failure.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 'if your B-type natriuretic peptide level is high, you probably have heart failure'.\"\n    },\n    {\n      \"text\": \"Low levels of BNP tend to exclude heart failure.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 'The finding of low levels tends to exclude heart failure'.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 768,
+      "completion_tokens": 325,
+      "total_tokens": 1093,
+      "cost": 0.00030654,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030654,
+        "upstream_inference_prompt_cost": 0.00018304,
+        "upstream_inference_completions_cost": 0.0001235
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.713965000002645
+}

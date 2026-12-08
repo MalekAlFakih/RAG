@@ -1,0 +1,51 @@
+{
+  "attempt_id": "219bd9517d004babacf80b0746199a6e",
+  "started_utc": "2026-12-07T11:46:13.139724+00:00",
+  "raw_response": {
+    "id": "gen-1796643973-sOUNLtlpA9qBCpWqcfa3",
+    "object": "chat.completion",
+    "created": 1796643973,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"Carbon footprint measures the environmental impact of one's lifestyle.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states: 'Your carbon footprint measures the environmental impact of your lifestyle.'\"\n        },\n        {\n            \"text\": \"Carbon footprint can be reduced by making changes to daily activities.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 says: 'You can reduce your footprint by changing the way you live your life.'\"\n        },\n        {\n            \"text\": \"Reducing carbon footprint involves using alternative energy sources, conserving energy, and reducing meat consumption.\",\n            \"supported\": false,\n            \"explanation\": \"The evidence mentions reducing footprint by changing lifestyle but does not specify these particular actions.\"\n        }\n    ],\n    \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 743,
+      "completion_tokens": 178,
+      "total_tokens": 921,
+      "cost": 0.00024418,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00024418,
+        "upstream_inference_prompt_cost": 0.00017654,
+        "upstream_inference_completions_cost": 6.764e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 11.8460180000111
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b830a6fba0844053aa494be584aa687d",
+  "started_utc": "2026-12-07T11:48:56.392422+00:00",
+  "raw_response": {
+    "id": "gen-1796644136-NCDYY9VF3SicnFYJ6Q1a",
+    "object": "chat.completion",
+    "created": 1796644136,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims Vietnam's colonial period was 'much shorter' than India's, but the evidence only states France lost Indochina in 1945 and the UK lost India in 1947, not the durations. It also adds that India supported Vietnam's independence, which the evidence does not explicitly state.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 741,
+      "completion_tokens": 78,
+      "total_tokens": 819,
+      "cost": 0.00021398,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021398,
+        "upstream_inference_prompt_cost": 0.00018434,
+        "upstream_inference_completions_cost": 2.964e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 11.51481990001048
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "cb0b097b9aee40a4809f96473542cd00",
+  "started_utc": "2026-12-07T12:01:42.643224+00:00",
+  "raw_response": {
+    "id": "gen-1796644902-hAX7bMLln5cfCmEIHt6p",
+    "object": "chat.completion",
+    "created": 1796644902,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer adds claims not established by the evidence, such as 'immersive and engaging retail experience,' 'influencing consumer behavior,' and 'inviting and persuasive shopping environment.' The evidence only mentions projecting retail strategy, a metaphor about making the horse drink, and studying influence, but does not support these specific descriptive assertions.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 585,
+      "completion_tokens": 81,
+      "total_tokens": 666,
+      "cost": 0.00017456,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017456,
+        "upstream_inference_prompt_cost": 0.00014378,
+        "upstream_inference_completions_cost": 3.078e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 15.658712100004777
+}

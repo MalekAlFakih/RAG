@@ -1,0 +1,51 @@
+{
+  "attempt_id": "d86cffaa6e634d5aa193a5e45903325c",
+  "started_utc": "2026-12-07T11:49:37.541193+00:00",
+  "raw_response": {
+    "id": "gen-1796644177-RFyV3cfsndK54CKDFzyI",
+    "object": "chat.completion",
+    "created": 1796644177,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"Forest fires are beneficial to conifers like jack pines because they rely on fire to spread their seeds.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence states jack pines rely on fire to spread seeds.\"\n        },\n        {\n            \"text\": \"The resin-filled cones of jack pines remain dormant until a fire occurs and melts the resin.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence says cones remain dormant until fire melts resin.\"\n        },\n        {\n            \"text\": \"The cones open and release their seeds after the resin melts.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence says cones pop open and seeds fall or blow out.\"\n        },\n        {\n            \"text\": \"This allows for new growth and regeneration of the forest.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence states fire clears way for new growth and regenerates forest.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 595,
+      "completion_tokens": 211,
+      "total_tokens": 806,
+      "cost": 0.00021824,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021824,
+        "upstream_inference_prompt_cost": 0.00013806,
+        "upstream_inference_completions_cost": 8.018e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 9.329438099986874
+}

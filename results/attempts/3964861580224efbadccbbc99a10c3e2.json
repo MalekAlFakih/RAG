@@ -1,0 +1,51 @@
+{
+  "attempt_id": "3964861580224efbadccbbc99a10c3e2",
+  "started_utc": "2026-12-07T11:58:23.210338+00:00",
+  "raw_response": {
+    "id": "gen-1796644703-dD4VipS9cbfWgAgmmUfx",
+    "object": "chat.completion",
+    "created": 1796644703,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer accurately paraphrases passages 1 and 3, which state that the weighted average method assigns an average cost to each inventory item sold, based on the average cost of all inventories currently available.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 720,
+      "completion_tokens": 56,
+      "total_tokens": 776,
+      "cost": 0.00020016,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020016,
+        "upstream_inference_prompt_cost": 0.00017888,
+        "upstream_inference_completions_cost": 2.128e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 1.974243300006492
+}

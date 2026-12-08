@@ -1,0 +1,51 @@
+{
+  "attempt_id": "1d1f428fad55486c98553d2d53e07bb2",
+  "started_utc": "2026-12-07T12:06:04.441489+00:00",
+  "raw_response": {
+    "id": "gen-1796645164-fY0RTWOoCCEZJiCXhzw7",
+    "object": "chat.completion",
+    "created": 1796645164,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To soften sugar, place brown sugar in a plastic container with a small piece of plastic wrap or foil over the sugar.\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 describes this exact method for brown sugar.\"\n    },\n    {\n      \"text\": \"Put a damp paper towel or napkin on top of the plastic/foil.\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 states to put a damp paper towel or napkin on top.\"\n    },\n    {\n      \"text\": \"Cover tightly.\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 says to cover tightly.\"\n    },\n    {\n      \"text\": \"Remove damp paper towel in a couple of days.\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 instructs to remove the damp paper towel in a couple of days.\"\n    },\n    {\n      \"text\": \"Alternatively, preheat oven to lowest temperature (150-200 degrees).\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 says preheat oven to lowest temperature, 150-200 degrees.\"\n    },\n    {\n      \"text\": \"Remove sugar from package.\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 states to remove sugar from the package.\"\n    },\n    {\n      \"text\": \"Put in an ovenproof container and place in the warm oven for 15 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 says put in an ovenproof container and place in warm oven for approximately 15 minutes.\"\n    },\n    {\n      \"text\": \"Tap sugar with a spoon and if it starts to fall apart, turn oven off and leave sugar in the oven for an hour or two to completely dry out.\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 describes tapping with a spoon and leaving in oven if it falls apart.\"\n    },\n    {\n      \"text\": \"Store granulated sugar in an airtight container.\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 states to always store granulated sugar in an airtight container.\"\n    },\n    {\n      \"text\": \"Store confectioners sugar in a cool, dry location.\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 says store confectioners sugar in a cool, dry location.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 675,
+      "completion_tokens": 530,
+      "total_tokens": 1205,
+      "cost": 0.00036026,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00036026,
+        "upstream_inference_prompt_cost": 0.00015886,
+        "upstream_inference_completions_cost": 0.0002014
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 16.339085399988107
+}

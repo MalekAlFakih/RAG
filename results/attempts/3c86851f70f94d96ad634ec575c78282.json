@@ -1,0 +1,51 @@
+{
+  "attempt_id": "3c86851f70f94d96ad634ec575c78282",
+  "started_utc": "2026-12-07T11:50:04.236742+00:00",
+  "raw_response": {
+    "id": "gen-1796644204-jevutxNIDIw459KXY1Xa",
+    "object": "chat.completion",
+    "created": 1796644204,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Company goodwill refers to the positive feelings and loyalty of customers towards a business, gained through providing good services or products, building trust, and creating a strong reputation.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states goodwill is 'the good will of the customers toward the business' developed from good service/product and trust.\"\n    },\n    {\n      \"text\": \"Goodwill is important because it can increase customer retention.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 say goodwill 'retain old clients'; passage 3 mentions 'repeat customers'.\"\n    },\n    {\n      \"text\": \"Goodwill can attract new customers.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 state goodwill 'increase your customer base'; passage 3 mentions customers 'tell others'.\"\n    },\n    {\n      \"text\": \"Goodwill can make the business more attractive to investors.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 explicitly say goodwill 'attract investors'.\"\n    },\n    {\n      \"text\": \"Goodwill can make the business more attractive to potential buyers.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 explicitly say goodwill 'attract future buyers'.\"\n    },\n    {\n      \"text\": \"Goodwill is an intangible asset that represents the value of a business's reputation and customer connections.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 calls it 'a business asset' and says it 'represents... the value of the attraction to the customers which the name and reputation possesses'.\"\n    },\n    {\n      \"text\": \"Goodwill can make the connection between the business and its customers permanent.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says it includes 'circumstances... which tend to make that connection permanent'.\"\n    },\n    {\n      \"text\": \"Goodwill can lead to increased customer loyalty.\",\n      \"supported\": true,\n      \"explanation\": \"This is a paraphrase of 'positive feelings and loyalty' and 'repeat customers' from evidence.\"\n    },\n    {\n      \"text\": \"Goodwill can lead to positive word-of-mouth advertising.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says customers 'tell others what … a good experience they had'.\"\n    },\n    {\n      \"text\": \"Goodwill can lead to higher sales.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions customer base, retention, investors, buyers, but not sales directly.\"\n    },\n    {\n      \"text\": \"Goodwill ultimately contributes to the long-term success and growth of the business.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence lists benefits but does not explicitly state it leads to long-term success/growth.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 643,
+      "completion_tokens": 631,
+      "total_tokens": 1274,
+      "cost": 0.00039032,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00039032,
+        "upstream_inference_prompt_cost": 0.00015054,
+        "upstream_inference_completions_cost": 0.00023978
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 34.18773330000113
+}

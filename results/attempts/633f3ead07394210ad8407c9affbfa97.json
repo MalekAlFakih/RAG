@@ -1,0 +1,51 @@
+{
+  "attempt_id": "633f3ead07394210ad8407c9affbfa97",
+  "started_utc": "2026-12-07T11:50:26.666536+00:00",
+  "raw_response": {
+    "id": "gen-1796644226-2XZn4pFxTme5EY7q88ME",
+    "object": "chat.completion",
+    "created": 1796644226,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"Start by applying a base coat of flat or satin paint to your wood piece.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 says: 'Paint your wood piece with a basecoat of flat or satin paint'.\"\n        },\n        {\n            \"text\": \"Satin paint is easier to work with.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 says: 'satin paint is easier to work with'.\"\n        },\n        {\n            \"text\": \"Flat paint will result in an older look.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 says: 'flat paint results in an older look'.\"\n        },\n        {\n            \"text\": \"Once the base coat dries, mix paint that is two shades darker than your base coat with an equal amount of glaze.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 says: 'Mix paint that’s two shades darker than your basecoat with an equal amount of glaze'.\"\n        },\n        {\n            \"text\": \"Drip a crumpled rag or plastic bag in the glaze mixture to create an aged, worn look.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 says: 'drip a crumpled rag or plastic bag in the glaze mixture'.\"\n        },\n        {\n            \"text\": \"To add more texture and depth to the finish, use a palette knife to apply layers of stain in different colors.\",\n            \"supported\": false,\n            \"explanation\": \"No evidence mentions using a palette knife for stain; passage 1 mentions layering stain but not with a palette knife.\"\n        },\n        {\n            \"text\": \"Distress the paint by sanding it down to reveal the underlying layers of stain and paint.\",\n            \"supported\": false,\n            \"explanation\": \"No evidence mentions sanding or distressing to reveal underlying layers.\"\n        },\n        {\n            \"text\": \"This will give your wood piece a vintage, worn look.\",\n            \"supported\": false,\n            \"explanation\": \"This is a conclusion, but the specific method (sanding) is unsupported.\"\n        },\n        {\n            \"text\": \"Finally, use a sealant to protect the finish and ensure it lasts for a long time.\",\n            \"supported\": false,\n            \"explanation\": \"No evidence mentions using a sealant.\"\n        }\n    ],\n    \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 983,
+      "completion_tokens": 526,
+      "total_tokens": 1509,
+      "cost": 0.00043882,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00043882,
+        "upstream_inference_prompt_cost": 0.00023894,
+        "upstream_inference_completions_cost": 0.00019988
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 34.125040599989006
+}

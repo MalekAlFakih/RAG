@@ -1,0 +1,51 @@
+{
+  "attempt_id": "99958af3af3a487e9f0e6796558918e6",
+  "started_utc": "2026-12-07T11:51:23.845051+00:00",
+  "raw_response": {
+    "id": "gen-1796644283-GHL9cbh8ItgYwjUWnitb",
+    "object": "chat.completion",
+    "created": 1796644283,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Helping to keep teeth, gums, mouth, and overall body healthier by eliminating germs and plaque that are difficult to remove with a toothbrush\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states it helps keep teeth, gums, mouth, and body healthier by eliminating germs and plaque tough to remove with a toothbrush.\"\n    },\n    {\n      \"text\": \"Providing a stronger stream of water to clean around the gum line, leaving the mouth feeling cleaner\",\n      \"supported\": false,\n      \"explanation\": \"Passage 2 mentions a Waterpik might leave the mouth feeling cleaner, but does not state it provides a stronger stream.\"\n    },\n    {\n      \"text\": \"Massaging and stimulating soft tissue in the mouth to reduce the risk of gingivitis\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says it can massage and stimulate soft tissue to help reduce gingivitis risk.\"\n    },\n    {\n      \"text\": \"Cleaning better around the teeth and gums, removing food from areas that brushing cannot access\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states it helps clean better around teeth and gums, removing food from areas brushing cannot access.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 642,
+      "completion_tokens": 282,
+      "total_tokens": 924,
+      "cost": 0.00025744,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025744,
+        "upstream_inference_prompt_cost": 0.00015028,
+        "upstream_inference_completions_cost": 0.00010716
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.67684569998528
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "867c8f1a03e341cbadc2259aa14c96d0",
+  "started_utc": "2026-12-07T11:53:26.964769+00:00",
+  "raw_response": {
+    "id": "gen-1796644406-1NRiBaTMG18j5JU8sXUl",
+    "object": "chat.completion",
+    "created": 1796644406,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer directly quotes the dimensions given in passage 3: '6 feet long by 4 feet wide'.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 537,
+      "completion_tokens": 39,
+      "total_tokens": 576,
+      "cost": 0.00014612,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00014612,
+        "upstream_inference_prompt_cost": 0.0001313,
+        "upstream_inference_completions_cost": 1.482e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 1.9792218999937177
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "db26411d0ccd4de6a6a37d8af137f6fd",
+  "started_utc": "2026-12-07T11:51:06.115801+00:00",
+  "raw_response": {
+    "id": "gen-1796644266-yu8Xaxny7N0FOrrLQm6a",
+    "object": "chat.completion",
+    "created": 1796644266,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Examples of potential energy include an object's gravitational potential energy due to its vertical position or height.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states gravitational potential energy is stored due to vertical position or height.\"\n    },\n    {\n      \"text\": \"Examples of potential energy include elastic potential energy stored in objects due to their deformation.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions elastic potential energy as a form of potential energy.\"\n    },\n    {\n      \"text\": \"Examples of kinetic energy include an airplane's kinetic energy in flight due to its large mass and fast velocity.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 gives this exact example.\"\n    },\n    {\n      \"text\": \"Examples of kinetic energy include a baseball's kinetic energy due to its fast velocity despite its small mass.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 gives this exact example.\"\n    },\n    {\n      \"text\": \"Examples of kinetic energy include the kinetic energy possessed by objects in motion such as cars.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists a car moves as an example of kinetic energy.\"\n    },\n    {\n      \"text\": \"Examples of kinetic energy include the kinetic energy possessed by objects in motion such as balls.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists a ball rolls as an example of kinetic energy.\"\n    },\n    {\n      \"text\": \"Examples of kinetic energy include the kinetic energy possessed by objects in motion such as rivers.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists river flows as an example of kinetic energy.\"\n    },\n    {\n      \"text\": \"Examples of kinetic energy include the kinetic energy possessed by objects in motion such as athletes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists an athlete runs as an example of kinetic energy.\"\n    },\n    {\n      \"text\": \"Examples of kinetic energy include the kinetic energy possessed by objects in motion such as amusement park rides.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists rides in amusement park as an example of kinetic energy.\"\n    },\n    {\n      \"text\": \"Examples of kinetic energy include the kinetic energy possessed by objects in motion such as satellites in orbit.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists a satellite in orbit as an example of kinetic energy.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 585,
+      "completion_tokens": 550,
+      "total_tokens": 1135,
+      "cost": 0.00034446,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00034446,
+        "upstream_inference_prompt_cost": 0.00013546,
+        "upstream_inference_completions_cost": 0.000209
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 20.75235920000705
+}

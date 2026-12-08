@@ -1,0 +1,51 @@
+{
+  "attempt_id": "99205c2942fe444589039d580fde5b99",
+  "started_utc": "2026-12-07T12:03:39.373158+00:00",
+  "raw_response": {
+    "id": "gen-1796645019-vRXaFsPHItyjFQ7hzzvT",
+    "object": "chat.completion",
+    "created": 1796645019,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Your male coworker might be flirting with you if he is constantly finding reasons to be near you or seeking you out discreetly.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says finding reasons to be near you and seeking you out discreetly is a guarantee the person likes you.\"\n    },\n    {\n      \"text\": \"This can be interpreted as an obvious sign of affection or admiration.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states finding any reason to have contact is an obvious sign of affection or admiration.\"\n    },\n    {\n      \"text\": \"If he finds any reason to touch you, that could be another sign.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says your co-worker is flirting if he finds any reason to touch you.\"\n    },\n    {\n      \"text\": \"If he is always staring at you, it can be a sign that he is flirting with you.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 indicates staring is a sign a co-worker is flirting.\"\n    },\n    {\n      \"text\": \"If he is always smiling at you for no particular reason, it can be a sign that he is flirting with you.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says smiling for no good reason is a sign a co-worker is flirting.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 835,
+      "completion_tokens": 324,
+      "total_tokens": 1159,
+      "cost": 0.00032358,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00032358,
+        "upstream_inference_prompt_cost": 0.00020046,
+        "upstream_inference_completions_cost": 0.00012312
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 14.301093699992634
+}

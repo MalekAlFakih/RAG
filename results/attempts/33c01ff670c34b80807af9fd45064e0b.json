@@ -1,0 +1,51 @@
+{
+  "attempt_id": "33c01ff670c34b80807af9fd45064e0b",
+  "started_utc": "2026-12-07T11:59:32.670611+00:00",
+  "raw_response": {
+    "id": "gen-1796644772-PhdS65F9XnJUcFqEV2aC",
+    "object": "chat.completion",
+    "created": 1796644772,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer directly quotes and paraphrases evidence from passages 1 and 2, which state the drawer is a warming drawer designed to keep hot foods at serving temperature.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 490,
+      "completion_tokens": 49,
+      "total_tokens": 539,
+      "cost": 0.0001377,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001377,
+        "upstream_inference_prompt_cost": 0.00011908,
+        "upstream_inference_completions_cost": 1.862e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 6.575471400021343
+}

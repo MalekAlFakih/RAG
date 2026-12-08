@@ -1,0 +1,51 @@
+{
+  "attempt_id": "7c4e4efd8c1c4df7bc29e1bd368f11b6",
+  "started_utc": "2026-12-07T11:57:13.182294+00:00",
+  "raw_response": {
+    "id": "gen-1796644633-99Sp0wqNlrWmF71vbwfz",
+    "object": "chat.completion",
+    "created": 1796644633,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Shut off the water supply valve to the toilet.\",\n      \"supported\": true,\n      \"explanation\": \"Step 1 in passage 1 says to shut off the water supply valve.\"\n    },\n    {\n      \"text\": \"Remove the old flapper valve and any remaining pieces of the broken lift chain from the lift arm.\",\n      \"supported\": true,\n      \"explanation\": \"Step 2 in passage 1 includes removing the old flapper valve and broken lift chain.\"\n    },\n    {\n      \"text\": \"Install the new flapper valve and connect the chain to the third hole on the lift arm, making sure it is securely fastened.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 describes connecting the chain to the third hole and securing it.\"\n    },\n    {\n      \"text\": \"Open the water valve to fill the tank and flush the toilet to test for correct operation.\",\n      \"supported\": true,\n      \"explanation\": \"Step 4 in passage 2 says to open the water valve, fill the tank, and flush to check.\"\n    },\n    {\n      \"text\": \"Adjust the chain as needed to ensure a proper flush.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions readjusting the lift chain if needed.\"\n    },\n    {\n      \"text\": \"Cut off any excess chain to prevent tangling.\",\n      \"supported\": true,\n      \"explanation\": \"Step 4 in passage 2 says to cut off excess chain to prevent tangling.\"\n    },\n    {\n      \"text\": \"If the toilet flushes slowly, adjust the chain to make it a little tighter on the lift arm.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states to adjust the chain tighter if the toilet flushes slowly.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 692,
+      "completion_tokens": 404,
+      "total_tokens": 1096,
+      "cost": 0.0003168,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003168,
+        "upstream_inference_prompt_cost": 0.00016328,
+        "upstream_inference_completions_cost": 0.00015352
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 18.061057999992045
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "21196e09054c47bf8f10e6533e63d9ea",
+  "started_utc": "2026-12-07T11:51:31.924061+00:00",
+  "raw_response": {
+    "id": "gen-1796644291-iau76ZrAuJGma9oSrkKX",
+    "object": "chat.completion",
+    "created": 1796644291,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Tallahassee, Florida has an overall average high temperature of 79 degrees\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'overall average high temperature of just 79 degrees'.\"\n    },\n    {\n      \"text\": \"Tallahassee, Florida has an overall average low temperature of 56 degrees\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'average low of only 56 degrees'.\"\n    },\n    {\n      \"text\": \"Freezing temperatures can sporadically occur from November to March\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 'Freezing temperatures happen sporadically from November to March'.\"\n    },\n    {\n      \"text\": \"Two or three nights on average even drop to 20 °F or lower\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 'Two or three nights on average even drop down to 20 °F (-8 °C) or lower'.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 590,
+      "completion_tokens": 243,
+      "total_tokens": 833,
+      "cost": 0.0002291,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002291,
+        "upstream_inference_prompt_cost": 0.00013676,
+        "upstream_inference_completions_cost": 9.234e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 15.530583799991291
+}

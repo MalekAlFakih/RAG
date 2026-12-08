@@ -1,0 +1,51 @@
+{
+  "attempt_id": "5a3bab3b29204cc28f30359e23d49eb7",
+  "started_utc": "2026-12-07T11:57:55.745499+00:00",
+  "raw_response": {
+    "id": "gen-1796644675-yrAAj24FzcZXInkQKTLC",
+    "object": "chat.completion",
+    "created": 1796644675,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Removing the rear door panel on a 2006 Chevy HHR involves locating and removing the screws inside the door pull cup.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 3 mention removing two screws inside the door pull cup.\"\n    },\n    {\n      \"text\": \"Removing the rear door panel on a 2006 Chevy HHR involves locating and removing the screws in the middle of the inside door handle.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 3 mention a screw in the middle of the inside door handle.\"\n    },\n    {\n      \"text\": \"Removing the rear door panel on a 2006 Chevy HHR involves removing the pin on the outside edge of the door.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 3 mention a pin on the outer edge of the door that holds the panel.\"\n    },\n    {\n      \"text\": \"Removing the rear door panel on a 2006 Chevy HHR involves using a door panel removal tool.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 3 state to use a door panel removal tool to pry the panel off.\"\n    },\n    {\n      \"text\": \"The door panel can be carefully pulled away from the frame, taking care not to damage any wiring connections.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to gently pull the panel away and remove any wiring connections.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 874,
+      "completion_tokens": 346,
+      "total_tokens": 1220,
+      "cost": 0.00034208,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00034208,
+        "upstream_inference_prompt_cost": 0.0002106,
+        "upstream_inference_completions_cost": 0.00013148
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 15.406857599999057
+}

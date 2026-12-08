@@ -1,0 +1,51 @@
+{
+  "attempt_id": "9bebcca25d7a431ba9283fdf6856dbd4",
+  "started_utc": "2026-12-07T11:57:38.334618+00:00",
+  "raw_response": {
+    "id": "gen-1796644658-MeNnN7UJ22HRtgXExDLq",
+    "object": "chat.completion",
+    "created": 1796644658,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Preheat an oven to 300 degrees F (150 degrees C).\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passages 1 and 3 state to preheat oven to 300°F.\"\n    },\n    {\n      \"text\": \"Torn pieces of bread or chunks of white bread can be pushed through the shredding disk of a food processor to make coarse crumbs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions torn pieces, passage 2 mentions chunks of white bread, both using a food processor shredding disk.\"\n    },\n    {\n      \"text\": \"Spread the crumbs on a baking sheet.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 instruct to spread crumbs on a baking sheet.\"\n    },\n    {\n      \"text\": \"Bake in preheated oven until crumbs are dry but not toasted, 6 to 8 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 specify baking until dry but not toasted for 6-8 minutes.\"\n    },\n    {\n      \"text\": \"Be careful not to let the crumbs brown too much.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 warns not to let crumbs brown; passage 3 mentions browning but is a different method.\"\n    },\n    {\n      \"text\": \"Shake the sheet twice during baking to evenly dry crumbs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 instruct to shake sheet twice during baking.\"\n    },\n    {\n      \"text\": \"Remove from the oven and let the crumbs cool completely.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says remove and cool completely; passage 3 mentions cooling.\"\n    },\n    {\n      \"text\": \"Once cooled, transfer the crumbs to an airtight container and store at room temperature for up to 2 weeks.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states transfer to airtight container and store at room temperature up to 2 weeks.\"\n    },\n    {\n      \"text\": \"Depending on the recipe, you may want to adjust the cooking time or ingredient proportions accordingly.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence supports this claim about adjusting based on recipe.\"\n    },\n    {\n      \"text\": \"Additionally, you can use any type of bread or mix in other ingredients like cheese or herbs for extra flavor.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence only specifies torn pieces or white bread; no mention of other ingredients.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 906,
+      "completion_tokens": 575,
+      "total_tokens": 1481,
+      "cost": 0.00043742,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00043742,
+        "upstream_inference_prompt_cost": 0.00021892,
+        "upstream_inference_completions_cost": 0.0002185
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 25.278736200009007
+}

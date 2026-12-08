@@ -1,0 +1,51 @@
+{
+  "attempt_id": "887ea098e10e494985f846c61a814263",
+  "started_utc": "2026-12-07T11:49:03.234137+00:00",
+  "raw_response": {
+    "id": "gen-1796644143-D0R8ySyjOMxebwYDxr3d",
+    "object": "chat.completion",
+    "created": 1796644143,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"In a reverse raffle, the numbers on the entry tickets are drawn in reverse order, starting with the last number and ending with the first number.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'The reverse raffle is a raffle but backwards.'\"\n    },\n    {\n      \"text\": \"For example, if there are 55 entries, the last number drawn wins the grand prize, followed by the next-to-last number, and so on until the first number.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says entry tickets are numbered from 1 to approximately 55, implying reverse drawing order.\"\n    },\n    {\n      \"text\": \"Each entry ticket costs $50.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 explicitly states 'Tickets are $50 each.'\"\n    },\n    {\n      \"text\": \"A table of 20 individuals constitutes one complete ticket worth $1,000.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says 'a table consists of 20 individuals, which constitutes one complete ticket at $1000.'\"\n    },\n    {\n      \"text\": \"A table of 20 individuals includes two $500 prizes (for the early bird drawing and the first ticket pulled).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions 'two $500 prizes (one for the early bird drawing and one for the first ticket pulled).'\"\n    },\n    {\n      \"text\": \"The 50-50 draw is a raffle held during a single day at a specific event.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 'The 50-50 draw is essentially a raffle held during a single day at a particular event.'\"\n    },\n    {\n      \"text\": \"Tickets are sold to patrons throughout the event by roving staff with handheld electronic devices.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says 'Tickets are sold to patrons throughout the stadium during the event by roaming staff equipped with handheld electronic mobile devices.'\"\n    },\n    {\n      \"text\": \"The gross proceeds of 50-50 tickets sold at the event go into a prize pool.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 explicitly states 'The gross proceeds of 50-50 tickets sold at the event go into a prize pool.'\"\n    },\n    {\n      \"text\": \"50% of the prize pool is awarded to the winner of a random draw that takes place at the end of the event.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says '50% of the prize pool will go to the winner of the random draw which occurs towards the end of the event.'\"\n    },\n    {\n      \"text\": \"The remaining 50% goes to a charitable purpose chosen by the sporting club.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 'The remaining 50% will be set aside for a charitable purpose chosen by the sporting club.'\"\n    },\n    {\n      \"text\": \"In addition to the main raffle, there may be additional raffles for drinks and dinner.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 3 says drinks and dinner are included with ticket price, not raffles.\"\n    },\n    {\n      \"text\": \"These raffles are not included in the original ticket price and require separate entry fees.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 'cash tip board raffles... not included in the ticket price.'\"\n    },\n    {\n      \"text\": \"One of these raffles offers the chance to win $10,000!\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'have the chance to win $10,000!!'\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 833,
+      "completion_tokens": 857,
+      "total_tokens": 1690,
+      "cost": 0.0005256,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005256,
+        "upstream_inference_prompt_cost": 0.00019994,
+        "upstream_inference_completions_cost": 0.00032566
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 41.11392629999318
+}

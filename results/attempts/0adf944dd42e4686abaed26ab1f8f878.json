@@ -1,0 +1,51 @@
+{
+  "attempt_id": "0adf944dd42e4686abaed26ab1f8f878",
+  "started_utc": "2026-12-07T12:02:31.469272+00:00",
+  "raw_response": {
+    "id": "gen-1796644951-G4kEKsZKCxRq3qptQ9Oz",
+    "object": "chat.completion",
+    "created": 1796644951,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer accurately summarizes the evidence: essential amino acids must be obtained from diet, non-essential can be produced by the body, and it lists the specific amino acids as provided in the passages.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 801,
+      "completion_tokens": 55,
+      "total_tokens": 856,
+      "cost": 0.00022084,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00022084,
+        "upstream_inference_prompt_cost": 0.00019994,
+        "upstream_inference_completions_cost": 2.09e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 7.516499399993336
+}

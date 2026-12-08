@@ -1,0 +1,51 @@
+{
+  "attempt_id": "692ac0a3b7814139863bc190c1d88f93",
+  "started_utc": "2026-12-07T11:51:03.844952+00:00",
+  "raw_response": {
+    "id": "gen-1796644263-vo92pXYvj6twCrwTliIy",
+    "object": "chat.completion",
+    "created": 1796644263,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Defrost the roast first.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says 'Defrost first.'\"\n    },\n    {\n      \"text\": \"Season the roast with salt, pepper, and herbs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions seasoning with salt, pepper, and herbs.\"\n    },\n    {\n      \"text\": \"Place the roast in a preheated oven at 250°F or 325°F.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions 250°F; Passage 2 mentions 325°F.\"\n    },\n    {\n      \"text\": \"Check the internal temperature using a meat thermometer.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to insert a meat thermometer.\"\n    },\n    {\n      \"text\": \"Remove the roast when the internal temperature reaches 150°F.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states to remove at 150°F.\"\n    },\n    {\n      \"text\": \"Let the roast rest for 30 minutes before slicing and serving.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to let it sit for 30 minutes.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1176,
+      "completion_tokens": 296,
+      "total_tokens": 1472,
+      "cost": 0.0004016,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004016,
+        "upstream_inference_prompt_cost": 0.00028912,
+        "upstream_inference_completions_cost": 0.00011248
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 16.154807100014295
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "dd3b52a08a054b21b31b964e8a1179fc",
+  "started_utc": "2026-12-07T11:56:37.684084+00:00",
+  "raw_response": {
+    "id": "gen-1796644597-d7Fcul7ITQlxGPl8SpLG",
+    "object": "chat.completion",
+    "created": 1796644597,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"The breathing process involves the contraction and relaxation of various muscles, including the diaphragm muscle, to move air in and out of the lungs.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states the diaphragm contracts and relaxes to take air in and out.\"\n        },\n        {\n            \"text\": \"This process involves an exchange of gases between the body and the external environment, specifically oxygen and carbon dioxide.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 describes the exchange of oxygen and carbon dioxide with the environment.\"\n        },\n        {\n            \"text\": \"Increasing the volume of the thoracic cavity by contracting the muscles involved in breathing draws air into the lungs, causing them to expand and decreasing air pressure below atmospheric pressure.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 explains that increasing thoracic volume decreases lung pressure, forcing air in.\"\n        },\n        {\n            \"text\": \"The passage does not mention any specific step involved in processing air before it reaches the lungs.\",\n            \"supported\": true,\n            \"explanation\": \"The evidence passages describe breathing mechanics but not air processing steps before lungs.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 671,
+      "completion_tokens": 264,
+      "total_tokens": 935,
+      "cost": 0.00024982,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00024982,
+        "upstream_inference_prompt_cost": 0.0001495,
+        "upstream_inference_completions_cost": 0.00010032
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.942057799984468
+}

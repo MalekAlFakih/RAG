@@ -1,0 +1,51 @@
+{
+  "attempt_id": "09a73bf89e4a4565827dd998030cfb13",
+  "started_utc": "2026-12-07T11:58:00.356020+00:00",
+  "raw_response": {
+    "id": "gen-1796644680-zhejiDPg9yOa2VXG53Bm",
+    "object": "chat.completion",
+    "created": 1796644680,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The proper way to fertilize your grass involves several steps.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence describes multiple steps for fertilizing.\"\n    },\n    {\n      \"text\": \"First, you need to fertilize your lawn at the right time of year, which should be at the beginning of the growing season.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states to fertilize at beginning of growing season.\"\n    },\n    {\n      \"text\": \"This varies for different types of grasses.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says it's different for different grass types.\"\n    },\n    {\n      \"text\": \"For warm season grasses, fertilize when the grass starts to turn green in early spring.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says fertilize warm season grasses when grass begins to turn green at beginning of spring.\"\n    },\n    {\n      \"text\": \"Secondly, you need to know your grass type as it will determine the kind of fertilizer you need to use and how often you need to fertilize.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says knowing grass type determines fertilizer type and frequency.\"\n    },\n    {\n      \"text\": \"You should then do a pH soil test to measure the alkalinity or acidity of the soil, which helps to determine the proper pH level of your fertilizer.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 describes pH soil test to determine fertilizer pH.\"\n    },\n    {\n      \"text\": \"Also, you should measure your lawn.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 includes measuring lawn as a step.\"\n    },\n    {\n      \"text\": \"After doing these, pour in the rest of the fertilizer in a perpendicular pattern.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says apply rest of fertilizer in perpendicular pattern.\"\n    },\n    {\n      \"text\": \"Make sure not to over-fertilize by stepping on the turf to check if the leaf blade bounces back up.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says step on turf; if blade bounces back, lawn is in good shape.\"\n    },\n    {\n      \"text\": \"If it lays flat, you've over-fertilized.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says if blade lays flat, you've over-fertilized.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 670,
+      "completion_tokens": 558,
+      "total_tokens": 1228,
+      "cost": 0.0003696,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003696,
+        "upstream_inference_prompt_cost": 0.00015756,
+        "upstream_inference_completions_cost": 0.00021204
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.973577800003113
+}

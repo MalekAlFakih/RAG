@@ -1,0 +1,51 @@
+{
+  "attempt_id": "686f77c32b304cb69e444ee22f6351ad",
+  "started_utc": "2026-12-07T11:52:13.183602+00:00",
+  "raw_response": {
+    "id": "gen-1796644333-WFlwRh6fUuO2dxKjmqtN",
+    "object": "chat.completion",
+    "created": 1796644333,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The proper way to dispose of a worn US flag is to burn it in a proper ceremony.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'The other method is to burn the flag yourself in a proper ceremony... the ceremony that follows is the proper way.'\"\n    },\n    {\n      \"text\": \"The flag must be folded in the customary triangle fold before being burned.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 explicitly says: 'The flag must be folded in the customary triangle fold.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 480,
+      "completion_tokens": 143,
+      "total_tokens": 623,
+      "cost": 0.0001625,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001625,
+        "upstream_inference_prompt_cost": 0.00010816,
+        "upstream_inference_completions_cost": 5.434e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.899666200013598
+}

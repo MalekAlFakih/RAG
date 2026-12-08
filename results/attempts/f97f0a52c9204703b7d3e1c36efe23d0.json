@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f97f0a52c9204703b7d3e1c36efe23d0",
+  "started_utc": "2026-12-07T11:51:22.959638+00:00",
+  "raw_response": {
+    "id": "gen-1796644282-kEDOh1w0vTgZd4grjrun",
+    "object": "chat.completion",
+    "created": 1796644282,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"All assertions in the answer are directly supported by the provided evidence passages, which mention increased efficiency, productivity, workplace dynamics, changes over 10-15 years, and reshaping to allow global interaction and mobile work.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 478,
+      "completion_tokens": 58,
+      "total_tokens": 536,
+      "cost": 0.000138,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000138,
+        "upstream_inference_prompt_cost": 0.00011596,
+        "upstream_inference_completions_cost": 2.204e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 10.739107500005048
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "731ced9c02784d9ebf5fa0846afd1629",
+  "started_utc": "2026-12-07T11:48:47.064582+00:00",
+  "raw_response": {
+    "id": "gen-1796644127-AMAXCpfmaDlNrXSlZTsL",
+    "object": "chat.completion",
+    "created": 1796644127,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Score the potatoes all the way around the center with a knife.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'With a knife, score your potatoes all the way around the center.'\"\n    },\n    {\n      \"text\": \"Boil the potatoes for about 15 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'boil for about 15 minutes or so.'\"\n    },\n    {\n      \"text\": \"Place the potatoes in a bowl of ice water and swish them around for a few seconds.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'Prepare a bowl of ice water and place your potatoes in the water. Swish it around for a few seconds.'\"\n    },\n    {\n      \"text\": \"Remove the potatoes from the water and remove the skin.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'Remove your potatoe from the water and remove the skin.'\"\n    },\n    {\n      \"text\": \"Cut the potato skin, making a cut all around the potato lengthwise.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Make a cut all around the potato, lengthwise.'\"\n    },\n    {\n      \"text\": \"Boil the potato in a pot of boiling water.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Put the potato in a pot of boiling water.'\"\n    },\n    {\n      \"text\": \"Plunge the potato in ice water for 10 seconds.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Plunge the potato in ice water for 10 seconds.'\"\n    },\n    {\n      \"text\": \"Rub the potato with both hands, and the skin should fall right off.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Rub the potato with both hands and watch the skin fall right off.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 763,
+      "completion_tokens": 461,
+      "total_tokens": 1224,
+      "cost": 0.0003486,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003486,
+        "upstream_inference_prompt_cost": 0.00017342,
+        "upstream_inference_completions_cost": 0.00017518
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 26.66459020000184
+}

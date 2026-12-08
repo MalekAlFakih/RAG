@@ -1,0 +1,51 @@
+{
+  "attempt_id": "4a4bcd78cc0c4788b2efa04eb325535f",
+  "started_utc": "2026-12-07T11:51:54.392975+00:00",
+  "raw_response": {
+    "id": "gen-1796644314-NfvC7kdjpIm7rf1UWdhU",
+    "object": "chat.completion",
+    "created": 1796644314,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"A reverse raffle works by having participants purchase tickets with numbers on them, usually between 1 and 55.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states entry ticket has a number from 1 to approximately 55.\"\n        },\n        {\n            \"text\": \"Each ticket costs $50.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 says tickets are $50 each.\"\n        },\n        {\n            \"text\": \"A table consists of 20 individuals who pool their money together to form a complete ticket worth $1000.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states a table consists of 20 individuals, which constitutes one complete ticket at $1000.\"\n        },\n        {\n            \"text\": \"There are also two $500 prizes, one for the early bird drawing and one for the first ticket pulled.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 mentions two $500 prizes (one for early bird, one for first ticket pulled).\"\n        },\n        {\n            \"text\": \"The 50-50 draw is a raffle that takes place during a single event.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 says it is a raffle held during a single day at a particular event.\"\n        },\n        {\n            \"text\": \"Tickets are sold to patrons throughout the event by roaming staff.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 states tickets are sold throughout the stadium by roaming staff.\"\n        },\n        {\n            \"text\": \"50% of the gross proceeds go into a prize pool.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 says gross proceeds go into a prize pool, and 50% of the pool goes to winner.\"\n        },\n        {\n            \"text\": \"The winner of the random draw at the end of the event receives 50% of the prize pool.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 states 50% of the prize pool goes to the winner of the random draw.\"\n        },\n        {\n            \"text\": \"The remaining 50% goes to a charitable purpose chosen by the sporting club.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 says remaining 50% is set aside for a charitable purpose chosen by the club.\"\n        },\n        {\n            \"text\": \"Some events may include cash tip board raffles, where participants can pay to play and have the chance to win $10,000.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 mentions cash tip board raffles with chance to win $10,000.\"\n        },\n        {\n            \"text\": \"These raffles are not included in the ticket price.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 states cash tip board raffles are not included in the ticket price.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 749,
+      "completion_tokens": 651,
+      "total_tokens": 1400,
+      "cost": 0.00042548,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00042548,
+        "upstream_inference_prompt_cost": 0.0001781,
+        "upstream_inference_completions_cost": 0.00024738
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 29.714510399993742
+}

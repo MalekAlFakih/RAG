@@ -1,0 +1,51 @@
+{
+  "attempt_id": "dae0df2a44714e8380402495c9cd83fd",
+  "started_utc": "2026-12-07T11:48:15.506162+00:00",
+  "raw_response": {
+    "id": "gen-1796644095-ryUBG4kMox83OvgYbOSs",
+    "object": "chat.completion",
+    "created": 1796644095,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Symptoms of irritable bowel syndrome include diarrhea (often described as violent episodes of diarrhea).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists diarrhea described as violent episodes.\"\n    },\n    {\n      \"text\": \"Symptoms of irritable bowel syndrome include constipation.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists constipation.\"\n    },\n    {\n      \"text\": \"Symptoms of irritable bowel syndrome include constipation alternating with diarrhea.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists constipation alternating with diarrhea.\"\n    },\n    {\n      \"text\": \"Symptoms of irritable bowel syndrome include belly pains or cramps, usually in the lower half of the belly.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states belly pains or cramps usually in lower half.\"\n    },\n    {\n      \"text\": \"Symptoms of irritable bowel syndrome include belly pains or cramps that get worse after meals.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says pains get worse after meals.\"\n    },\n    {\n      \"text\": \"Symptoms of irritable bowel syndrome include belly pains or cramps that feel better after a bowel movement.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says pains feel better after bowel movement.\"\n    },\n    {\n      \"text\": \"Symptoms of irritable bowel syndrome include a lot of gas or bloating.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists a lot of gas or bloating.\"\n    },\n    {\n      \"text\": \"Causes of irritable bowel syndrome are unknown.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 state cause is unknown.\"\n    },\n    {\n      \"text\": \"Causes of irritable bowel syndrome are believed to be due to alteration in gastrointestinal (GI) tract motility.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists alteration in GI tract motility.\"\n    },\n    {\n      \"text\": \"Causes of irritable bowel syndrome are believed to be due to abnormal nervous system signals.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists abnormal nervous system signals.\"\n    },\n    {\n      \"text\": \"Causes of irritable bowel syndrome are believed to be due to increased sensitivity to pain.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists increased sensitivity to pain.\"\n    },\n    {\n      \"text\": \"Causes of irritable bowel syndrome are believed to be due to food intolerances.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists food intolerances.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 631,
+      "completion_tokens": 583,
+      "total_tokens": 1214,
+      "cost": 0.00036896,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00036896,
+        "upstream_inference_prompt_cost": 0.00014742,
+        "upstream_inference_completions_cost": 0.00022154
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 32.33028570000897
+}

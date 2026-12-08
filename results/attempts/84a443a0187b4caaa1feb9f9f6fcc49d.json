@@ -1,0 +1,51 @@
+{
+  "attempt_id": "84a443a0187b4caaa1feb9f9f6fcc49d",
+  "started_utc": "2026-12-07T11:56:29.862370+00:00",
+  "raw_response": {
+    "id": "gen-1796644589-ESatu5xX2IZJChiRS1Se",
+    "object": "chat.completion",
+    "created": 1796644589,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Use hot water and mild detergent to clean the wine glasses.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions hot water and mild detergent for cleaning.\"\n    },\n    {\n      \"text\": \"If the residue is stubborn, try using baking soda (passage 1).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to use baking soda if hot water and detergent can't clean.\"\n    },\n    {\n      \"text\": \"Dissolve a small amount of baking soda in hot water, let it stand in the glass for a few minutes, and then rinse with hot water to remove any remaining residue (passage 1).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 describes dissolving soda in hot water, letting it stand, and rinsing.\"\n    },\n    {\n      \"text\": \"Use a stemware brush with soft-foam bristles to clean the inside of the glasses (passage 2).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states to use a stemware brush with soft-foam bristles.\"\n    },\n    {\n      \"text\": \"Rinse the glasses thoroughly with hot water and dry them with a smooth lint-free cloth, such as a microfiber or flour sack towel (passage 2).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says rinse with hot water and dry with a lint-free cloth like microfiber.\"\n    },\n    {\n      \"text\": \"If you're dealing with red wine stains, be sure to rinse the glasses thoroughly with hot water as soon as possible, as red wine can leave stains if left overnight (passage 3).\",\n      \"supported\": false,\n      \"explanation\": \"Passage 3 does not mention rinsing red wine stains with hot water as soon as possible; passage 2's tip notes red wine stains if left overnight.\"\n    },\n    {\n      \"text\": \"It's also important to cradle the bowl of the glass in one hand while washing to protect the stem (passage 3).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 advises cradling the bowl to protect the stem.\"\n    },\n    {\n      \"text\": \"Overall, it's best to wash wine glasses by hand to avoid chipping or spotting (passage 3).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says hand washing is safest to avoid chips and spots.\"\n    },\n    {\n      \"text\": \"Using gentle cleaning products and being careful when handling the glasses will help ensure they remain in good condition.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not explicitly state that gentle products and careful handling ensure good condition.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 808,
+      "completion_tokens": 614,
+      "total_tokens": 1422,
+      "cost": 0.00042676,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00042676,
+        "upstream_inference_prompt_cost": 0.00019344,
+        "upstream_inference_completions_cost": 0.00023332
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 22.279341000015847
+}

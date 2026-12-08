@@ -1,0 +1,51 @@
+{
+  "attempt_id": "bf23488695ee47c9b20447ba59ea502e",
+  "started_utc": "2026-12-07T12:07:07.984866+00:00",
+  "raw_response": {
+    "id": "gen-1796645227-jGBkrjOEkJ31b09AZI9H",
+    "object": "chat.completion",
+    "created": 1796645227,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"unsupported\": true,\n    \"explanation\": \"The answer claims Snapchat may send a warning message before locking an account, but the evidence only says they 'usually' send a message, not that they always do. It also adds unsupported advice to change passwords and update the app.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 807,
+      "completion_tokens": 64,
+      "total_tokens": 871,
+      "cost": 0.00022582,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00022582,
+        "upstream_inference_prompt_cost": 0.0002015,
+        "upstream_inference_completions_cost": 2.432e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 4.8715539000113495
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "30d8d122041f4a8aace6507232d38fbd",
+  "started_utc": "2026-12-07T11:55:29.785626+00:00",
+  "raw_response": {
+    "id": "gen-1796644529-8I1RvT1CAWyhuoXxCtXX",
+    "object": "chat.completion",
+    "created": 1796644529,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"Magellan of Virginia provides continuing education clock hours/credits for the e-learning courses listed on its website.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states Magellan offers CE for e-learning courses listed on its page.\"\n        },\n        {\n            \"text\": \"Magellan of Virginia is approved to offer CE clock hours/credits by the American Psychological Association (APA).\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 lists APA as an approving organization.\"\n        },\n        {\n            \"text\": \"Magellan of Virginia is approved to offer CE clock hours/credits by the Association of Social Work Boards (ASWB).\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 lists ASWB as an approving organization.\"\n        },\n        {\n            \"text\": \"Magellan of Virginia has been selected by the Virginia Department of Medical Assistance Services (DMAS) to serve as the Behavioral Health Services Administrator (BHSA).\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 confirms DMAS selected Magellan of Virginia as BHSA.\"\n        },\n        {\n            \"text\": \"Magellan of Virginia administers behavioral health services for members enrolled in Virginia’s Medicaid and FAMIS programs.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 states Magellan administers these services.\"\n        },\n        {\n            \"text\": \"Magellan of Virginia hosts a weekly Provider Q&A Session every Friday from 1 p.m. - 2:30 p.m.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 says Magellan of Virginia hosts a weekly call each Friday at that time.\"\n        },\n        {\n            \"text\": \"The weekly Provider Q&A Session is open to all providers to address their questions and issues.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 states the call is open to all providers for questions and issues.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 680,
+      "completion_tokens": 439,
+      "total_tokens": 1119,
+      "cost": 0.00031866,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00031866,
+        "upstream_inference_prompt_cost": 0.00015184,
+        "upstream_inference_completions_cost": 0.00016682
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 22.753366299992194
+}

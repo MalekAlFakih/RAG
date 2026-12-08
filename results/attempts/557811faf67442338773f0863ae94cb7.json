@@ -1,0 +1,51 @@
+{
+  "attempt_id": "557811faf67442338773f0863ae94cb7",
+  "started_utc": "2026-12-07T11:59:05.466981+00:00",
+  "raw_response": {
+    "id": "gen-1796644745-kPA0HfnGGD8B98MFqiRH",
+    "object": "chat.completion",
+    "created": 1796644745,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims monoamniotic twins occur when the split takes place after the ninth day, but the evidence only states monoamniotic twins occur when the split takes place after the ninth day after fertilization, which is supported. However, it also claims conjoined twins occur within 8 days, but the evidence says 99% of the time it is within 8 days, not always, adding unsupported certainty.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 690,
+      "completion_tokens": 101,
+      "total_tokens": 791,
+      "cost": 0.00020946,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020946,
+        "upstream_inference_prompt_cost": 0.00017108,
+        "upstream_inference_completions_cost": 3.838e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 16.8454325000057
+}

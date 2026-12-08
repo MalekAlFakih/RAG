@@ -1,0 +1,51 @@
+{
+  "attempt_id": "1afbe81431d84caf80110c852296bebc",
+  "started_utc": "2026-12-07T11:49:07.048914+00:00",
+  "raw_response": {
+    "id": "gen-1796644147-pxwNzamdIIcZtmbrSrm1",
+    "object": "chat.completion",
+    "created": 1796644147,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The skeletal, muscular, digestive, respiratory, circulatory, urinary, endocrine, lymphatic, immune, and nervous systems all work together to help keep the body functioning normally.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 lists these systems as working together.\"\n    },\n    {\n      \"text\": \"The urinary system works closely with all other systems of the body to clean blood from the body and remove waste products from the skeletal, muscular, digestive, respiratory, circulatory, and nervous systems.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states this directly.\"\n    },\n    {\n      \"text\": \"The respiratory system provides oxygen for all body parts and removes carbon dioxide from the muscular, digestive, skeletal, circulatory, urinary, and nervous systems.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states this directly.\"\n    },\n    {\n      \"text\": \"The skeletal system provides support and structure for the body.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not describe its function.\"\n    },\n    {\n      \"text\": \"The muscular system helps move the body and its parts.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not describe its function.\"\n    },\n    {\n      \"text\": \"The digestive system breaks down food into nutrients that can be absorbed and used by the body.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not describe its function.\"\n    },\n    {\n      \"text\": \"The respiratory system provides oxygen for energy production.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions oxygen but not for energy production.\"\n    },\n    {\n      \"text\": \"The circulatory system delivers oxygenated blood to the body's cells and removes carbon dioxide.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not describe its function.\"\n    },\n    {\n      \"text\": \"The urinary system removes waste products from the blood.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says it cleans blood and removes waste.\"\n    },\n    {\n      \"text\": \"The endocrine system produces hormones that regulate various bodily functions, including growth and development, metabolism, and reproductive processes.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not describe its function.\"\n    },\n    {\n      \"text\": \"The lymphatic system helps defend the body against infection and disease.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not describe its function.\"\n    },\n    {\n      \"text\": \"The immune system fights off foreign invaders.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not describe its function.\"\n    },\n    {\n      \"text\": \"The nervous system controls and coordinates the body's functions, including movement, sensation, and thought processes.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not describe its function.\"\n    },\n    {\n      \"text\": \"The body's systems work together in a complex interplay to maintain homeostasis and ensure the proper functioning of the body.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says systems work together to keep body functioning normally.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 774,
+      "completion_tokens": 689,
+      "total_tokens": 1463,
+      "cost": 0.00044642,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00044642,
+        "upstream_inference_prompt_cost": 0.0001846,
+        "upstream_inference_completions_cost": 0.00026182
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 35.69736499999999
+}

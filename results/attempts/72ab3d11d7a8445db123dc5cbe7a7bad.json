@@ -1,0 +1,51 @@
+{
+  "attempt_id": "72ab3d11d7a8445db123dc5cbe7a7bad",
+  "started_utc": "2026-12-07T11:51:26.881404+00:00",
+  "raw_response": {
+    "id": "gen-1796644286-PmoYyJNmbMivv8GwCFBc",
+    "object": "chat.completion",
+    "created": 1796644286,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Bring a large pot of water to a boil.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says 'Bring a large pot of water to a boil.'\"\n    },\n    {\n      \"text\": \"Lightly oil the silicone poaching pod.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says 'lightly oil the pod before cracking an egg into it.'\"\n    },\n    {\n      \"text\": \"Crack an egg into the pod, being careful not to break the yolk.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says 'Crack an egg and gently slide the egg into your silicone poaching pod, being careful not to break the egg's yolk.'\"\n    },\n    {\n      \"text\": \"Place the pod in the boiling water and make sure it stays upright.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says 'Carefully float the poaching pod in the boiling water, making sure the pod stays upright.'\"\n    },\n    {\n      \"text\": \"Cover the pot with a lid.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says 'Cover the pot with the lid.'\"\n    },\n    {\n      \"text\": \"Let the egg cook for about 4-6 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says 'cook for about 4-6 minutes.'\"\n    },\n    {\n      \"text\": \"Remove the lid.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says 'Remove the lid.'\"\n    },\n    {\n      \"text\": \"Use a slotted spoon or tongs to lift the pod out of the water.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says 'use a large slotted spoon or tongs to lift the poaching pod out of the hot water.'\"\n    },\n    {\n      \"text\": \"Flip the poaching pod upside down over a plate.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says 'Flip the poaching pod upside down over a plate.'\"\n    },\n    {\n      \"text\": \"Gently press on the bottom to release the poached egg.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says 'gently press on the bottom to release your poached egg onto the plate.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 830,
+      "completion_tokens": 515,
+      "total_tokens": 1345,
+      "cost": 0.00039486,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00039486,
+        "upstream_inference_prompt_cost": 0.00019916,
+        "upstream_inference_completions_cost": 0.0001957
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 29.095956900011515
+}

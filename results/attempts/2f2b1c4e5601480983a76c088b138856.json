@@ -1,0 +1,51 @@
+{
+  "attempt_id": "2f2b1c4e5601480983a76c088b138856",
+  "started_utc": "2026-12-07T11:49:58.594680+00:00",
+  "raw_response": {
+    "id": "gen-1796644198-KBOy7HO4elsLe9OioPp7",
+    "object": "chat.completion",
+    "created": 1796644198,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"unsupported\": true,\n    \"explanation\": \"The answer claims hugging 'releases oxytocin' and 'can lower blood pressure and heart rate,' but the evidence only states hugs affect the body like drugs, not these specific effects. It also claims hugs 'improve listening skills,' but the evidence only links empathy/listening skills to psychological hugs, not physical hugs.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 581,
+      "completion_tokens": 80,
+      "total_tokens": 661,
+      "cost": 0.00017314,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017314,
+        "upstream_inference_prompt_cost": 0.00014274,
+        "upstream_inference_completions_cost": 3.04e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.629351700015832
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "3fd1e7e1f5b84af39f3fb34b3f7dc1cd",
+  "started_utc": "2026-12-07T12:03:52.304033+00:00",
+  "raw_response": {
+    "id": "gen-1796645032-IKy8tULuKuiRwcAdgTuh",
+    "object": "chat.completion",
+    "created": 1796645032,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims hugging 'enhances empathy and listening skills,' but the evidence only states that using empathy and listening skills can lead to psychological hugs, not that hugging itself enhances these skills.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 491,
+      "completion_tokens": 53,
+      "total_tokens": 544,
+      "cost": 0.00013948,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00013948,
+        "upstream_inference_prompt_cost": 0.00011934,
+        "upstream_inference_completions_cost": 2.014e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 6.7019716000068
+}

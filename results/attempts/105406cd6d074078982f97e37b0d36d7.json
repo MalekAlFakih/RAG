@@ -1,0 +1,51 @@
+{
+  "attempt_id": "105406cd6d074078982f97e37b0d36d7",
+  "started_utc": "2026-12-07T11:54:02.488555+00:00",
+  "raw_response": {
+    "id": "gen-1796644442-RbwGgPbxn811cxv6HKdt",
+    "object": "chat.completion",
+    "created": 1796644442,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Before cooking the prime rib roast, let it stand at room temperature for at least 1 hour.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'Allow roast to stand at room temperature for at least 1 hour.'\"\n    },\n    {\n      \"text\": \"Preheat the oven to 375 degrees F.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'Preheat the oven to 375 degree F.'\"\n    },\n    {\n      \"text\": \"Season the roast with a small amount of salt and lots of fresh ground black pepper.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'Season the roast with only a small amount of salt but lots of fresh ground black pepper.'\"\n    },\n    {\n      \"text\": \"Place the roast on a rack in a pan with the rib side down and the fatty side up.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'place roast on a rack in the pan with the rib side down and the fatty side up.'\"\n    },\n    {\n      \"text\": \"Roast it in the oven for 1 hour.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'Roast for 1 hour.'\"\n    },\n    {\n      \"text\": \"After cooking, you can prepare au jus by placing the roasting pan on the stove over high heat.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'place the roasting pan on top of the stove over high heat.'\"\n    },\n    {\n      \"text\": \"Add wine and cook for 8-10 minutes, stirring and scraping any brown bits.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Add in the wine; cook for 8-10 minutes, stirring and scraping any brown bits.'\"\n    },\n    {\n      \"text\": \"Add beef stock and cook to reduce the juice by half, which might take about 20 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Add in the beef stock; cook and reduce the juice by half (this might take about 20 minutes).'\"\n    },\n    {\n      \"text\": \"Add salt and pepper to taste.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Add salt and pepper to taste.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 847,
+      "completion_tokens": 552,
+      "total_tokens": 1399,
+      "cost": 0.00041334,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00041334,
+        "upstream_inference_prompt_cost": 0.00020358,
+        "upstream_inference_completions_cost": 0.00020976
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 23.50823949999176
+}

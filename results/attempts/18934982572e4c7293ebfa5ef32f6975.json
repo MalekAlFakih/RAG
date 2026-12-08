@@ -1,0 +1,51 @@
+{
+  "attempt_id": "18934982572e4c7293ebfa5ef32f6975",
+  "started_utc": "2026-12-07T11:47:31.352727+00:00",
+  "raw_response": {
+    "id": "gen-1796644051-fiaPBXNFNdaYOiSETBKw",
+    "object": "chat.completion",
+    "created": 1796644051,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Check your dog thoroughly, especially in favored tick hiding places such as the ears, eyes, and underside of the tail.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to check inside and behind ears and around eyes, which are favorite hiding places.\"\n    },\n    {\n      \"text\": \"Use a pair of tweezers to grasp the tick where it attaches to the skin and pull gently and steadily until the tick is removed.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 instructs to use tweezers to grasp the head where it attaches and pull gently and steadily.\"\n    },\n    {\n      \"text\": \"Wear gloves when removing ticks to avoid infection.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says wear gloves if using fingers to remove a tick, to prevent infection.\"\n    },\n    {\n      \"text\": \"Use tick control products regularly, as advised by your veterinarian, to prevent tick attachment.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states regular use of tick control products prevents attachment, and a vet can advise.\"\n    },\n    {\n      \"text\": \"Ticks can transmit diseases to both dogs and humans.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says ticks that transmit diseases to dogs can also transmit many same diseases to people.\"\n    },\n    {\n      \"text\": \"It's important to protect your pet and yourself.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 implies protection is important due to disease transmission risks to both.\"\n    },\n    {\n      \"text\": \"The passages do not provide information on how to prevent tick infestations.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 2 provides information on preventing tick attachment with control products.\"\n    },\n    {\n      \"text\": \"The passages do not provide information on how to treat ticks that have attached to your dog.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 1 provides information on how to remove attached ticks.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 868,
+      "completion_tokens": 464,
+      "total_tokens": 1332,
+      "cost": 0.00038536,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00038536,
+        "upstream_inference_prompt_cost": 0.00020904,
+        "upstream_inference_completions_cost": 0.00017632
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 22.878509800008032
+}

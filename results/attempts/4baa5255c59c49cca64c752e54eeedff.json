@@ -1,0 +1,51 @@
+{
+  "attempt_id": "4baa5255c59c49cca64c752e54eeedff",
+  "started_utc": "2026-12-07T11:47:05.672665+00:00",
+  "raw_response": {
+    "id": "gen-1796644025-pI9oFcizj6erCJhaEDQs",
+    "object": "chat.completion",
+    "created": 1796644025,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"White symbolizes purity.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'White is a symbol of purity'.\"\n    },\n    {\n      \"text\": \"Red symbolizes readiness to shed blood during warfare.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'red stands for the readiness of the people to shed blood during warfare'.\"\n    },\n    {\n      \"text\": \"Blue symbolizes patriotism of the people of Tennessee.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'blue stands for the patriotism of the people of Tennessee'.\"\n    },\n    {\n      \"text\": \"The colors of the Tennessee flag are meant to symbolize the state's patriotism, willingness to defend itself, and purity.\",\n      \"supported\": true,\n      \"explanation\": \"This is a direct logical inference from the three supported color meanings.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 840,
+      "completion_tokens": 215,
+      "total_tokens": 1055,
+      "cost": 0.00028346,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00028346,
+        "upstream_inference_prompt_cost": 0.00020176,
+        "upstream_inference_completions_cost": 8.17e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 14.471892500005197
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "a3f579161efd42d0b845f0f6b1e870d0",
+  "started_utc": "2026-12-07T12:02:12.356944+00:00",
+  "raw_response": {
+    "id": "gen-1796644932-Gxo7ZHepiW7oevaMfJxG",
+    "object": "chat.completion",
+    "created": 1796644932,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Elements are the purest form of a chemical substance.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Elements are the purest form of a chemical substance.'\"\n    },\n    {\n      \"text\": \"Elements consist of only one type of atom with the same number of protons.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Elements are... composed of only one type of atom... all of the atoms in an element will have the same number of protons.'\"\n    },\n    {\n      \"text\": \"Compounds are substances composed of two or more different elements.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Compounds are substances composed of two or more different elements.'\"\n    },\n    {\n      \"text\": \"Compounds are also pure substances.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Compounds are also pure substances.'\"\n    },\n    {\n      \"text\": \"Mixtures contain two or more substances that are relatively easy to separate.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Mixtures... contain two or more substances that are relatively easy to separate.'\"\n    },\n    {\n      \"text\": \"Mixtures have a variable composition.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'A mixture has a variable composition.'\"\n    },\n    {\n      \"text\": \"Mixtures show the properties of their constituent substances.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'A mixture shows the properties of constituent substances.'\"\n    },\n    {\n      \"text\": \"Mixtures can be separated by physical means.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'The constituents can be separated easily by physical method.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 801,
+      "completion_tokens": 431,
+      "total_tokens": 1232,
+      "cost": 0.0003554,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003554,
+        "upstream_inference_prompt_cost": 0.00019162,
+        "upstream_inference_completions_cost": 0.00016378
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 20.024081900017336
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "d7882f49a3da46468c58c202f829886c",
+  "started_utc": "2026-12-07T12:04:22.419797+00:00",
+  "raw_response": {
+    "id": "gen-1796645062-gGM30EDt4DUzN1fY3ACU",
+    "object": "chat.completion",
+    "created": 1796645062,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To find someone in France, you can use the website www.pagesjaunes.fr, the French version of the white pages.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states www.pagesjaunes.fr is the French version of the white pages.\"\n    },\n    {\n      \"text\": \"Enter the last name of the person in the 'Nom' field.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says enter last name in Nom field.\"\n    },\n    {\n      \"text\": \"Optionally enter their first name in the 'Prenom' field.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says you can enter a first name in Prenom.\"\n    },\n    {\n      \"text\": \"If you know the address, you can enter it in the 'Ou' section.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says enter address information in Ou section if known.\"\n    },\n    {\n      \"text\": \"Leave it blank if you don't know the address.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says leave blank to search entire country.\"\n    },\n    {\n      \"text\": \"Click on 'Trouver' to search for the name.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says click Trouver to search.\"\n    },\n    {\n      \"text\": \"The search results will display the name, address, and phone number of the matching listings.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says results show name, address, phone number.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 827,
+      "completion_tokens": 355,
+      "total_tokens": 1182,
+      "cost": 0.00033328,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00033328,
+        "upstream_inference_prompt_cost": 0.00019838,
+        "upstream_inference_completions_cost": 0.0001349
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 14.860367200017208
+}

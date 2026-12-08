@@ -1,0 +1,51 @@
+{
+  "attempt_id": "8d096a41981249d583fee8cb6284869e",
+  "started_utc": "2026-12-07T12:02:18.441048+00:00",
+  "raw_response": {
+    "id": "gen-1796644938-SMsF0Jno82jKlvitSGS8",
+    "object": "chat.completion",
+    "created": 1796644938,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The recommended time to bake bratwurst in the oven is approximately 30 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Allow the brats to cook for approximately 30 minutes.'\"\n    },\n    {\n      \"text\": \"Passage 1 says the brats should be cooked for about 30 minutes in the oven with the top removed.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'place the casserole dish into the oven with the top removed. Allow the brats to cook for approximately 30 minutes.'\"\n    },\n    {\n      \"text\": \"Passage 3 recommends cooking the bratwurst in the preheated toaster oven for about 4 minutes.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 3 says 'Turn the links about every 4 minutes,' not cook for about 4 minutes.\"\n    },\n    {\n      \"text\": \"Passage 3 does not provide a specific time for the entire cooking process.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 gives turning interval and doneness temperature, not total time.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 786,
+      "completion_tokens": 275,
+      "total_tokens": 1061,
+      "cost": 0.00029222,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00029222,
+        "upstream_inference_prompt_cost": 0.00018772,
+        "upstream_inference_completions_cost": 0.0001045
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 20.000285099988105
+}

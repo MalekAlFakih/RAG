@@ -1,0 +1,51 @@
+{
+  "attempt_id": "3dd26adb409740458c5b2226c129b6dc",
+  "started_utc": "2026-12-07T12:00:56.292316+00:00",
+  "raw_response": {
+    "id": "gen-1796644856-SORwro5Mqw7LA0yIxZyd",
+    "object": "chat.completion",
+    "created": 1796644856,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The effect of carbon footprint is the amount of greenhouse gases produced by various human activities.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 defines carbon footprint as total greenhouse gases from human activities.\"\n    },\n    {\n      \"text\": \"The effect of carbon footprint contributes to the environmental impact of one's lifestyle.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states carbon footprint measures environmental impact of lifestyle.\"\n    },\n    {\n      \"text\": \"Carbon footprint is measured in tons of carbon dioxide (CO2) released into the atmosphere.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says carbon footprint is usually measured in tons of CO2 released.\"\n    },\n    {\n      \"text\": \"Carbon footprint can be reduced by making changes in daily activities.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 indicates you can reduce footprint by changing lifestyle.\"\n    },\n    {\n      \"text\": \"Reducing carbon footprint includes using public transportation instead of driving.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions car emissions but not public transportation as a reduction method.\"\n    },\n    {\n      \"text\": \"Reducing carbon footprint includes using energy-efficient appliances.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention energy-efficient appliances.\"\n    },\n    {\n      \"text\": \"Reducing carbon footprint includes reducing meat consumption.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention reducing meat consumption.\"\n    },\n    {\n      \"text\": \"The effect of carbon footprint is the direct contribution to climate change.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence describes measurement and impact but not direct contribution to climate change.\"\n    },\n    {\n      \"text\": \"The effect of carbon footprint includes associated impacts such as rising sea levels.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention rising sea levels or specific climate impacts.\"\n    },\n    {\n      \"text\": \"The effect of carbon footprint includes associated impacts such as more frequent natural disasters.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention natural disasters.\"\n    },\n    {\n      \"text\": \"The effect of carbon footprint includes associated impacts such as air pollution.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions greenhouse gases but not air pollution specifically.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 685,
+      "completion_tokens": 525,
+      "total_tokens": 1210,
+      "cost": 0.00036096,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00036096,
+        "upstream_inference_prompt_cost": 0.00016146,
+        "upstream_inference_completions_cost": 0.0001995
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 23.98082909997902
+}

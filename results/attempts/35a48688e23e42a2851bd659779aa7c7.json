@@ -1,0 +1,51 @@
+{
+  "attempt_id": "35a48688e23e42a2851bd659779aa7c7",
+  "started_utc": "2026-12-07T11:59:04.574348+00:00",
+  "raw_response": {
+    "id": "gen-1796644744-C3LbtpKK9BLaU1w5bqYc",
+    "object": "chat.completion",
+    "created": 1796644744,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Passage 1 recommends boiling the potatoes until they are tender, then transferring them to an ice water bath to stop the cooking process.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Boil until tender, then transfer to an ice water bath.'\"\n    },\n    {\n      \"text\": \"After cooling, the skin can be easily peeled off.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'When cool, peel off skin.'\"\n    },\n    {\n      \"text\": \"This method takes 15 minutes to cook the potatoes and 5 seconds to peel each one.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 includes: '(15 minutes to cook, 5 seconds to peel each cooked potato)'\"\n    },\n    {\n      \"text\": \"Passage 2 suggests peeling the potatoes before cooking, as their skin can be tough and papery.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Its skin can be tough and papery, so we recommend peeling them first.'\"\n    },\n    {\n      \"text\": \"Passage 3 provides a step-by-step guide for peeling cooked potatoes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 begins: 'Here is the easiest way... to peel a cooked potato.'\"\n    },\n    {\n      \"text\": \"The method involves scoring the potatoes all the way around the center, boiling them for about 15 minutes, then placing them in an ice water bath to cool.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists steps: score around center, boil about 15 minutes, place in ice water.\"\n    },\n    {\n      \"text\": \"Once cooled, the skin can be easily removed.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 step 6: 'remove the skin' after cooling in ice water.\"\n    },\n    {\n      \"text\": \"This method takes about 30 minutes total time.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence in passage 3 mentions total time of 30 minutes.\"\n    },\n    {\n      \"text\": \"The best way to boil potatoes for easy peeling is to boil them until tender, then transfer them to an ice water bath to stop the cooking process and make the skin easier to remove.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence compares methods or states this is the 'best' way.\"\n    },\n    {\n      \"text\": \"Scoring the potatoes before boiling can also help loosen the skin for easier peeling.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 includes scoring before boiling as part of the peeling method.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 803,
+      "completion_tokens": 611,
+      "total_tokens": 1414,
+      "cost": 0.000416,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000416,
+        "upstream_inference_prompt_cost": 0.00018382,
+        "upstream_inference_completions_cost": 0.00023218
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 32.24146900000051
+}

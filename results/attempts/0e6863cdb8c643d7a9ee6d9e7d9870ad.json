@@ -1,0 +1,51 @@
+{
+  "attempt_id": "0e6863cdb8c643d7a9ee6d9e7d9870ad",
+  "started_utc": "2026-12-07T11:48:40.264463+00:00",
+  "raw_response": {
+    "id": "gen-1796644120-JQ00kAX9CEDgy7dPC7xY",
+    "object": "chat.completion",
+    "created": 1796644120,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Use the shock method described in passage 1 by placing washed, unpeeled potatoes in a pot of cold water after boiling them.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 1 says to place potatoes in cold water before boiling, not after.\"\n    },\n    {\n      \"text\": \"The shock method helps loosen the skin and make it easier to peel.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states shocking from hot to cold water releases skin.\"\n    },\n    {\n      \"text\": \"Score the potato all the way around the center before boiling it as described in passage 2.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says to score potatoes around the center before boiling.\"\n    },\n    {\n      \"text\": \"Scoring helps the skin come off more easily when you put the potato in ice water.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 implies scoring aids peeling after ice water.\"\n    },\n    {\n      \"text\": \"Cut the potato skin lengthwise before boiling it as described in passage 3.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to cut the skin lengthwise before boiling.\"\n    },\n    {\n      \"text\": \"Cutting the skin lengthwise makes the skin come off more easily when cooled and rubbed.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states cutting, then cooling and rubbing removes skin.\"\n    },\n    {\n      \"text\": \"The best way to peel potatoes quickly is to use the shock method, score the potato before boiling, or cut the potato skin lengthwise before boiling.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence describes three methods but does not compare or state which is best.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 759,
+      "completion_tokens": 405,
+      "total_tokens": 1164,
+      "cost": 0.00032628,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00032628,
+        "upstream_inference_prompt_cost": 0.00017238,
+        "upstream_inference_completions_cost": 0.0001539
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.44410190000781
+}

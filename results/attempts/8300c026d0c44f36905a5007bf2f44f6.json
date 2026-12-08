@@ -1,0 +1,51 @@
+{
+  "attempt_id": "8300c026d0c44f36905a5007bf2f44f6",
+  "started_utc": "2026-12-07T12:01:47.464119+00:00",
+  "raw_response": {
+    "id": "gen-1796644907-3WBxswe8hgl13oZV9sF5",
+    "object": "chat.completion",
+    "created": 1796644907,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims peaceful protests were 'often met with violence from British soldiers,' but the evidence only says Red Coats would 'come along to cause a fight' during protests, not that they were a frequent or typical response to all peaceful protests.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 723,
+      "completion_tokens": 65,
+      "total_tokens": 788,
+      "cost": 0.00020436,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020436,
+        "upstream_inference_prompt_cost": 0.00017966,
+        "upstream_inference_completions_cost": 2.47e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 6.078293800004758
+}

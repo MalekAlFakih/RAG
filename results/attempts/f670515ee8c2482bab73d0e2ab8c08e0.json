@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f670515ee8c2482bab73d0e2ab8c08e0",
+  "started_utc": "2026-12-07T11:58:47.166187+00:00",
+  "raw_response": {
+    "id": "gen-1796644727-7yU9SwhpGlYN2BCUIe63",
+    "object": "chat.completion",
+    "created": 1796644727,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"All factual assertions in the answer are directly supported by the evidence, including the definition, calculation method, application to ending inventory and COGS, and common usage scenarios.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 811,
+      "completion_tokens": 49,
+      "total_tokens": 860,
+      "cost": 0.00022116,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00022116,
+        "upstream_inference_prompt_cost": 0.00020254,
+        "upstream_inference_completions_cost": 1.862e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 3.981851499993354
+}

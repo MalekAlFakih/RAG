@@ -1,0 +1,51 @@
+{
+  "attempt_id": "2f791f25117342fe82f2d696aa086b44",
+  "started_utc": "2026-12-07T11:58:14.323136+00:00",
+  "raw_response": {
+    "id": "gen-1796644694-wIcI3Gty0VAW6tGo1aZs",
+    "object": "chat.completion",
+    "created": 1796644694,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Examples of potential energy include a car parked on a hill.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions a car moves, not parked on a hill.\"\n    },\n    {\n      \"text\": \"Examples of potential energy include a ball at the top of a ramp.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions a ball rolls, not at top of ramp.\"\n    },\n    {\n      \"text\": \"Examples of potential energy include a satellite in orbit.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists 'a satellite in orbit' as an example.\"\n    },\n    {\n      \"text\": \"Examples of kinetic energy include an airplane in flight.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states airplane in flight has kinetic energy.\"\n    },\n    {\n      \"text\": \"Examples of kinetic energy include a baseball thrown by a pitcher.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 lists baseball thrown by pitcher as kinetic energy.\"\n    },\n    {\n      \"text\": \"Examples of kinetic energy include an athlete running.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists 'an athlete runs' as an example.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 533,
+      "completion_tokens": 288,
+      "total_tokens": 821,
+      "cost": 0.00023138,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00023138,
+        "upstream_inference_prompt_cost": 0.00012194,
+        "upstream_inference_completions_cost": 0.00010944
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 12.169083699991461
+}

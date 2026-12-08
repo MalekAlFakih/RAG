@@ -1,0 +1,51 @@
+{
+  "attempt_id": "dd4d86f7d3eb4cdba3fd6d49aef37c89",
+  "started_utc": "2026-12-07T12:04:18.403852+00:00",
+  "raw_response": {
+    "id": "gen-1796645058-Ex31QxNn6HQk0dWluD3w",
+    "object": "chat.completion",
+    "created": 1796645058,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer's first two points are directly supported by passage 3, which describes recirculating pumps and demand-based controls. The final statement correctly notes the passages describe concepts, not specific installation instructions.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 596,
+      "completion_tokens": 56,
+      "total_tokens": 652,
+      "cost": 0.00016792,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00016792,
+        "upstream_inference_prompt_cost": 0.00014664,
+        "upstream_inference_completions_cost": 2.128e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.337779699999373
+}

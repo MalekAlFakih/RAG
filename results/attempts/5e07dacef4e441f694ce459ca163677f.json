@@ -1,0 +1,51 @@
+{
+  "attempt_id": "5e07dacef4e441f694ce459ca163677f",
+  "started_utc": "2026-12-07T11:56:39.800184+00:00",
+  "raw_response": {
+    "id": "gen-1796644599-A7YWOnF8OAhGp4PO3zUn",
+    "object": "chat.completion",
+    "created": 1796644599,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims 'If your data points are substantially different in scale, you can use a pie chart.' The evidence states pie charts work best when you have only a few data points, each substantially different in scale, but does not support using a pie chart for bar graph data solely due to scale differences.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 784,
+      "completion_tokens": 77,
+      "total_tokens": 861,
+      "cost": 0.00022478,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00022478,
+        "upstream_inference_prompt_cost": 0.00019552,
+        "upstream_inference_completions_cost": 2.926e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.433676699991338
+}

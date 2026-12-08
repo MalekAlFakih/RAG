@@ -1,0 +1,51 @@
+{
+  "attempt_id": "1678577b1a8841628bf0ab1233e7d40a",
+  "started_utc": "2026-12-07T12:00:56.996358+00:00",
+  "raw_response": {
+    "id": "gen-1796644856-Rxtez21m5R8mhaGXnvxt",
+    "object": "chat.completion",
+    "created": 1796644856,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To make ice cream, you start by stirring sugar, cream, and milk into a saucepan over low heat until the sugar has dissolved.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 2 line 1 matches this step.\"\n    },\n    {\n      \"text\": \"Heat just until the mix is hot and a small ring of foam appears around the edge.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 2 line 2 describes this heating endpoint.\"\n    },\n    {\n      \"text\": \"Next, transfer the cream mixture to a pourable container such as a large measuring cup.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 2 line 3 specifies transferring to a pourable container.\"\n    },\n    {\n      \"text\": \"and stir in vanilla extract.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 2 line 4 includes stirring in vanilla extract.\"\n    },\n    {\n      \"text\": \"Chill the mix thoroughly, for at least 2 hours.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 2 line 4 states to chill mix thoroughly, at least 2 hours.\"\n    },\n    {\n      \"text\": \"Once chilled, pour the cold ice cream mix into an ice cream maker, turn on the machine, and churn according to manufacturer's directions for 20 to 25 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 1 line 1 matches pouring, churning, and 20-25 minutes.\"\n    },\n    {\n      \"text\": \"When the ice cream is softly frozen, you can serve it immediately or place a piece of plastic wrap directly on the ice cream and place it in the freezer to ripen for 2 to 3 hours.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 1 line 2 describes serving or freezing with plastic wrap for 2-3 hours.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 649,
+      "completion_tokens": 435,
+      "total_tokens": 1084,
+      "cost": 0.0003174,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003174,
+        "upstream_inference_prompt_cost": 0.0001521,
+        "upstream_inference_completions_cost": 0.0001653
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 22.86626900002011
+}

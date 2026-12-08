@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f2371e1be0594a5eba55d4f56ec62980",
+  "started_utc": "2026-12-07T11:59:12.817929+00:00",
+  "raw_response": {
+    "id": "gen-1796644752-A6JUvvIbWy2mf5oqJYIQ",
+    "object": "chat.completion",
+    "created": 1796644752,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"People born on October 14 have a keen eye for form and structure.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states they have 'a great interest in, and eye for, form and structure.'\"\n    },\n    {\n      \"text\": \"People born on October 1 are success-oriented, charming, and personally powerful.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states they are 'a success-oriented, charming, and personally powerful individual.'\"\n    },\n    {\n      \"text\": \"People born on October 5 are restless at heart but crave stability and security.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states they are 'restless at heart' and 'crave stability and security.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 598,
+      "completion_tokens": 191,
+      "total_tokens": 789,
+      "cost": 0.00021142,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021142,
+        "upstream_inference_prompt_cost": 0.00013884,
+        "upstream_inference_completions_cost": 7.258e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.375420500000473
+}

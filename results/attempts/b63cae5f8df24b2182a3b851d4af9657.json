@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b63cae5f8df24b2182a3b851d4af9657",
+  "started_utc": "2026-12-07T12:00:28.453153+00:00",
+  "raw_response": {
+    "id": "gen-1796644828-chsD3UUGlPNodTLmO8zv",
+    "object": "chat.completion",
+    "created": 1796644828,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"It is not possible to find deleted pictures on an iPhone through the Messages app or any other built-in feature.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states there's no getting texts back after deletion, implying no built-in recovery for messages (and thus pictures within them).\"\n    },\n    {\n      \"text\": \"Passage 1 states that once you delete a text message conversation, there is no way to retrieve it.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 explicitly says: 'There's no getting texts back after you delete them.'\"\n    },\n    {\n      \"text\": \"Passage 2 and passage 3 do not mention anything about recovering deleted pictures from the iPhone itself.\",\n      \"supported\": true,\n      \"explanation\": \"Passages 2 and 3 discuss recovery from iCloud or iTunes backups, not from the iPhone directly.\"\n    },\n    {\n      \"text\": \"Passage 2 and passage 3 discuss recovering deleted data from iCloud backups or iTunes backups.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions 'recover photos from iCloud' and 'scan and extract your iTunes backup file.' Passage 3 mentions 'Recover from iCloud Backup File.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 828,
+      "completion_tokens": 294,
+      "total_tokens": 1122,
+      "cost": 0.00031036,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00031036,
+        "upstream_inference_prompt_cost": 0.00019864,
+        "upstream_inference_completions_cost": 0.00011172
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 24.261430099984864
+}

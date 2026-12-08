@@ -1,0 +1,51 @@
+{
+  "attempt_id": "768af2b818e646c6a49b027463531268",
+  "started_utc": "2026-12-07T12:01:16.573149+00:00",
+  "raw_response": {
+    "id": "gen-1796644876-pwTyxYfdvkMMUvC9PNbz",
+    "object": "chat.completion",
+    "created": 1796644876,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Technology has enabled workers to complete tasks faster and more accurately.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states technology increased efficiency and productivity.\"\n    },\n    {\n      \"text\": \"Technology has led to increased productivity and efficiency.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 directly mentions efficiency and increased productivity.\"\n    },\n    {\n      \"text\": \"Technology has transformed the way people work together, communicate, and collaborate.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says technology is changing the dynamics of the workplace.\"\n    },\n    {\n      \"text\": \"Technology has resulted in new dynamics in the workplace.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states technology is changing the dynamics of the workplace.\"\n    },\n    {\n      \"text\": \"With the advent of technology, employees can now work remotely.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says technology allows employees to take work out on the road.\"\n    },\n    {\n      \"text\": \"With the advent of technology, employees can now interact with a global market.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states technology allows employees to interact with a global market.\"\n    },\n    {\n      \"text\": \"Technology has expanded the reach of their work.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 implies global interaction expands work reach.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 586,
+      "completion_tokens": 337,
+      "total_tokens": 923,
+      "cost": 0.00025546,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025546,
+        "upstream_inference_prompt_cost": 0.0001274,
+        "upstream_inference_completions_cost": 0.00012806
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 32.90974209998967
+}

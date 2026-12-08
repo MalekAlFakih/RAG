@@ -1,0 +1,51 @@
+{
+  "attempt_id": "e134c7557fcd4332ae5b075a9f5a1d56",
+  "started_utc": "2026-12-07T12:02:22.661481+00:00",
+  "raw_response": {
+    "id": "gen-1796644942-nXxMxg9EKxOClASuh2wU",
+    "object": "chat.completion",
+    "created": 1796644942,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Benefits of drinking clove tea include soothing the senses and relieving stress.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states clove tea 'soothes the senses and relieves stress.'\"\n    },\n    {\n      \"text\": \"Benefits of drinking clove tea include providing relief from muscle, joint or ligament injuries.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 2 mentions clove tea compresses for such relief, not drinking.\"\n    },\n    {\n      \"text\": \"Benefits of drinking clove tea include alleviating abdominal pain.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says drinking clove tea has been used to soothe abdominal pain.\"\n    },\n    {\n      \"text\": \"Taking clove tea along with honey can provide additional relief from stress.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to take the tea with honey for relief from stress.\"\n    },\n    {\n      \"text\": \"Clove tea may cause an allergic reaction in some people.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence in passages mentions allergic reactions.\"\n    },\n    {\n      \"text\": \"Clove tea should not be consumed by pregnant women.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence in passages mentions pregnancy restrictions.\"\n    },\n    {\n      \"text\": \"Clove tea should not be consumed by those with certain medical conditions.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence in passages mentions medical condition restrictions.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 580,
+      "completion_tokens": 352,
+      "total_tokens": 932,
+      "cost": 0.00026792,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00026792,
+        "upstream_inference_prompt_cost": 0.00013416,
+        "upstream_inference_completions_cost": 0.00013376
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 12.694777199998498
+}

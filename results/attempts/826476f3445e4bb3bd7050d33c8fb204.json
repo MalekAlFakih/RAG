@@ -1,0 +1,51 @@
+{
+  "attempt_id": "826476f3445e4bb3bd7050d33c8fb204",
+  "started_utc": "2026-12-07T12:02:22.996536+00:00",
+  "raw_response": {
+    "id": "gen-1796644943-ZIFARN7Wuxq4kpuMyfka",
+    "object": "chat.completion",
+    "created": 1796644943,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The average cost to install a second floor in a house can range from $100 to $500 per square foot.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states costs run $100-$300 per sq ft, can go as high as $400-$500.\"\n    },\n    {\n      \"text\": \"The cost depends on factors such as complexity, quality of materials, and local labor rates.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says cost depends on complexity, quality of materials, and local labor rates.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 735,
+      "completion_tokens": 144,
+      "total_tokens": 879,
+      "cost": 0.00022918,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00022918,
+        "upstream_inference_prompt_cost": 0.00017446,
+        "upstream_inference_completions_cost": 5.472e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 8.460945000028005
+}

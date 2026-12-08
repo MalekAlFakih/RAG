@@ -1,0 +1,51 @@
+{
+  "attempt_id": "58e7d7e164ca4afa9d26d822b9a9dc57",
+  "started_utc": "2026-12-07T11:58:12.208244+00:00",
+  "raw_response": {
+    "id": "gen-1796644692-MLkG1wIYgBybk0qjAALW",
+    "object": "chat.completion",
+    "created": 1796644692,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To switch off the device, hold down the Power button for a while.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 line 1 and passage 2 line 1 support this.\"\n    },\n    {\n      \"text\": \"Press and hold the Volume Down + Power key for a couple of seconds to enter Bootloader Mode.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 line 2 and passage 2 line 2 support this.\"\n    },\n    {\n      \"text\": \"From the Bootloader Mode menu, choose option RECOVERY MODE by using Volume buttons to scroll and Power key to select.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 line 4 supports this.\"\n    },\n    {\n      \"text\": \"Press and hold the Volume Down + Power key for a couple of seconds to initiate the factory reset process.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence says to choose RECOVERY MODE or Factory Reset, not hold buttons again.\"\n    },\n    {\n      \"text\": \"Switch off the phone by using the Power rocker.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 line 1 supports this.\"\n    },\n    {\n      \"text\": \"Choose the Factory Reset by pressing the Volum Down button to scroll and Power key to select.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 line 4 supports this.\"\n    },\n    {\n      \"text\": \"Passage 3 does not provide enough information to perform a factory reset on an HTC One VX.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 3 provides steps for a factory reset via settings menu.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 963,
+      "completion_tokens": 394,
+      "total_tokens": 1357,
+      "cost": 0.00037514,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00037514,
+        "upstream_inference_prompt_cost": 0.00022542,
+        "upstream_inference_completions_cost": 0.00014972
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 16.276030899985926
+}

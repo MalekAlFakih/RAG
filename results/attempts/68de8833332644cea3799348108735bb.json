@@ -1,0 +1,51 @@
+{
+  "attempt_id": "68de8833332644cea3799348108735bb",
+  "started_utc": "2026-12-07T11:49:26.867564+00:00",
+  "raw_response": {
+    "id": "gen-1796644166-qoOV0ZUIT2DDswCaUSo3",
+    "object": "chat.completion",
+    "created": 1796644166,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"When an asset is discarded but not sold, the scrap value of the asset can be reduced from the block in the previous year in which the asset is discarded as per section 43(6).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states section 43(6) permits scrap value reduction from the block in the previous year of discard.\"\n    },\n    {\n      \"text\": \"This is done under the block concept, where all assets of the same class and subject to the same rate of depreciation are considered as a single asset.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 3 describe the block concept grouping assets by class and depreciation rate.\"\n    },\n    {\n      \"text\": \"Any changes to the block's value must abide by the provisions of Chapter IV D of the Income Tax Act, 1961.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states alterations to block value must follow Chapter IV D provisions.\"\n    },\n    {\n      \"text\": \"The assessee can claim depreciation on the residual value of such discarded asset, even if it's not used for the purposes of business or profession in that year and subsequent years.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states the assessee is entitled to claim depreciation on residual value despite non-use.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 821,
+      "completion_tokens": 312,
+      "total_tokens": 1133,
+      "cost": 0.00031538,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00031538,
+        "upstream_inference_prompt_cost": 0.00019682,
+        "upstream_inference_completions_cost": 0.00011856
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 11.695680900011212
+}

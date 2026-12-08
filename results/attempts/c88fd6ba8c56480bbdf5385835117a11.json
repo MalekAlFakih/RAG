@@ -1,0 +1,51 @@
+{
+  "attempt_id": "c88fd6ba8c56480bbdf5385835117a11",
+  "started_utc": "2026-12-07T11:51:58.688310+00:00",
+  "raw_response": {
+    "id": "gen-1796644318-NNBjZgnAT92FJhmpL22P",
+    "object": "chat.completion",
+    "created": 1796644318,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Close the door and attempt to lock it.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says 'Shut the door and try to lock it.'\"\n    },\n    {\n      \"text\": \"If it doesn't lock, open the door and use a chisel to tap and pry off the door stop on the striker side of the jamb.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 describes tapping a chisel under the door stop and prying it loose.\"\n    },\n    {\n      \"text\": \"Remove the top door stop as well.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says 'Use the chisel to remove the door stop on top as well.'\"\n    },\n    {\n      \"text\": \"Place the door stop back on the jamb, aligning it 1/4 inch from its original location using the distinct line left behind.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says to set it back 1/4 inch and use the distinct line for alignment.\"\n    },\n    {\n      \"text\": \"Nail the side and top pieces of the door stop back on.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says 'Nail the side and top piece of door stop back on.'\"\n    },\n    {\n      \"text\": \"If the latch still doesn't catch, tighten the hinges first.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'Tighten the hinges first.'\"\n    },\n    {\n      \"text\": \"Enlarge the latch hole in the jamb if necessary.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'You may also have to enlarge the latch hole in the jamb.'\"\n    },\n    {\n      \"text\": \"Enlarge the strike plate hole or move the strike plate if the latch doesn't align with it.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions enlarging the strike plate hole and moving the strike plate.\"\n    },\n    {\n      \"text\": \"Ensure all the door's hinge screws are tight.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'make sure all the door’s hinge screws are tight.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 927,
+      "completion_tokens": 521,
+      "total_tokens": 1448,
+      "cost": 0.00042236,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00042236,
+        "upstream_inference_prompt_cost": 0.00022438,
+        "upstream_inference_completions_cost": 0.00019798
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 23.283758799982024
+}

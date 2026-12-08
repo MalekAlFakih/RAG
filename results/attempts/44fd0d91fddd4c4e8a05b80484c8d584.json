@@ -1,0 +1,51 @@
+{
+  "attempt_id": "44fd0d91fddd4c4e8a05b80484c8d584",
+  "started_utc": "2026-12-07T11:50:33.802513+00:00",
+  "raw_response": {
+    "id": "gen-1796644233-1yRxTOTfX5IcIvbvfhjJ",
+    "object": "chat.completion",
+    "created": 1796644233,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"A water pick, also known as a Waterpik, is a beneficial tool for oral care.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states water pik's are a great oral care tool.\"\n        },\n        {\n            \"text\": \"It is designed to shoot a strong stream of water at the gum line to help eliminate germs and plaque that are tough to get rid of with a toothbrush.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 directly states this.\"\n        },\n        {\n            \"text\": \"It can also help maintain overall body health.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 says it can help keep overall body healthier.\"\n        },\n        {\n            \"text\": \"In comparison to flossing, using a water pick can be easier.\",\n            \"supported\": false,\n            \"explanation\": \"Passage 2 only asks which is easier, it does not state the water pick is easier.\"\n        },\n        {\n            \"text\": \"In comparison to flossing, using a water pick can leave your mouth feeling cleaner.\",\n            \"supported\": false,\n            \"explanation\": \"Passage 2 only asks which leaves mouth cleaner, it does not state the water pick does.\"\n        },\n        {\n            \"text\": \"It can also massage and stimulate soft tissue in the mouth, reducing the risk of gingivitis.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 directly states this.\"\n        },\n        {\n            \"text\": \"It is especially useful in cleaning around the teeth and gums, removing food from areas that brushing cannot reach.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 states it helps clean better around teeth and gums, removing food from areas brushing cannot access.\"\n        }\n    ],\n    \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 639,
+      "completion_tokens": 402,
+      "total_tokens": 1041,
+      "cost": 0.00030226,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030226,
+        "upstream_inference_prompt_cost": 0.0001495,
+        "upstream_inference_completions_cost": 0.00015276
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.68405049998546
+}

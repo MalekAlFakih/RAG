@@ -1,0 +1,51 @@
+{
+  "attempt_id": "528b6f42a016483fbe18c68881ad12a6",
+  "started_utc": "2026-12-07T12:07:05.007275+00:00",
+  "raw_response": {
+    "id": "gen-1796645225-3JJlURMP6DkYYP7pZ7QK",
+    "object": "chat.completion",
+    "created": 1796645225,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims passage 3 describes the fastest method, but the evidence does not compare speeds or state any method is fastest. It only describes three methods.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 626,
+      "completion_tokens": 47,
+      "total_tokens": 673,
+      "cost": 0.0001723,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001723,
+        "upstream_inference_prompt_cost": 0.00015444,
+        "upstream_inference_completions_cost": 1.786e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 7.385994999989634
+}

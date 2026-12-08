@@ -1,0 +1,51 @@
+{
+  "attempt_id": "2e15c9a7952547928b224e8342039fe2",
+  "started_utc": "2026-12-07T12:05:06.282379+00:00",
+  "raw_response": {
+    "id": "gen-1796645106-saF6zqWo4WWhlFWWI69r",
+    "object": "chat.completion",
+    "created": 1796645106,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"All factual assertions in the answer are directly supported by passages 1 and 2, which describe the muscle actions, pressure changes, and gas exchange during inhalation and exhalation.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 627,
+      "completion_tokens": 52,
+      "total_tokens": 679,
+      "cost": 0.00017446,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017446,
+        "upstream_inference_prompt_cost": 0.0001547,
+        "upstream_inference_completions_cost": 1.976e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 6.19486550000147
+}

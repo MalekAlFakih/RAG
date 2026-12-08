@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b0629626c818460ab3499d5e8fdd5775",
+  "started_utc": "2026-12-07T11:53:00.685441+00:00",
+  "raw_response": {
+    "id": "gen-1796644380-lyKvzPvFlyDgkGAgW7n4",
+    "object": "chat.completion",
+    "created": 1796644380,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The normal B-type Natriuretic Peptide (BNP) refers to a low amount of the BNP hormone found in the blood\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states 'Normally, only a low amount of BNP is found in your blood.'\"\n    },\n    {\n      \"text\": \"BNP is produced by the heart\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states 'BNP is made by your heart' and 'Your heart's ventricles produce extra B-type natriuretic peptide.'\"\n    },\n    {\n      \"text\": \"BNP is a measure of how well the heart is working\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states 'BNP is made by your heart and shows how well your heart is working.'\"\n    },\n    {\n      \"text\": \"The exact normal values are not stated\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says normal values are 'just a guide' and vary, implying no single exact value is given.\"\n    },\n    {\n      \"text\": \"Normal values are suggested to be a guide\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states 'The normal values listed here-called a reference range-are just a guide.'\"\n    },\n    {\n      \"text\": \"Normal values can vary based on factors like age and gender\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states 'BNP values tend to increase with age and are higher in women than men.'\"\n    },\n    {\n      \"text\": \"Normal values tend to increase with age\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states 'BNP values tend to increase with age.'\"\n    },\n    {\n      \"text\": \"Normal values are higher in women\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states BNP values 'are higher in women than men.'\"\n    },\n    {\n      \"text\": \"High levels of BNP are indicative of heart failure\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states 'if your B-type natriuretic peptide level is high, you probably have heart failure.'\"\n    },\n    {\n      \"text\": \"Higher levels at diagnosis suggest a more severe condition\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states 'The higher the levels are at diagnosis, the worse your heart failure is likely to be.'\"\n    },\n    {\n      \"text\": \"Low levels tend to exclude heart failure\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states 'The finding of low levels tends to exclude heart failure.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 761,
+      "completion_tokens": 584,
+      "total_tokens": 1345,
+      "cost": 0.00040314,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00040314,
+        "upstream_inference_prompt_cost": 0.00018122,
+        "upstream_inference_completions_cost": 0.00022192
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 19.28615770000033
+}

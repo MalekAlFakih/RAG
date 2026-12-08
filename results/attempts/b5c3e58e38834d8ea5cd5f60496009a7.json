@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b5c3e58e38834d8ea5cd5f60496009a7",
+  "started_utc": "2026-12-07T12:04:30.704226+00:00",
+  "raw_response": {
+    "id": "gen-1796645070-ERvysoL9KhuplSkP3IiT",
+    "object": "chat.completion",
+    "created": 1796645070,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Tartrate (metoprolol tartrate) is an immediate-release form of the drug that does not stay in the bloodstream for 24 hours.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states tartrate is immediate-release and does not appear in blood for 24 hours.\"\n    },\n    {\n      \"text\": \"Succinate (metoprolol succinate) is an extended-release form that stays in the bloodstream for 24 hours.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says succinate is extended-release and plays its role for 24 hours.\"\n    },\n    {\n      \"text\": \"Succinate is taken once a day.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says Toprol (succinate) can be taken once a day.\"\n    },\n    {\n      \"text\": \"Tartrate needs to be taken at regular intervals.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states tartrate needs to be taken at regular intervals.\"\n    },\n    {\n      \"text\": \"Succinate has a greater dehydrating effect.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 explicitly states succinate has a greater dehydrating effect.\"\n    },\n    {\n      \"text\": \"Succinate can cause constipation and dry mouth.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says constipation and dry mouth are primarily associated with succinate.\"\n    },\n    {\n      \"text\": \"Tartrate may cause diarrhea.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states tartrate may cause diarrhea.\"\n    },\n    {\n      \"text\": \"Tartrate may cause sleep issues like insomnia or unusual dreams.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says tartrate has potential to cause insomnia or unusual dreams.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 845,
+      "completion_tokens": 434,
+      "total_tokens": 1279,
+      "cost": 0.00036798,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00036798,
+        "upstream_inference_prompt_cost": 0.00020306,
+        "upstream_inference_completions_cost": 0.00016492
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 19.450813199975528
+}

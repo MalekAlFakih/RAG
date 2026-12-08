@@ -1,0 +1,51 @@
+{
+  "attempt_id": "1c80418135e74d6094d03d266dcb6aca",
+  "started_utc": "2026-12-07T11:46:41.937927+00:00",
+  "raw_response": {
+    "id": "gen-1796644001-UQEgmxsjmsMCrN4xSANi",
+    "object": "chat.completion",
+    "created": 1796644001,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims succinate and tartrate are used in beverage industry and drug manufacturing, but the evidence only states they are used in beverage industry and drug manufacturing, not that both are used in both industries. It also adds 'dehydrating effect' for succinate, which is not in the evidence.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 781,
+      "completion_tokens": 77,
+      "total_tokens": 858,
+      "cost": 0.000224,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000224,
+        "upstream_inference_prompt_cost": 0.00019474,
+        "upstream_inference_completions_cost": 2.926e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 8.188667000009445
+}

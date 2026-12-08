@@ -1,0 +1,51 @@
+{
+  "attempt_id": "372abd49ea2a47f9a0933360fe93bfc7",
+  "started_utc": "2026-12-07T12:06:58.972497+00:00",
+  "raw_response": {
+    "id": "gen-1796645218-SBdQAYUYKMaV9t5mjOtd",
+    "object": "chat.completion",
+    "created": 1796645218,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"A carbon footprint measures the environmental impact of an individual's lifestyle.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Your carbon footprint measures the environmental impact of your lifestyle.'\"\n    },\n    {\n      \"text\": \"A carbon footprint indicates the amount of carbon dioxide and other greenhouse gases that are produced as a result of daily activities.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'A carbon footprint... indicates the amount of carbon dioxide and other greenhouse gases that are produced as a result of your daily activities.'\"\n    },\n    {\n      \"text\": \"It encompasses everything from the use of oil, coal, or gas to heat a home, to the emissions from a car, to the greenhouse gases involved in producing food.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions home heating, car emissions, and food production (beef, wheat, restaurant) as examples of activities contributing to carbon footprint.\"\n    },\n    {\n      \"text\": \"The average carbon footprint per person is 6 tons per year.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'The average per capita carbon footprint is 6 tons per year.'\"\n    },\n    {\n      \"text\": \"In the U.S. the average is higher at 20 tons per year.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'In the U.S. the average is 20 tons per year.'\"\n    },\n    {\n      \"text\": \"A third of that [U.S. average] is created by automobile emissions.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'a third of that is created by automobile emissions.'\"\n    },\n    {\n      \"text\": \"Changes in lifestyle can reduce one's carbon footprint and hence the negative impact on the environment.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'You can reduce your footprint by changing the way you live your life.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 694,
+      "completion_tokens": 463,
+      "total_tokens": 1157,
+      "cost": 0.00033974,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00033974,
+        "upstream_inference_prompt_cost": 0.0001638,
+        "upstream_inference_completions_cost": 0.00017594
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 18.27036080000107
+}

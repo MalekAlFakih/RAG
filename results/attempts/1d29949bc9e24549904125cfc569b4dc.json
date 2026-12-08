@@ -1,0 +1,51 @@
+{
+  "attempt_id": "1d29949bc9e24549904125cfc569b4dc",
+  "started_utc": "2026-12-07T11:51:47.681492+00:00",
+  "raw_response": {
+    "id": "gen-1796644307-3hV9tt2QMmwybUUcIDXG",
+    "object": "chat.completion",
+    "created": 1796644307,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims rocks are 'harder' and 'more durable' than stones, and that stones are 'softer' and 'often used for decorative purposes'; these comparative hardness, durability, and decorative-use assertions are not established in the supplied evidence.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 744,
+      "completion_tokens": 67,
+      "total_tokens": 811,
+      "cost": 0.00021058,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021058,
+        "upstream_inference_prompt_cost": 0.00018512,
+        "upstream_inference_completions_cost": 2.546e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 6.652178999996977
+}

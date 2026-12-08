@@ -1,0 +1,51 @@
+{
+  "attempt_id": "9e237c0e38464da5818f2978466e839b",
+  "started_utc": "2026-12-07T11:46:28.213632+00:00",
+  "raw_response": {
+    "id": "gen-1796643988-0FFceZUPsYANU83AvM5C",
+    "object": "chat.completion",
+    "created": 1796643988,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"1099-PATR goes on Line 21 of the 1040 tax return.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence only mentions reporting on Schedule C, Schedule F, or Form 4835, not Line 21 of Form 1040.\"\n    },\n    {\n      \"text\": \"1099-PATR goes on Line 21 of Schedule F.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not specify any line numbers on Schedule F.\"\n    },\n    {\n      \"text\": \"Line 21 of Schedule F is specifically designated for reporting farm income and losses.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention Line 21 or its designation.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 648,
+      "completion_tokens": 177,
+      "total_tokens": 825,
+      "cost": 0.0002191,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002191,
+        "upstream_inference_prompt_cost": 0.00015184,
+        "upstream_inference_completions_cost": 6.726e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 8.095532100007404
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "598d5ff25937495e850d9486e60dbf8a",
+  "started_utc": "2026-12-07T11:56:56.149784+00:00",
+  "raw_response": {
+    "id": "gen-1796644616-JOFQskBrjwZAyYmO3W6W",
+    "object": "chat.completion",
+    "created": 1796644616,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims technology enabled automation, remote work, virtual teams, and global connectivity, but the evidence only mentions increased efficiency, changed dynamics, rapid advancement, and global interaction, without specifying automation or virtual teams.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 538,
+      "completion_tokens": 58,
+      "total_tokens": 596,
+      "cost": 0.0001536,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001536,
+        "upstream_inference_prompt_cost": 0.00013156,
+        "upstream_inference_completions_cost": 2.204e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 4.978656500024954
+}

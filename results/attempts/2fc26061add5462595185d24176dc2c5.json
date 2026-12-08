@@ -1,0 +1,51 @@
+{
+  "attempt_id": "2fc26061add5462595185d24176dc2c5",
+  "started_utc": "2026-12-07T12:08:19.530520+00:00",
+  "raw_response": {
+    "id": "gen-1796645299-wOxYtaVAGb07gNUlVZF2",
+    "object": "chat.completion",
+    "created": 1796645299,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The average cost to install a second floor in a house is around $100-$300 per square foot.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states a second floor addition can run $100-$300 a square foot.\"\n    },\n    {\n      \"text\": \"The cost can go as high as $400-$500 per square foot depending on complexity, quality of materials, and local labor rates.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says it can go as high as $400-$500 per square foot depending on those factors.\"\n    },\n    {\n      \"text\": \"Building a second floor can cost at least 20% more than building the same square footage at ground level.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states it costs at least 20 percent more than ground level.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 827,
+      "completion_tokens": 209,
+      "total_tokens": 1036,
+      "cost": 0.0002778,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002778,
+        "upstream_inference_prompt_cost": 0.00019838,
+        "upstream_inference_completions_cost": 7.942e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 11.959178300021449
+}

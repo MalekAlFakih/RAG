@@ -1,0 +1,51 @@
+{
+  "attempt_id": "cc81892746da466abf23bf61f32e0e1a",
+  "started_utc": "2026-12-07T12:02:28.484338+00:00",
+  "raw_response": {
+    "id": "gen-1796644948-EWz0apLlPJg4I37PL9DZ",
+    "object": "chat.completion",
+    "created": 1796644948,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer says to let the eggs stand for 17 minutes after turning off the heat, but the evidence in passage 3 specifies different times (9-15 minutes) based on egg size, and passage 1/2 do not mention 17 minutes for baking.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 634,
+      "completion_tokens": 70,
+      "total_tokens": 704,
+      "cost": 0.00018312,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00018312,
+        "upstream_inference_prompt_cost": 0.00015652,
+        "upstream_inference_completions_cost": 2.66e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 7.552257800009102
+}

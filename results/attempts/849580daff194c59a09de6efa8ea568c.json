@@ -1,0 +1,51 @@
+{
+  "attempt_id": "849580daff194c59a09de6efa8ea568c",
+  "started_utc": "2026-12-07T11:56:09.135517+00:00",
+  "raw_response": {
+    "id": "gen-1796644569-tpxyE5zMpib1dS0zPTK3",
+    "object": "chat.completion",
+    "created": 1796644569,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Crab traps, also known as pots, work by luring crabs into a large metal cage with a system of nets.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states crab pots use a system of nets inside a large metal cage.\"\n    },\n    {\n      \"text\": \"The cage is reinforced with steel bars.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says the metal cage is reinforced with steel bars.\"\n    },\n    {\n      \"text\": \"The trap is designed to allow crabs in but not let them out.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 explicitly states traps are designed to allow crabs in but not out.\"\n    },\n    {\n      \"text\": \"The trap is a large square, about 2 feet high and 8 feet wide.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 describes a crab pot as a large square about 2 feet high and 8 feet wide.\"\n    },\n    {\n      \"text\": \"Two ends have lead-ins angling into the trap from the sides and bottom to a narrow slit, which is the only entrance into the trap.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says two ends have lead-ins angling to a narrow slit, the only entrance.\"\n    },\n    {\n      \"text\": \"Crabs crawl up the leads to get to the bait.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states crabs crawl up the leads to get to their free meal (bait).\"\n    },\n    {\n      \"text\": \"There are also topless crab traps recommended for their effectiveness.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 recommends topless crab traps as working best.\"\n    },\n    {\n      \"text\": \"If a trap becomes derelict, it may have a section of biodegradable mesh, a dissolvable cord, or another similar device, that over time disables the trap, preventing it from continuing to catch crabs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions biodegradable mesh or dissolvable cord disable pots, preventing ghost fishing.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 806,
+      "completion_tokens": 493,
+      "total_tokens": 1299,
+      "cost": 0.00038026,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00038026,
+        "upstream_inference_prompt_cost": 0.00019292,
+        "upstream_inference_completions_cost": 0.00018734
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 23.408170199982123
+}

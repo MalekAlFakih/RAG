@@ -1,0 +1,51 @@
+{
+  "attempt_id": "51d56a8521384ae2849cbe2f15beb015",
+  "started_utc": "2026-12-07T11:46:23.459879+00:00",
+  "raw_response": {
+    "id": "gen-1796643983-wyLLLI3qNN9klbAuFw4X",
+    "object": "chat.completion",
+    "created": 1796643983,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Chard is a type of vegetable that is related to spinach.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence says chard and spinach are unrelated, though similar.\"\n    },\n    {\n      \"text\": \"Chard has a stronger, more assertive flavor than spinach.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states chard has a stronger, more assertive flavor than spinach.\"\n    },\n    {\n      \"text\": \"Chard has large, fleshy leaves and thick, crisp stalks.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 describes chard with large, fleshy leaves and thick, crisp stalks.\"\n    },\n    {\n      \"text\": \"Chard can be used raw in salads.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says fresh young chard can be used raw in salads.\"\n    },\n    {\n      \"text\": \"Chard can be cooked in dishes like pizzoccheri.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions mature chard is typically cooked, as in pizzoccheri.\"\n    },\n    {\n      \"text\": \"Chard is a beet that has been chosen for leaf production, rather than storage root formation.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 explicitly states this.\"\n    },\n    {\n      \"text\": \"Chard comes in varieties with white, yellow, or red stalks.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says chard produces white, yellow, or red leaf stalks.\"\n    },\n    {\n      \"text\": \"Chard is an attractive ornamental that adds color to the vegetable garden.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states this directly.\"\n    },\n    {\n      \"text\": \"Chard can be harvested while young and tender or after maturity when the stems are slightly tougher.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 indicates chard can be harvested young or mature with slightly tougher stems.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 753,
+      "completion_tokens": 467,
+      "total_tokens": 1220,
+      "cost": 0.0003566,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003566,
+        "upstream_inference_prompt_cost": 0.00017914,
+        "upstream_inference_completions_cost": 0.00017746
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 24.53591229999438
+}

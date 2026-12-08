@@ -1,0 +1,51 @@
+{
+  "attempt_id": "3c1288bc22ae4e08b9f38fac1215ca7b",
+  "started_utc": "2026-12-07T11:58:03.629391+00:00",
+  "raw_response": {
+    "id": "gen-1796644684-OikkKRvuhb6fiWuAs1hC",
+    "object": "chat.completion",
+    "created": 1796644684,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Place washed whole, unpeeled potatoes into a pot and cover with cold water.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence from passage 1 states: 'Place washed whole, unpeeled potatoes into a pot and cover with cold water.'\"\n    },\n    {\n      \"text\": \"Boil the potatoes for about 15 minutes or until they are soft enough to peel.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'Place your potatoes in the pot and boil for about 15 minutes or so.'\"\n    },\n    {\n      \"text\": \"Once the potatoes are cooked, prepare a bowl of ice water.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 includes: 'Prepare a bowl of ice water and place your potatoes in the water.'\"\n    },\n    {\n      \"text\": \"Carefully remove each potato from the boiling water and plunge it into the ice water.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Plunge the potato in ice water for 10 seconds.'\"\n    },\n    {\n      \"text\": \"Swish the potato around in the ice water for a few seconds until it's cool enough to handle.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'Swish it around for a few seconds just enough so that it’s cool enough to handle.'\"\n    },\n    {\n      \"text\": \"Gently rub the potato with both hands to remove the skin.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Rub the potato with both hands and watch the skin fall right off.'\"\n    },\n    {\n      \"text\": \"Repeat steps 4-6 for all the potatoes.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence explicitly states to repeat these steps for all potatoes.\"\n    },\n    {\n      \"text\": \"By following this method, you can easily peel a large number of potatoes quickly and efficiently.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions peeling many potatoes but does not explicitly state this method makes it quick and efficient.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 752,
+      "completion_tokens": 485,
+      "total_tokens": 1237,
+      "cost": 0.00036318,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00036318,
+        "upstream_inference_prompt_cost": 0.00017888,
+        "upstream_inference_completions_cost": 0.0001843
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 16.398191100015538
+}

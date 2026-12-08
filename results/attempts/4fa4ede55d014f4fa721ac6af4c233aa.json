@@ -1,0 +1,51 @@
+{
+  "attempt_id": "4fa4ede55d014f4fa721ac6af4c233aa",
+  "started_utc": "2026-12-07T11:52:44.396400+00:00",
+  "raw_response": {
+    "id": "gen-1796644364-OK0xLc9yqq0OT1Zr2YyE",
+    "object": "chat.completion",
+    "created": 1796644364,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To change your US postal address, you can visit the official website of the U.S. Postal Service\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says visit https://moversguide.usps.com/.\"\n    },\n    {\n      \"text\": \"To change your US postal address, you can fill out an online form\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says complete the Change of Address form online.\"\n    },\n    {\n      \"text\": \"To change your US postal address, you can contact their call center\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says call USPS Call Center at 1-800-ASK-USPS.\"\n    },\n    {\n      \"text\": \"The process is fast\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says change of address in as little as 1 minute.\"\n    },\n    {\n      \"text\": \"The process is versatile\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says versatile, notifying up to 100 organizations.\"\n    },\n    {\n      \"text\": \"The process allows you to notify up to 100 organizations in addition to the USPS\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says notify up to 100 organizations in addition to USPS.\"\n    },\n    {\n      \"text\": \"You can also use this feature to have your business mail forwarded to a new address due to a permanent move or temporary relocation\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says use feature for business mail forwarding due to permanent move or temporary relocation.\"\n    },\n    {\n      \"text\": \"The process involves submitting either an online form or filling out and submitting a physical form at any U.S. Post Office\",\n      \"supported\": true,\n      \"explanation\": \"Evidence lists online form and PS Form 3575 submitted at Post Office.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 705,
+      "completion_tokens": 422,
+      "total_tokens": 1127,
+      "cost": 0.00032702,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00032702,
+        "upstream_inference_prompt_cost": 0.00016666,
+        "upstream_inference_completions_cost": 0.00016036
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 16.274151600024197
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "0b131ff2885f40698e96cf54d3a5c4f0",
+  "started_utc": "2026-12-07T11:47:09.303032+00:00",
+  "raw_response": {
+    "id": "gen-1796644029-8OZj7xMr33yi6YkY8eiq",
+    "object": "chat.completion",
+    "created": 1796644029,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Swiss chard (also known as just plain chard) is a type of beet plant.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states chard is a beet chosen for leaf production.\"\n    },\n    {\n      \"text\": \"Swiss chard has been selected for its leaf production rather than storage root formation.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says chard is a beet chosen for leaf production at the expense of storage root formation.\"\n    },\n    {\n      \"text\": \"Swiss chard produces large, tender deep green leaves with thick, crisp stalks.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 describes large, fleshy but tender deep green leaves and thick, crisp stalks.\"\n    },\n    {\n      \"text\": \"The leaves have a more assertive and sometimes bitter taste compared to spinach.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 notes chard has a stronger, more assertive (some think, bitter) flavour than spinach.\"\n    },\n    {\n      \"text\": \"Swiss chard is a perishable vegetable.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states chard is extremely perishable.\"\n    },\n    {\n      \"text\": \"Swiss chard should be stored in the refrigerator.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 advises to keep refrigerator storage time to a minimum and store in plastic bags in the crisper.\"\n    },\n    {\n      \"text\": \"Swiss chard can be used raw in salads.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says fresh young chard can be used raw in salads.\"\n    },\n    {\n      \"text\": \"Swiss chard can be cooked like in pizzoccheri.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions mature chard leaves and stalks are typically cooked (like in pizzoccheri).\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 714,
+      "completion_tokens": 453,
+      "total_tokens": 1167,
+      "cost": 0.00034114,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00034114,
+        "upstream_inference_prompt_cost": 0.000169,
+        "upstream_inference_completions_cost": 0.00017214
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 14.010032299993327
+}

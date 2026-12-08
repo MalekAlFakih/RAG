@@ -1,0 +1,51 @@
+{
+  "attempt_id": "3f30ebafecbb4a77926879c93b1e18b2",
+  "started_utc": "2026-12-07T11:52:32.596885+00:00",
+  "raw_response": {
+    "id": "gen-1796644352-ArvV4LQIDYmJPt2HTnQU",
+    "object": "chat.completion",
+    "created": 1796644352,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The weighted average method of inventory costing assigns an average cost to each piece of inventory when it is sold.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and passage 3 both state this directly.\"\n    },\n    {\n      \"text\": \"The cost of goods available for sale is divided by the number of units available for sale to calculate the weighted-average cost per unit.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 explicitly describes this calculation.\"\n    },\n    {\n      \"text\": \"This figure is then used to assign a cost to both ending inventory and the cost of goods sold.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'You then use this weighted-average figure to assign a cost to both ending inventory and the cost of goods sold.'\"\n    },\n    {\n      \"text\": \"The weighted average method is commonly used when inventory items are intermingled and cannot be assigned a specific cost.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists this as a common situation for its use.\"\n    },\n    {\n      \"text\": \"The weighted average method is commonly used when the accounting system is not sophisticated enough to track FIFO or LIFO inventory layers.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists this as a second common situation for its use.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 815,
+      "completion_tokens": 318,
+      "total_tokens": 1133,
+      "cost": 0.0003161,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003161,
+        "upstream_inference_prompt_cost": 0.00019526,
+        "upstream_inference_completions_cost": 0.00012084
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.129365500004496
+}

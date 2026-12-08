@@ -1,0 +1,51 @@
+{
+  "attempt_id": "467300e7abc4406599c009d556791c87",
+  "started_utc": "2026-12-07T11:53:51.284780+00:00",
+  "raw_response": {
+    "id": "gen-1796644431-pRFC2YUNY7xAM7q4YaGY",
+    "object": "chat.completion",
+    "created": 1796644431,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"A crab trap works by using a system of nets inside a large metal cage made of wire or flat metal mesh.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states crab pot uses nets inside a large metal cage made of wire or flat metal mesh.\"\n    },\n    {\n      \"text\": \"The trap is designed to allow crabs to enter through a narrow slit, but not let them out.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says traps are designed to allow crabs in but not let them out, with a narrow slit entrance.\"\n    },\n    {\n      \"text\": \"The crabs crawl up the leads to get to the bait inside the trap.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states crabs crawl up the leads to get to their free meal inside the trap.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 702,
+      "completion_tokens": 195,
+      "total_tokens": 897,
+      "cost": 0.00023998,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00023998,
+        "upstream_inference_prompt_cost": 0.00016588,
+        "upstream_inference_completions_cost": 7.41e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 7.43507320000208
+}

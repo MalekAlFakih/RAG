@@ -1,0 +1,51 @@
+{
+  "attempt_id": "9bf7724a877144eca602491dff3575e6",
+  "started_utc": "2026-12-07T12:01:24.716072+00:00",
+  "raw_response": {
+    "id": "gen-1796644884-fopZKmFCR6ylqXUia8Ai",
+    "object": "chat.completion",
+    "created": 1796644884,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"To clean the dryer vent, start by locating the vent cover on the outside of the house and removing it.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 says locate the dryer vent cover on the outside and remove it.\"\n        },\n        {\n            \"text\": \"Then, remove the vent from the back of the dryer.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 says remove the vent from the back of the dryer.\"\n        },\n        {\n            \"text\": \"Use a dryer vent brush to clean the lint from the vent and the hole in the back of the dryer.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 says use dryer vent brush to remove lint from vent and hole in back.\"\n        },\n        {\n            \"text\": \"Reconnect the vent and move the dryer back against the wall.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 says reconnect vent and move dryer back against wall.\"\n        },\n        {\n            \"text\": \"Consider removing the bottom front panel of the dryer and cleaning the area around the lint filter for a more thorough cleaning.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 says remove bottom front panel and clean area around lint filter.\"\n        },\n        {\n            \"text\": \"Use a vacuum nozzle to clean the lint deposits.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 says a vac nozzle can be slipped in for cleaning lint deposits.\"\n        },\n        {\n            \"text\": \"Ensure your dryer runs efficiently.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 says it will help your dryer run efficiently.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 862,
+      "completion_tokens": 383,
+      "total_tokens": 1245,
+      "cost": 0.00035302,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035302,
+        "upstream_inference_prompt_cost": 0.00020748,
+        "upstream_inference_completions_cost": 0.00014554
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 33.12793919999967
+}

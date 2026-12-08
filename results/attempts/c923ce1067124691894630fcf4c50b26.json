@@ -1,0 +1,51 @@
+{
+  "attempt_id": "c923ce1067124691894630fcf4c50b26",
+  "started_utc": "2026-12-07T11:55:33.138155+00:00",
+  "raw_response": {
+    "id": "gen-1796644533-q80gkpPUyb0qvbyatxF8",
+    "object": "chat.completion",
+    "created": 1796644533,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer's claims about systems working together, the digestive system breaking down food, the circulatory system transporting nutrients and oxygen, and the nervous system coordinating activities are all supported by the evidence, which repeatedly states systems work together and lists their functions.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 456,
+      "completion_tokens": 64,
+      "total_tokens": 520,
+      "cost": 0.00013456,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00013456,
+        "upstream_inference_prompt_cost": 0.00011024,
+        "upstream_inference_completions_cost": 2.432e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 4.358336000004783
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f633da9a1d9f4d23b32b212f236a8409",
+  "started_utc": "2026-12-07T12:06:09.054794+00:00",
+  "raw_response": {
+    "id": "gen-1796645170-A2UA3xFgUFcBrzkM0jM8",
+    "object": "chat.completion",
+    "created": 1796645170,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims global egalitarianism 'emphasizes the importance of equality among individuals and groups worldwide' and 'requires that all individuals have equal access to resources and opportunities.' The evidence does not support this as a definition; passage 1 argues against it as a workable principle, and passage 2 only notes global inequality.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 716,
+      "completion_tokens": 81,
+      "total_tokens": 797,
+      "cost": 0.00020862,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020862,
+        "upstream_inference_prompt_cost": 0.00017784,
+        "upstream_inference_completions_cost": 3.078e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 7.744786199997179
+}

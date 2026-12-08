@@ -1,0 +1,51 @@
+{
+  "attempt_id": "5e885558bcc449d3ab0d6562e1184111",
+  "started_utc": "2026-12-07T11:50:15.314102+00:00",
+  "raw_response": {
+    "id": "gen-1796644215-6nexLeg1sVvI2UZbrhow",
+    "object": "chat.completion",
+    "created": 1796644215,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"You can see who liked your tweets by using tracking websites such as Favotter.net and Favstar.fm.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence mentions Favotter.net and Favstar.fm for tracking favorited tweets.\"\n    },\n    {\n      \"text\": \"These sites can give you an idea of who is favouriting your tweets.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states these sites help see who is favoriting your tweets.\"\n    },\n    {\n      \"text\": \"Alternatively, you can also set up notifications on Twitter itself.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence describes setting up notifications via Twitter account settings.\"\n    },\n    {\n      \"text\": \"By going to your account settings and clicking on the notifications link, you can arrange to be notified via email whenever someone likes one of your tweets.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence details steps to set up email notifications for favorites.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 705,
+      "completion_tokens": 231,
+      "total_tokens": 936,
+      "cost": 0.00025444,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025444,
+        "upstream_inference_prompt_cost": 0.00016666,
+        "upstream_inference_completions_cost": 8.778e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 10.218890799995279
+}

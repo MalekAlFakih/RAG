@@ -1,0 +1,51 @@
+{
+  "attempt_id": "ea12f7f56e8c48f8addbee46b5b336d2",
+  "started_utc": "2026-12-07T11:48:42.397556+00:00",
+  "raw_response": {
+    "id": "gen-1796644122-ui8uK1T2fYvR5dyiY7kI",
+    "object": "chat.completion",
+    "created": 1796644122,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"All factual assertions about potential and kinetic energy examples are directly supported or logically inferred from the supplied evidence passages.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 512,
+      "completion_tokens": 37,
+      "total_tokens": 549,
+      "cost": 0.00013886,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00013886,
+        "upstream_inference_prompt_cost": 0.0001248,
+        "upstream_inference_completions_cost": 1.406e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 7.511384299985366
+}

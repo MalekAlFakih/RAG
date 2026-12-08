@@ -1,0 +1,51 @@
+{
+  "attempt_id": "916d620ef02149b8b7e1a91d472b16dc",
+  "started_utc": "2026-12-07T12:01:06.274571+00:00",
+  "raw_response": {
+    "id": "gen-1796644866-qcIuF6nmjguvmF9Uh1ZF",
+    "object": "chat.completion",
+    "created": 1796644866,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Passage 2 suggests that it is not a big deal if Sperry shoes get wet\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Sure you can get your topsiders wet-its no big deal.'\"\n    },\n    {\n      \"text\": \"there might be a possibility of staining for light tan ones\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'If you've got the light tan ones, water might stain them'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 510,
+      "completion_tokens": 134,
+      "total_tokens": 644,
+      "cost": 0.00016688,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00016688,
+        "upstream_inference_prompt_cost": 0.00011596,
+        "upstream_inference_completions_cost": 5.092e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 11.81901609999477
+}

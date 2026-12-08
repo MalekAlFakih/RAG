@@ -1,0 +1,51 @@
+{
+  "attempt_id": "fb20174c121741df9c6e64f600b61504",
+  "started_utc": "2026-12-07T11:47:08.048048+00:00",
+  "raw_response": {
+    "id": "gen-1796644028-Bz6qO0P2aL4nNtOXPwaL",
+    "object": "chat.completion",
+    "created": 1796644028,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Having a bowel movement does not result in a significant loss of body weight or body fat.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states weight loss from bowel movements is minimal and not from body fat.\"\n    },\n    {\n      \"text\": \"The weight loss associated with having a bowel movement is minimal and temporary.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says you likely won't notice a difference unless scale is highly accurate.\"\n    },\n    {\n      \"text\": \"Weight loss from bowel movement is not a reliable indicator of weight loss or fat loss.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence ties healthy weight loss to calories, not bowel movements.\"\n    },\n    {\n      \"text\": \"Weight loss occurs through a calorie deficit, which forces the body to burn stored fat for energy.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states body fat loss comes from creating a calorie deficit.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 714,
+      "completion_tokens": 223,
+      "total_tokens": 937,
+      "cost": 0.00025374,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025374,
+        "upstream_inference_prompt_cost": 0.000169,
+        "upstream_inference_completions_cost": 8.474e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 8.706458500004373
+}

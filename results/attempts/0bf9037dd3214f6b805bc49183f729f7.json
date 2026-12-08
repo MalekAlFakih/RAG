@@ -1,0 +1,51 @@
+{
+  "attempt_id": "0bf9037dd3214f6b805bc49183f729f7",
+  "started_utc": "2026-12-07T12:05:37.744877+00:00",
+  "raw_response": {
+    "id": "gen-1796645140-aJ3dBwGITKdlGy4iUJOe",
+    "object": "chat.completion",
+    "created": 1796645140,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer includes steps like 'Make a casing in the side seams' and 'insert the boning' which are from passage 1 about heavy plastic boning, but the evidence does not link these to sewing a zipper gusset; passage 3's zipper gusset steps do not mention casing or boning.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1195,
+      "completion_tokens": 83,
+      "total_tokens": 1278,
+      "cost": 0.00033392,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00033392,
+        "upstream_inference_prompt_cost": 0.00030238,
+        "upstream_inference_completions_cost": 3.154e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 6.6000059999933
+}

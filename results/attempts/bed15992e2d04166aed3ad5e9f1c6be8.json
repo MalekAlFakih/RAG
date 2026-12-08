@@ -1,0 +1,51 @@
+{
+  "attempt_id": "bed15992e2d04166aed3ad5e9f1c6be8",
+  "started_utc": "2026-12-07T11:47:04.137329+00:00",
+  "raw_response": {
+    "id": "gen-1796644024-I9GHWGu5zHkaS8DcVhKG",
+    "object": "chat.completion",
+    "created": 1796644024,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer correctly distinguishes ad hominem as a broad attack on a person's attributes to undermine their argument, and poisoning the well as a specific preemptive ad hominem attack on integrity or intelligence, all supported by the evidence.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 529,
+      "completion_tokens": 61,
+      "total_tokens": 590,
+      "cost": 0.0001524,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001524,
+        "upstream_inference_prompt_cost": 0.00012922,
+        "upstream_inference_completions_cost": 2.318e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 4.885703599982662
+}

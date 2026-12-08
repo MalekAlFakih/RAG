@@ -1,0 +1,51 @@
+{
+  "attempt_id": "70985fe731e44e2d833f4d66e538959a",
+  "started_utc": "2026-12-07T11:48:43.516450+00:00",
+  "raw_response": {
+    "id": "gen-1796644123-kgnPOHe6KUTOhdnIn6Z9",
+    "object": "chat.completion",
+    "created": 1796644123,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"You need to first understand work laws related to overtime and age restrictions\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions overtime for >40 hours/week and restrictions for employees younger than 18.\"\n    },\n    {\n      \"text\": \"You may need to consult a lawyer for this\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 starts with 'Talk to a lawyer about work laws.'\"\n    },\n    {\n      \"text\": \"After that, make a list of all your employees and their duties\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says 'Make a list of all your employees and the duties they can perform.'\"\n    },\n    {\n      \"text\": \"You can use scheduling software, a word processing program, or a sheet of paper to create a chart of work days and hours for each day\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states you can use those tools and to 'Make a chart of the work days and the hours for each day.'\"\n    },\n    {\n      \"text\": \"Once the schedule is complete, it can be distributed to employees through printing physical copies or sending digital copies to employee email accounts\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'Print out copies for employees or send schedules to employee email accounts.'\"\n    },\n    {\n      \"text\": \"It's advisable to keep a master schedule in case changes need to be made\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 'Keep a master schedule for to make any changes.'\"\n    },\n    {\n      \"text\": \"Tools like Microsoft Excel can be used to create these schedules, especially as your business grows\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'Microsoft Excel allows you to create a work schedule... as your business grows.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 580,
+      "completion_tokens": 434,
+      "total_tokens": 1014,
+      "cost": 0.00029908,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00029908,
+        "upstream_inference_prompt_cost": 0.00013416,
+        "upstream_inference_completions_cost": 0.00016492
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 22.20762069997727
+}

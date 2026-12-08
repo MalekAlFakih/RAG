@@ -1,0 +1,51 @@
+{
+  "attempt_id": "4e659aeb14fc4119a51516f4d7fe851c",
+  "started_utc": "2026-12-07T12:02:36.051092+00:00",
+  "raw_response": {
+    "id": "gen-1796644956-JfsdGQm2mh6yGdWLH8nb",
+    "object": "chat.completion",
+    "created": 1796644956,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"The drawer at the bottom of an oven stove is called a \\\"warming drawer\\\"\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states it's called a \\\"warming drawer\\\" and passage 2 mentions it's meant to be a warming drawer on some models.\"\n        },\n        {\n            \"text\": \"The drawer is intended to keep hot food at a serving temperature\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 quotes the owner's manual: \\\"The warming drawer is designed to keep hot foods at serving temperature.\\\"\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 563,
+      "completion_tokens": 145,
+      "total_tokens": 708,
+      "cost": 0.00018484,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00018484,
+        "upstream_inference_prompt_cost": 0.00012974,
+        "upstream_inference_completions_cost": 5.51e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 9.098946299985982
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "66d0aa8743064a63a88668dcb7385527",
+  "started_utc": "2026-12-07T12:07:27.721164+00:00",
+  "raw_response": {
+    "id": "gen-1796645247-CmVKMNhmPjrvGslUY7x4",
+    "object": "chat.completion",
+    "created": 1796645247,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Automotive technicians can be paid through a combination of hourly wages and commissions.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states there are various combinations of hourly and commission pay rates.\"\n    },\n    {\n      \"text\": \"The specific amount of pay can vary depending on factors such as the type of work specialization and the company they work for.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says compensation depends on work specialization and varies by company.\"\n    },\n    {\n      \"text\": \"The location and state in which they work also play a role in determining their pay.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions pay depends on the state, and passage 2 gives geographic pay examples.\"\n    },\n    {\n      \"text\": \"Technicians in Alaska have the highest average pay.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states automotive technicians in Alaska have the highest average pay geographically.\"\n    },\n    {\n      \"text\": \"Those in aerospace products and parts manufacturing generally earn a higher wage.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says aerospace manufacturing is the highest-paying opportunity for these workers.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 701,
+      "completion_tokens": 284,
+      "total_tokens": 985,
+      "cost": 0.00027354,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027354,
+        "upstream_inference_prompt_cost": 0.00016562,
+        "upstream_inference_completions_cost": 0.00010792
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.836997899983544
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "0a8a6671152149a294fe09c713b9dde0",
+  "started_utc": "2026-12-07T12:07:17.267161+00:00",
+  "raw_response": {
+    "id": "gen-1796645237-x36J2xZjW6eAygMr80uc",
+    "object": "chat.completion",
+    "created": 1796645237,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"When an asset is discarded by the business but not sold, the scrap value of the asset can be reduced from the block in the previous year in which such asset is discarded.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states section 43(6) permits reducing scrap value from the block in the previous year of discard.\"\n    },\n    {\n      \"text\": \"This reduction is allowed under section 43(6) of the Income Tax Act.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 explicitly mentions section 43(6) permits the reduction.\"\n    },\n    {\n      \"text\": \"The assessee is entitled to claim depreciation on the residual value of such discarded asset (i.e., opening WDV of such asset less scrap value).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states the assessee is entitled to claim depreciation on the residual value.\"\n    },\n    {\n      \"text\": \"Depreciation can be claimed even though such discarded asset is not used for the purposes of business or profession in such year and subsequent years.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says depreciation is allowed even if the asset is not used in that year and subsequent years.\"\n    },\n    {\n      \"text\": \"The treatment is to reduce the block value of the asset by the scrap value in the previous year in which it is discarded.\",\n      \"supported\": true,\n      \"explanation\": \"This is a paraphrase of the reduction described in passage 1.\"\n    },\n    {\n      \"text\": \"The treatment is to claim depreciation on the residual value of the asset in the year of discard and subsequent years.\",\n      \"supported\": true,\n      \"explanation\": \"This is a paraphrase of the depreciation claim described in passage 3.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 886,
+      "completion_tokens": 408,
+      "total_tokens": 1294,
+      "cost": 0.00036876,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00036876,
+        "upstream_inference_prompt_cost": 0.00021372,
+        "upstream_inference_completions_cost": 0.00015504
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 16.48958350002067
+}

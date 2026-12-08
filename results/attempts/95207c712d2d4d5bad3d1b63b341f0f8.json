@@ -1,0 +1,51 @@
+{
+  "attempt_id": "95207c712d2d4d5bad3d1b63b341f0f8",
+  "started_utc": "2026-12-07T11:51:27.446167+00:00",
+  "raw_response": {
+    "id": "gen-1796644288-qT6yK5usnVp7T6p1Iipy",
+    "object": "chat.completion",
+    "created": 1796644288,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Essential amino acids cannot be synthesized by the human body and must be obtained through our diet.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states essential amino acids cannot be made by the body and must be obtained from diet.\"\n    },\n    {\n      \"text\": \"Non-essential amino acids can be synthesized by the body.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says nonessential amino acids can be made by the body.\"\n    },\n    {\n      \"text\": \"Non-essential amino acids can be synthesized from essential amino acids or from breaking down protein products.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says the body creates them from essential amino acids or by breaking down protein products.\"\n    },\n    {\n      \"text\": \"It is not necessary to obtain non-essential amino acids from our diet.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states they are not essential to obtain from your diet.\"\n    },\n    {\n      \"text\": \"The main difference is that essential amino acids must be obtained from food, while non-essential amino acids can be made by the body.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 directly states this difference.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 795,
+      "completion_tokens": 294,
+      "total_tokens": 1089,
+      "cost": 0.00030178,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030178,
+        "upstream_inference_prompt_cost": 0.00019006,
+        "upstream_inference_completions_cost": 0.00011172
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.327493800024968
+}

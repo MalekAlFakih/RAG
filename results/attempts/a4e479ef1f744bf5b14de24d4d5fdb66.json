@@ -1,0 +1,51 @@
+{
+  "attempt_id": "a4e479ef1f744bf5b14de24d4d5fdb66",
+  "started_utc": "2026-12-07T11:52:42.442173+00:00",
+  "raw_response": {
+    "id": "gen-1796644362-r7tzZumd3T23wtUDWyA4",
+    "object": "chat.completion",
+    "created": 1796644362,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims to remove a damp paper towel after a couple of days for brown sugar, but the evidence says to remove it after a couple of days, not to remove plastic/foil. It also incorrectly states to leave granulated sugar in the oven longer if it falls apart, while evidence says to turn oven off and leave it to dry.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 681,
+      "completion_tokens": 86,
+      "total_tokens": 767,
+      "cost": 0.00020142,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020142,
+        "upstream_inference_prompt_cost": 0.00016874,
+        "upstream_inference_completions_cost": 3.268e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.525242600007914
+}

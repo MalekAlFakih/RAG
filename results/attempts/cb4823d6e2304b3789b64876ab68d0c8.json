@@ -1,0 +1,51 @@
+{
+  "attempt_id": "cb4823d6e2304b3789b64876ab68d0c8",
+  "started_utc": "2026-12-07T12:01:58.312100+00:00",
+  "raw_response": {
+    "id": "gen-1796644918-WDIMC7kihHC5Uy95siPH",
+    "object": "chat.completion",
+    "created": 1796644918,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Make a zipper sandwich by placing a piece of lining fabric face up, then the zipper, and finally the outer fabric right side facing down.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Place 1 piece of lining fabric face up, then the zipper and then the outer fabric right side facing down.'\"\n    },\n    {\n      \"text\": \"Line up the three edges and sew across the top using a zipper foot.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'Line up the three edges. With a zipper foot sew across the top...'\"\n    },\n    {\n      \"text\": \"Repeat this process for the other side of the zipper.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 includes: 'Repeat this for the other side(edge) of the zipper.'\"\n    },\n    {\n      \"text\": \"Trace the pattern onto the remaining fabric and cut it.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 begins: 'Trace all pattern to the rest of the fabric and cut.'\"\n    },\n    {\n      \"text\": \"Make a few stitches near the top stop of the zipper.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Make a few stitches near the top stop of the zipper.'\"\n    },\n    {\n      \"text\": \"Pin the zipper gusset to the zipper with right sides facing each other.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Pin the zipper gusset to the zipper... with right side facing each other.'\"\n    },\n    {\n      \"text\": \"Sew a line near the seam line to secure its position.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 includes: 'sew a line near to the seam line to secure the position.'\"\n    },\n    {\n      \"text\": \"Place the zipper gusset lining on top of the main zipper gusset with right sides facing down.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Place the zipper gusset lining on top of them with right side facing down.'\"\n    },\n    {\n      \"text\": \"Stitch along the seam line.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Stitch on the seam line.'\"\n    },\n    {\n      \"text\": \"Flip the lining to the bottom of the main zipper gusset, and topstitch near the seam line.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 includes: 'Flip the lining to the bottom of main zipper gusset, top stitch near the seam line.'\"\n    },\n    {\n      \"text\": \"Repeat the process for the other side of the zipper gusset.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Repeat sewing another side of the zipper gusset.'\"\n    },\n    {\n      \"text\": \"The width of the zipper between the gusset should measure 1/2\\\".\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'The width of the zipper in between the gusset should measure 1/2\\\".'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1145,
+      "completion_tokens": 759,
+      "total_tokens": 1904,
+      "cost": 0.00056948,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00056948,
+        "upstream_inference_prompt_cost": 0.00028106,
+        "upstream_inference_completions_cost": 0.00028842
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 33.92600239999592
+}

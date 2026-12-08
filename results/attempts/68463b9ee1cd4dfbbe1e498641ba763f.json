@@ -1,0 +1,51 @@
+{
+  "attempt_id": "68463b9ee1cd4dfbbe1e498641ba763f",
+  "started_utc": "2026-12-07T12:07:16.794862+00:00",
+  "raw_response": {
+    "id": "gen-1796645236-BTsM2xZK0EPbiLT0rjl4",
+    "object": "chat.completion",
+    "created": 1796645236,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"There are websites specifically designed for finding people in France, such as http://www.peoplefinder.com/france/.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions a 'people search France' but does not specify the URL peoplefinder.com/france.\"\n    },\n    {\n      \"text\": \"You can use the English version of the French white pages, http://www.pagesjaunes.fr/, to search for someone in France.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence mentions http://www.pagesjaunes.fr/ as the French white pages.\"\n    },\n    {\n      \"text\": \"Enter the person's last name in the Nom field and any additional information you may know, such as their first name or address.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states to enter last name in Nom field and first name or address if known.\"\n    },\n    {\n      \"text\": \"You can post an ad on Craigslist Paris, http://paris.craigslist.org/, indicating that you are trying to find someone who you lost contact with.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence mentions posting a missed connection on Paris Craigslist at that URL.\"\n    },\n    {\n      \"text\": \"Provide as much detail as possible about the person you are looking for, including their last name and any other identifying information.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence advises providing details like last name and other information.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 952,
+      "completion_tokens": 339,
+      "total_tokens": 1291,
+      "cost": 0.00035138,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035138,
+        "upstream_inference_prompt_cost": 0.00022256,
+        "upstream_inference_completions_cost": 0.00012882
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.660819999990053
+}

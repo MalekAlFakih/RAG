@@ -1,0 +1,51 @@
+{
+  "attempt_id": "5321b4e1738f40e48a5177af6b40f456",
+  "started_utc": "2026-12-07T11:55:52.552424+00:00",
+  "raw_response": {
+    "id": "gen-1796644552-a6qhOXbFtDSvuMQKMYtd",
+    "object": "chat.completion",
+    "created": 1796644552,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To get rid of ticks from dogs, you should use a pair of tweezers to grasp the head of the tick where it attaches to the skin and pull gently and steadily.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states to use tweezers to grasp the tick's head and pull gently and steadily.\"\n    },\n    {\n      \"text\": \"It is important to check inside and behind the dog's ears and around their eyes, as these are common tick hiding places.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence lists inside/behind ears and around eyes as favorite tick hiding places.\"\n    },\n    {\n      \"text\": \"Regular use of tick control products, recommended by a veterinarian, can also help prevent ticks from attaching to your dog.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says regular use of tick control products prevents attachment, and a vet can advise on the best product.\"\n    },\n    {\n      \"text\": \"Ticks can transmit diseases to both dogs and humans.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states ticks that transmit diseases to dogs can also transmit many of the same diseases to people.\"\n    },\n    {\n      \"text\": \"Humans do not get these diseases from their dogs.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence explicitly says people do not get these diseases from their dogs.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 798,
+      "completion_tokens": 316,
+      "total_tokens": 1114,
+      "cost": 0.00031092,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00031092,
+        "upstream_inference_prompt_cost": 0.00019084,
+        "upstream_inference_completions_cost": 0.00012008
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.75220879999688
+}

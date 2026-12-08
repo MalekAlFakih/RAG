@@ -1,0 +1,51 @@
+{
+  "attempt_id": "826d52367e744e46a73946c282ddb86e",
+  "started_utc": "2026-12-07T11:47:04.846178+00:00",
+  "raw_response": {
+    "id": "gen-1796644024-NJuR3XCIDHuFkVSWXAIh",
+    "object": "chat.completion",
+    "created": 1796644024,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims Google offers free virtual phone numbers, but the evidence only says to visit a YouTube channel for instructions, not that Google provides them. Also, the first point misrepresents free DIDs as available without cost, while the evidence mentions flat yearly or monthly fees.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 867,
+      "completion_tokens": 71,
+      "total_tokens": 938,
+      "cost": 0.00024408,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00024408,
+        "upstream_inference_prompt_cost": 0.0002171,
+        "upstream_inference_completions_cost": 2.698e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 6.308659100002842
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "4cc4d17f29ba47b1a03c6815db26917d",
+  "started_utc": "2026-12-07T12:07:40.428678+00:00",
+  "raw_response": {
+    "id": "gen-1796645260-g8C60wB6wJGZGUMooldF",
+    "object": "chat.completion",
+    "created": 1796645260,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Both red blood cells (RBCs) and white blood cells (WBCs) are found in the blood\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states blood is made up of red cells and white cells; passage 2 says both are found in blood.\"\n    },\n    {\n      \"text\": \"Both red blood cells (RBCs) and white blood cells (WBCs) are part of the circulatory system\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says both are found in the circulatory system.\"\n    },\n    {\n      \"text\": \"They are both formed from pluripotent stem cells in the red bone marrow\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states RBCs and WBCs are formed from pluripotent stem cells in red bone marrow.\"\n    },\n    {\n      \"text\": \"They both contain cell membranes and cytoplasm\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says both have cell membrane and cytoplasm.\"\n    },\n    {\n      \"text\": \"RBCs are responsible for delivering oxygen from the lungs to the tissue in the body\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states red blood cells are responsible for oxygen delivery from lungs to tissue.\"\n    },\n    {\n      \"text\": \"WBCs are part of the immune system and help the body combat diseases, viruses, etc.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says white blood cells are part of the immune system; passage 2 says they help combat disease, viruses.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 699,
+      "completion_tokens": 371,
+      "total_tokens": 1070,
+      "cost": 0.00030608,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030608,
+        "upstream_inference_prompt_cost": 0.0001651,
+        "upstream_inference_completions_cost": 0.00014098
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.932031699980143
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "2d84b91d6e554246bfd674b943d82532",
+  "started_utc": "2026-12-07T11:53:53.356162+00:00",
+  "raw_response": {
+    "id": "gen-1796644433-P6EBaZnujWbKt1nuKTSe",
+    "object": "chat.completion",
+    "created": 1796644433,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Aerobic exercise, like running or cycling, is good for overall health and fitness.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states aerobic exercise is good for you.\"\n    },\n    {\n      \"text\": \"Cycling is an alternative to walking for those with joint problems or mobility issues.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says cycling may be ideal for individuals with arthritic or orthopedic problems.\"\n    },\n    {\n      \"text\": \"Indoor cycling provides a low-impact workout compared to treadmills and rowing machines.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states the indoor bike provides the lowest impact workout compared to treadmill and rowing machine.\"\n    },\n    {\n      \"text\": \"It's difficult to say definitively which is better between cycling and aerobic exercise.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence shows both have benefits; no passage ranks one as definitively better.\"\n    },\n    {\n      \"text\": \"Both forms of exercise have advantages and can be suitable for different individuals.\",\n      \"supported\": true,\n      \"explanation\": \"Passages describe benefits of both, supporting suitability based on individual needs.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 607,
+      "completion_tokens": 283,
+      "total_tokens": 890,
+      "cost": 0.00024872,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00024872,
+        "upstream_inference_prompt_cost": 0.00014118,
+        "upstream_inference_completions_cost": 0.00010754
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 12.916510700015351
+}

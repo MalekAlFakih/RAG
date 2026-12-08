@@ -1,0 +1,51 @@
+{
+  "attempt_id": "d20e3aa9ecdd4c449aa369142e4406b1",
+  "started_utc": "2026-12-07T12:07:15.146072+00:00",
+  "raw_response": {
+    "id": "gen-1796645235-3nbwhXDHf8T965lUmtsp",
+    "object": "chat.completion",
+    "created": 1796645235,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To find someone in France, you can use a website for people search in France.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions a website for people search in France.\"\n    },\n    {\n      \"text\": \"Sending an email or letter to the Town Hall in the person's city of birth can also be helpful, especially if you have lost relatives or friends.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states you can send an email or letter to the town Hall in their city of birth if you have lost relatives.\"\n    },\n    {\n      \"text\": \"Try to find out the person's middle name, it could make the search easier.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says trying to find out the person's middle name is often very helpful and makes things easier.\"\n    },\n    {\n      \"text\": \"You can also use the French white pages, available in English at www.pagesjaunes.fr.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 and 3 mention the French white pages at www.pagesjaunes.fr, available in English.\"\n    },\n    {\n      \"text\": \"Enter the person's last name in the 'Nom' field and first name in the 'Prenom' field.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 instructs to enter last name in Nom and first name in Prenom.\"\n    },\n    {\n      \"text\": \"Enter address information if known.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to enter address information if known in the Ou section.\"\n    },\n    {\n      \"text\": \"Then click 'Trouver' to search.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 instructs to click Trouver to search.\"\n    },\n    {\n      \"text\": \"For searching in Paris and its suburbs, instead of typing Paris in the City field, write IDF (or Ile de France) in the Dept district or region field.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 gives this hint for searching in Paris and its suburbs.\"\n    },\n    {\n      \"text\": \"Posting a missed connection on Paris Craigslist might also be helpful.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 suggests posting an MC (missed connection) on Paris Craigslist.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 888,
+      "completion_tokens": 548,
+      "total_tokens": 1436,
+      "cost": 0.00042248,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00042248,
+        "upstream_inference_prompt_cost": 0.00021424,
+        "upstream_inference_completions_cost": 0.00020824
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.290541800000938
+}

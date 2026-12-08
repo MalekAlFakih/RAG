@@ -1,0 +1,51 @@
+{
+  "attempt_id": "efda49d6f1c74976bfe3207c2fdad35c",
+  "started_utc": "2026-12-07T11:47:06.897184+00:00",
+  "raw_response": {
+    "id": "gen-1796644026-fa7yv5DlOvCpEsofwcly",
+    "object": "chat.completion",
+    "created": 1796644026,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"An UPDescription is a barcode symbology used for tracking trade items in stores, consisting of 12 numeric digits that are uniquely assigned to each trade item.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence describes UPC, not 'UPDescription'.\"\n    },\n    {\n      \"text\": \"An UPDescription is a process involving receiving a specimen bottle from a member, ensuring it contains a minimum of 30 milliliters of urine, initialing the label in the member's presence, and verifying the information on the label and DD Form 2624.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence describes UPC duties, not 'UPDescription'.\"\n    },\n    {\n      \"text\": \"An UPDescription is a barcode partner that provides GS1 Originated UPC and EAN codes, as well as a toll-free number and positive customer reviews.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence describes a barcode partner, not 'UPDescription'.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 733,
+      "completion_tokens": 229,
+      "total_tokens": 962,
+      "cost": 0.00026096,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00026096,
+        "upstream_inference_prompt_cost": 0.00017394,
+        "upstream_inference_completions_cost": 8.702e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 15.399914300011005
+}

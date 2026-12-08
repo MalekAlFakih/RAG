@@ -1,0 +1,51 @@
+{
+  "attempt_id": "1f33d2219b0c41e1ab1c34a8460856d9",
+  "started_utc": "2026-12-07T11:56:56.386533+00:00",
+  "raw_response": {
+    "id": "gen-1796644616-Se9PdLLh72DtSTgsp2gi",
+    "object": "chat.completion",
+    "created": 1796644616,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Foods that contain gluten include grains and their derivatives such as wheat, wheatberries, durum, rye, barley, triticale, and malt in various forms (including malted barley flour, malted milk or milkshakes, malt extract, malt syrup, malt flavoring, malt vinegar) and brewer’s yeast.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence lists wheat, wheatberries, durum, rye, barley, triticale, malt forms, and brewer's yeast.\"\n    },\n    {\n      \"text\": \"Common foods that contain gluten are pastas (like raviolis, dumplings, couscous, and gnocchi).\",\n      \"supported\": true,\n      \"explanation\": \"Evidence lists pastas including raviolis, dumplings, couscous, and gnocchi.\"\n    },\n    {\n      \"text\": \"Common foods that contain gluten are noodles (like ramen, udon, soba, chow mein, and egg noodles).\",\n      \"supported\": true,\n      \"explanation\": \"Evidence lists noodles including ramen, udon, soba, chow mein, and egg noodles.\"\n    },\n    {\n      \"text\": \"Common foods that contain gluten are breads and pastries (like croissants, pita, naan, bagels, flatbreads, cornbread, potato bread, muffins, donuts, and rolls).\",\n      \"supported\": true,\n      \"explanation\": \"Evidence lists breads and pastries including croissants, pita, naan, bagels, flatbreads, cornbread, potato bread, muffins, donuts, and rolls.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 686,
+      "completion_tokens": 375,
+      "total_tokens": 1061,
+      "cost": 0.00030422,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030422,
+        "upstream_inference_prompt_cost": 0.00016172,
+        "upstream_inference_completions_cost": 0.0001425
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 12.916318599978695
+}

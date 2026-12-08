@@ -1,0 +1,51 @@
+{
+  "attempt_id": "0e48187a0b34493d98ca94528841a298",
+  "started_utc": "2026-12-07T11:57:28.570720+00:00",
+  "raw_response": {
+    "id": "gen-1796644648-On64XhhvQJx8OjimmI35",
+    "object": "chat.completion",
+    "created": 1796644648,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"A rock is defined as the hard material of the earth's crust that is normally exposed on the surface or underlying the soil.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 states: 'A rock is the hard material of the earth’s crust. It is normally exposed on the surface of the earth or sometimes underlying the soil.'\"\n        },\n        {\n            \"text\": \"A stone is described as a smaller piece or pebble that can be carried in the hand.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 states: 'stone is just a small piece or pebble that can be carried in the hand.'\"\n        },\n        {\n            \"text\": \"Rocks are made of smaller stones and stones are made from rocks.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 states: 'Rocks are made of smaller stones and stones are made from rocks.'\"\n        },\n        {\n            \"text\": \"Stones can be pelted easily, while rocks cannot.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 states: 'The stones can be pelted easily but one cannot do so with rocks.'\"\n        },\n        {\n            \"text\": \"The main difference between a rock and a stone is their size, with rocks being larger and stones being smaller and easier to handle.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 contrasts rock as 'large' and difficult to carry with stone as 'small' and carryable.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 815,
+      "completion_tokens": 351,
+      "total_tokens": 1166,
+      "cost": 0.00032864,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00032864,
+        "upstream_inference_prompt_cost": 0.00019526,
+        "upstream_inference_completions_cost": 0.00013338
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.71392820001347
+}

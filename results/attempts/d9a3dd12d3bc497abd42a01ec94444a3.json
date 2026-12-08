@@ -1,0 +1,51 @@
+{
+  "attempt_id": "d9a3dd12d3bc497abd42a01ec94444a3",
+  "started_utc": "2026-12-07T11:47:31.462121+00:00",
+  "raw_response": {
+    "id": "gen-1796644051-AVKNOFcLaFr3nPDefS2o",
+    "object": "chat.completion",
+    "created": 1796644051,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Annual rainfall is 34 inches.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'gets 34 inches of rain per year.'\"\n    },\n    {\n      \"text\": \"Number of days with any measurable precipitation is 56.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'The number of days with any measurable precipitation is 56.'\"\n    },\n    {\n      \"text\": \"Average number of sunny days per year is 256.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'there are 256 sunny days per year.'\"\n    },\n    {\n      \"text\": \"Highest monthly average temperature is 69°F (in July).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'The July high is around 69 degrees.'\"\n    },\n    {\n      \"text\": \"Lowest monthly average temperature is 43°F (in January).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'The January low is 43.'\"\n    },\n    {\n      \"text\": \"Comfort index score is 84 out of 100.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Sperling's comfort index for Sausalito is a 84 out of 100.'\"\n    },\n    {\n      \"text\": \"The average weather in Sausalito is characterized by mild temperatures, moderate rainfall, and many sunny days throughout the year.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence provides specific numbers, but does not establish characterizations like 'mild,' 'moderate,' or 'many.'\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 790,
+      "completion_tokens": 396,
+      "total_tokens": 1186,
+      "cost": 0.00033092,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00033092,
+        "upstream_inference_prompt_cost": 0.00018044,
+        "upstream_inference_completions_cost": 0.00015048
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.852531699987594
+}

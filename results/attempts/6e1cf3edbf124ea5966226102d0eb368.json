@@ -1,0 +1,51 @@
+{
+  "attempt_id": "6e1cf3edbf124ea5966226102d0eb368",
+  "started_utc": "2026-12-07T11:46:44.111512+00:00",
+  "raw_response": {
+    "id": "gen-1796644004-pcca9U3gHlMeKRXNPsSQ",
+    "object": "chat.completion",
+    "created": 1796644004,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"A transistor is a miniature electronic component made of semiconductor material with at least three terminals for connection to an external circuit.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 calls it a miniature electronic component; passage 3 says it is a semiconductor device with at least three terminals.\"\n    },\n    {\n      \"text\": \"It can function as an amplifier or a switch.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and passage 2 both state it can function as an amplifier or a switch.\"\n    },\n    {\n      \"text\": \"As an amplifier, it takes a small electric current at one end (input current) and produces a larger electric current (output current) at the other end.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says it takes a tiny input current and produces a much bigger output current.\"\n    },\n    {\n      \"text\": \"As a switch, it uses a small amount of electricity to control a gate on a larger supply of electricity.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 describes using a small amount of electricity to control a gate on a much larger supply.\"\n    },\n    {\n      \"text\": \"The transistor works when the electrons and the holes start moving across the two junctions between the n-type and p-type silicon.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states it works when electrons and holes move across junctions between n-type and p-type silicon.\"\n    },\n    {\n      \"text\": \"The current passes from the emitter to the collector through the base.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says the current passes from the emitter to the collector through the base.\"\n    },\n    {\n      \"text\": \"The amount of collector current is approximately β (common-emitter current gain) times the base current.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states collector current is approximately β times the base current.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 752,
+      "completion_tokens": 449,
+      "total_tokens": 1201,
+      "cost": 0.0003495,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003495,
+        "upstream_inference_prompt_cost": 0.00017888,
+        "upstream_inference_completions_cost": 0.00017062
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 23.92420750000747
+}

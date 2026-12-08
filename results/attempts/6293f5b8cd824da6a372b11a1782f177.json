@@ -1,0 +1,51 @@
+{
+  "attempt_id": "6293f5b8cd824da6a372b11a1782f177",
+  "started_utc": "2026-12-07T12:02:38.996905+00:00",
+  "raw_response": {
+    "id": "gen-1796644959-nRWHB4EB7vqLhXD1I7O4",
+    "object": "chat.completion",
+    "created": 1796644959,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer correctly summarizes the evidence: essential amino acids cannot be produced by the body and must be obtained from the diet, while nonessential amino acids can be produced by the body from other amino acids or by breaking down protein products, as stated in all three passages.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 812,
+      "completion_tokens": 69,
+      "total_tokens": 881,
+      "cost": 0.00022902,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00022902,
+        "upstream_inference_prompt_cost": 0.0002028,
+        "upstream_inference_completions_cost": 2.622e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 4.704953300009947
+}

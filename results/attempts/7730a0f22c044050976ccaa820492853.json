@@ -1,0 +1,51 @@
+{
+  "attempt_id": "7730a0f22c044050976ccaa820492853",
+  "started_utc": "2026-12-07T11:54:30.065510+00:00",
+  "raw_response": {
+    "id": "gen-1796644470-c8b0jW8oIQjjmg9B2esO",
+    "object": "chat.completion",
+    "created": 1796644470,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Cupping massage eliminates toxins.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Eliminates toxins: A cupping massage is an effective way to get rid of toxins from the body.'\"\n    },\n    {\n      \"text\": \"Cupping massage improves circulation.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Improved circulation: Increased blood circulation can also be brought about by cupping.'\"\n    },\n    {\n      \"text\": \"Cupping massage provides pain relief.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Pain relief: A cupping massage helps reduce inflammation of tissues. This can help... control pain.'\"\n    },\n    {\n      \"text\": \"Cupping massage decreases anxiety and depression.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Mental benefits: A cupping massage also has therapeutic benefits like decreasing anxiety and depression.'\"\n    },\n    {\n      \"text\": \"Cupping massage can have similar health benefits to acupuncture.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'cupping therapy has many health benefits similar to acupuncture.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 530,
+      "completion_tokens": 285,
+      "total_tokens": 815,
+      "cost": 0.00022946,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00022946,
+        "upstream_inference_prompt_cost": 0.00012116,
+        "upstream_inference_completions_cost": 0.0001083
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 11.559689900022931
+}

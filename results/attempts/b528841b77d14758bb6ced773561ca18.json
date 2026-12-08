@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b528841b77d14758bb6ced773561ca18",
+  "started_utc": "2026-12-07T11:51:16.746274+00:00",
+  "raw_response": {
+    "id": "gen-1796644276-T13DNSFTITzdDdALOjel",
+    "object": "chat.completion",
+    "created": 1796644276,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"One option to find someone in France is to visit the Pages Jaunes website (https://www.pagesjaunes.fr/pb.cgi?lang=en) and use the last name of the person you are searching for as the search term in the Nom field.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 and 3 mention using the Pages Jaunes website and entering the last name in the Nom field.\"\n    },\n    {\n      \"text\": \"You can also include any additional information such as the first name, address, or phone number if available.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states you can enter a first name in Prenom and address information in the Ou section.\"\n    },\n    {\n      \"text\": \"If the person has not been seen for over 10 or 20 years, it may be helpful to try contacting the town hall in their city of birth, particularly if they were born there.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 suggests contacting the town hall in their city of birth if not seen for over ten or twenty years.\"\n    },\n    {\n      \"text\": \"Another option is to post an MC (missed connection) on Craigslist.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions posting an MC on Paris Craigslist.\"\n    },\n    {\n      \"text\": \"Another option is to attempt to locate the person through the French white pages.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 and 3 refer to the French white pages (Pages Jaunes/Pages Blanches).\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 856,
+      "completion_tokens": 374,
+      "total_tokens": 1230,
+      "cost": 0.00034804,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00034804,
+        "upstream_inference_prompt_cost": 0.00020592,
+        "upstream_inference_completions_cost": 0.00014212
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 22.380389300000388
+}

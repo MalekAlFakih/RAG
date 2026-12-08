@@ -1,0 +1,51 @@
+{
+  "attempt_id": "6640b29653624842afc76cf72019b326",
+  "started_utc": "2026-12-07T11:58:00.439821+00:00",
+  "raw_response": {
+    "id": "gen-1796644680-YJRGW91DLWnwycB5Yx6H",
+    "object": "chat.completion",
+    "created": 1796644680,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Preheat an outdoor grill for medium heat.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Preheat an outdoor grill for medium heat'.\"\n    },\n    {\n      \"text\": \"Lightly oil the grate.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 includes: 'and lightly oil the grate'.\"\n    },\n    {\n      \"text\": \"Mix together seasoned salt, black pepper, garlic powder, onion powder, paprika, Worcestershire sauce, and smoke flavoring until well combined.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'mix together the seasoned salt, black pepper, garlic powder, onion powder, paprika, Worcestershire sauce, and smoke flavoring until thoroughly combined'.\"\n    },\n    {\n      \"text\": \"Rinse pork chops and sprinkle them with the spice mixture on both sides.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Rinse pork chops, and sprinkle the wet chops on both sides with the spice mixture'.\"\n    },\n    {\n      \"text\": \"Massage the spice rub into the meat and let it stand for 10 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'With your hands, massage the spice rub into the meat; allow to stand for 10 minutes'.\"\n    },\n    {\n      \"text\": \"Grill the chops over indirect heat for about 12 minutes per side, or until they are no longer pink inside.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Grill the chops over indirect heat until no longer pink inside, about 12 minutes per side'.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 615,
+      "completion_tokens": 394,
+      "total_tokens": 1009,
+      "cost": 0.00029298,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00029298,
+        "upstream_inference_prompt_cost": 0.00014326,
+        "upstream_inference_completions_cost": 0.00014972
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 10.261246200010646
+}

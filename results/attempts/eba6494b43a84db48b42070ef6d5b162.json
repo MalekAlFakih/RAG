@@ -1,0 +1,51 @@
+{
+  "attempt_id": "eba6494b43a84db48b42070ef6d5b162",
+  "started_utc": "2026-12-07T12:05:48.501928+00:00",
+  "raw_response": {
+    "id": "gen-1796645148-3k26cavvajP9OIWqhw6c",
+    "object": "chat.completion",
+    "created": 1796645148,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"All steps in the answer are directly supported by the evidence: boiling water, oiling pod, cracking egg, floating pod upright, covering, cooking 4-6 minutes, removing with slotted spoon/tongs, flipping and pressing to release.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 757,
+      "completion_tokens": 65,
+      "total_tokens": 822,
+      "cost": 0.0002132,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002132,
+        "upstream_inference_prompt_cost": 0.0001885,
+        "upstream_inference_completions_cost": 2.47e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.546098999999231
+}

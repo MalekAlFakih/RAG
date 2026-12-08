@@ -1,0 +1,51 @@
+{
+  "attempt_id": "cd8c3b8a062347ff8de2eb261aa6ad3d",
+  "started_utc": "2026-12-07T11:54:28.830635+00:00",
+  "raw_response": {
+    "id": "gen-1796644468-LV7QvEbcNPs8mfU0ogCi",
+    "object": "chat.completion",
+    "created": 1796644468,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"Step 4 adds onion, green pepper, and tomato slices, which is supported only by passage 1. However, step 6 incorrectly states to turn off the oven before adding cheese; passage 3 says to turn it off after baking, then add cheese.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 611,
+      "completion_tokens": 69,
+      "total_tokens": 680,
+      "cost": 0.00017676,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017676,
+        "upstream_inference_prompt_cost": 0.00015054,
+        "upstream_inference_completions_cost": 2.622e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 3.3449563000176568
+}

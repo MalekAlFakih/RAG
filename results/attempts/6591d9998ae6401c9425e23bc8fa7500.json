@@ -1,0 +1,51 @@
+{
+  "attempt_id": "6591d9998ae6401c9425e23bc8fa7500",
+  "started_utc": "2026-12-07T11:57:57.356473+00:00",
+  "raw_response": {
+    "id": "gen-1796644677-158rvblrLvW8fXvoiOX1",
+    "object": "chat.completion",
+    "created": 1796644677,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"A transistor is a semiconductor device that can function as an amplifier or a switch.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and passage 2 state it functions as an amplifier or switch.\"\n    },\n    {\n      \"text\": \"It works by using a small amount of electricity to control a gate on a larger supply of electricity.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 describes using a small amount to control a gate.\"\n    },\n    {\n      \"text\": \"When functioning as an amplifier, it takes in a small input current and produces a much larger output current.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says it takes a tiny input and produces a much bigger output.\"\n    },\n    {\n      \"text\": \"As a switch, it can prevent or allow current flow between its terminals.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions it works as a switch, and passage 1 implies control like a valve.\"\n    },\n    {\n      \"text\": \"The movement of electrons and holes across the junctions between different types of silicon within the transistor enables its operation.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states electrons and holes moving across junctions make it work.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 701,
+      "completion_tokens": 299,
+      "total_tokens": 1000,
+      "cost": 0.00027924,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027924,
+        "upstream_inference_prompt_cost": 0.00016562,
+        "upstream_inference_completions_cost": 0.00011362
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 8.278642599994782
+}

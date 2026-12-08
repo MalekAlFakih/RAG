@@ -1,0 +1,51 @@
+{
+  "attempt_id": "8fbb39b79e4b46a6bde7f73bfe694c0c",
+  "started_utc": "2026-12-07T12:06:57.943384+00:00",
+  "raw_response": {
+    "id": "gen-1796645217-q0H1eO6p0oejg7J2BO0p",
+    "object": "chat.completion",
+    "created": 1796645217,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"Use Print Manager or Printers folder to remove the printer or printer port.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states to use Print Manager or Printers folder to remove a printer or printer port.\"\n        },\n        {\n            \"text\": \"Close Print Manager or the Printers folder.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 says to close Print Manager or the Printers folder.\"\n        },\n        {\n            \"text\": \"Stop and restart the Spooler Service.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 instructs to stop and restart the Spooler Service.\"\n        },\n        {\n            \"text\": \"Go to Control Panel > Hardware and Sound > Printers.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 describes steps to click Control Panel, Hardware and Sound, then Printers.\"\n        },\n        {\n            \"text\": \"Right-click the printer you want to remove and select Delete.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 says to right-click the printer and click Delete.\"\n        },\n        {\n            \"text\": \"If you cannot delete the printer, right-click it again, select Run as administrator, and then select Delete.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 states if you can't delete, right-click again, click Run as administrator, then Delete.\"\n        },\n        {\n            \"text\": \"If the printer is connected to the computer via USB cable, disconnect it from the printer.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 says if printer connects via USB, disconnect the cable from the printer.\"\n        },\n        {\n            \"text\": \"Turn off the printer and turn it back on again.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 instructs to turn the printer off and on again.\"\n        },\n        {\n            \"text\": \"Ensure that it is in a ready state.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 says to make sure the printer is in a ready state.\"\n        },\n        {\n            \"text\": \"Remove the printer from the devices list and any associated Windows print drivers.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 states to remove the printer from the devices list and uninstall any Windows print drivers.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 632,
+      "completion_tokens": 536,
+      "total_tokens": 1168,
+      "cost": 0.00035136,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035136,
+        "upstream_inference_prompt_cost": 0.00014768,
+        "upstream_inference_completions_cost": 0.00020368
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 19.00286739997682
+}

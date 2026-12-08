@@ -1,0 +1,51 @@
+{
+  "attempt_id": "ef4c64a9eb1e474c8002d99ef86c30e1",
+  "started_utc": "2026-12-07T11:46:48.007977+00:00",
+  "raw_response": {
+    "id": "gen-1796644008-PdRL3GSSUyloigII4vJX",
+    "object": "chat.completion",
+    "created": 1796644008,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To remove the door panel on a 2006 Chevy, you will need to remove the two screws located inside the door pull cup.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 3 mention removing two screws inside the door pull cup for a Chevy HHR.\"\n    },\n    {\n      \"text\": \"To remove the door panel on a 2006 Chevy, you will need to remove the screw in the middle of the inside door handle.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 3 mention removing one screw in the middle of the inside door handle.\"\n    },\n    {\n      \"text\": \"To remove the door panel on a 2006 Chevy, you will need to remove the pin that holds the panel in place on the outer edge of the door.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 3 mention removing a pin on the outer edge of the door.\"\n    },\n    {\n      \"text\": \"To remove the door panel on a 2006 Chevy, you will need to use a door panel removal tool to pry the door panel off the rear door.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 3 mention using a door panel removal tool to pry off the panel.\"\n    },\n    {\n      \"text\": \"To remove the door panel on a 2006 Chevy, you will need to remove any wiring connections.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions removing any wiring connections.\"\n    },\n    {\n      \"text\": \"To remove the door panel on a 2006 Chevy, you will need to gently pull the panel away from the frame.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions gently pulling the panel away from the frame.\"\n    },\n    {\n      \"text\": \"After removing the screws and clips, you will be able to remove the door panel.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions removing screws and clips and then the panel comes off.\"\n    },\n    {\n      \"text\": \"It is recommended to watch an instructional video to see the process and locate the parts mentioned.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions an instructional video showing the process and part locations.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 868,
+      "completion_tokens": 529,
+      "total_tokens": 1397,
+      "cost": 0.00040174,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00040174,
+        "upstream_inference_prompt_cost": 0.00020072,
+        "upstream_inference_completions_cost": 0.00020102
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.17926889998489
+}

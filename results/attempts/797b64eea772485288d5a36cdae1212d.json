@@ -1,0 +1,51 @@
+{
+  "attempt_id": "797b64eea772485288d5a36cdae1212d",
+  "started_utc": "2026-12-07T11:55:04.668237+00:00",
+  "raw_response": {
+    "id": "gen-1796644504-LhcTjKytGQtlbXj8A9c5",
+    "object": "chat.completion",
+    "created": 1796644504,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The factors that cause oily skin include hereditary factors.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states oily skin is hereditary.\"\n    },\n    {\n      \"text\": \"The factors that cause oily skin include hormonal shifts.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says oily skin can be due to hormonal shifts.\"\n    },\n    {\n      \"text\": \"The factors that cause oily skin include certain skin types.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 describes oily skin as a skin type.\"\n    },\n    {\n      \"text\": \"If a person's parents have oily skin, they are likely to have it as well.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says if your mom or dad has oily skin, chances are you will too.\"\n    },\n    {\n      \"text\": \"Hormonal changes in the body can also cause the skin to become oily.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 links oily skin to hormonal shifts.\"\n    },\n    {\n      \"text\": \"Certain skin types, such as combination skin, can produce oily areas, particularly in the T-zone which includes the nose, forehead, and chin.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says combination skin can be oily in the T-zone (nose, forehead, chin).\"\n    },\n    {\n      \"text\": \"Contrary to popular belief, diet has limited effect on the oiliness of the skin.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 state diet has limited effect on oiliness.\"\n    },\n    {\n      \"text\": \"Hygiene has limited effect on the oiliness of the skin.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence only mentions hygiene in questioning its role, not stating limited effect.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 800,
+      "completion_tokens": 432,
+      "total_tokens": 1232,
+      "cost": 0.00035552,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035552,
+        "upstream_inference_prompt_cost": 0.00019136,
+        "upstream_inference_completions_cost": 0.00016416
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 20.317503600002965
+}

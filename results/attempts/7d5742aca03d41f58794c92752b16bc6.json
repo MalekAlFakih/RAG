@@ -1,0 +1,51 @@
+{
+  "attempt_id": "7d5742aca03d41f58794c92752b16bc6",
+  "started_utc": "2026-12-07T12:01:48.979640+00:00",
+  "raw_response": {
+    "id": "gen-1796644909-NNytdaMqCUYsWmAMWQXB",
+    "object": "chat.completion",
+    "created": 1796644909,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The various systems in the human body work together to ensure its normal functioning.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states systems work together to keep the body functioning normally.\"\n    },\n    {\n      \"text\": \"The urinary system works with all other systems to clean the blood by removing waste products from the skeletal, muscular, digestive, respiratory, circulatory, and nervous systems.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says the urinary system works with all other systems, cleans blood, and removes waste from those listed systems.\"\n    },\n    {\n      \"text\": \"The urinary system includes organs like the kidneys and lower intestines.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states the urinary system includes the kidneys and lower intestines.\"\n    },\n    {\n      \"text\": \"The respiratory system collaborates with all other systems to provide oxygen to all body parts and remove carbon dioxide from the muscular, digestive, skeletal, circulatory, urinary, and nervous systems.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says the respiratory system works with all other systems, provides oxygen, and removes carbon dioxide from those listed systems.\"\n    },\n    {\n      \"text\": \"The respiratory system comprises the nose, larynx, trachea, and lungs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states the respiratory system includes the nose, larynx, trachea, and lungs.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 551,
+      "completion_tokens": 335,
+      "total_tokens": 886,
+      "cost": 0.00025392,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025392,
+        "upstream_inference_prompt_cost": 0.00012662,
+        "upstream_inference_completions_cost": 0.0001273
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 19.188167599990265
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "7fc0905cb0564b7d8a78794a20c9706a",
+  "started_utc": "2026-12-07T12:00:03.904978+00:00",
+  "raw_response": {
+    "id": "gen-1796644803-06rMYGbF904aQwlS8N8e",
+    "object": "chat.completion",
+    "created": 1796644803,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"The word \\\"Gemini\\\" is derived from the Latin language.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states: \\\"The word 'Gemini' is a Latin word for twins.\\\"\"\n        },\n        {\n            \"text\": \"The word \\\"Gemini\\\" refers to the constellation of twins.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 says: \\\"The word 'Gemini' is a Latin word for twins and it is one of the constellations that actually look like its name would suggest.\\\"\"\n        },\n        {\n            \"text\": \"The first recorded mention of the Gemini constellation was by Aristotle in his work \\\"Meteorologica,\\\" over 300 years before Christ.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states: \\\"The first known reference of the Gemini constellation was in Aristotle’s Meteorologica, over 300 years BC.\\\"\"\n        },\n        {\n            \"text\": \"In the context of astrology, Gemini is a mutable sign.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 states: \\\"Gemini is a mutable sign that is preceding the summer.\\\"\"\n        },\n        {\n            \"text\": \"In the context of astrology, Gemini comes after Taurus.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 states: \\\"In the zodiac, it follows Taurus.\\\"\"\n        },\n        {\n            \"text\": \"In the context of astrology, Gemini marks the beginning of summer.\",\n            \"supported\": false,\n            \"explanation\": \"Passage 2 says Gemini is \\\"preceding the summer,\\\" not marking its beginning.\"\n        },\n        {\n            \"text\": \"The mythological story behind the Gemini zodiac sign involves the twin brothers Castor and Pollux of Greek mythology.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 states: \\\"the twins represented in Gemini mythology are Castor and Pollux of Greek mythology.\\\"\"\n        },\n        {\n            \"text\": \"The word \\\"Gemini\\\" has its roots in Latin.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states: \\\"The word 'Gemini' is a Latin word for twins.\\\"\"\n        },\n        {\n            \"text\": \"The word \\\"Gemini\\\" refers to a constellation that represents twins.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 says it is a Latin word for twins and a constellation that looks like its name.\"\n        },\n        {\n            \"text\": \"The word \\\"Gemini\\\" has a rich history dating back to ancient times.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 mentions a reference from over 300 years BC, indicating ancient history.\"\n        }\n    ],\n    \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 713,
+      "completion_tokens": 613,
+      "total_tokens": 1326,
+      "cost": 0.00040168,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00040168,
+        "upstream_inference_prompt_cost": 0.00016874,
+        "upstream_inference_completions_cost": 0.00023294
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 25.073969899996882
+}

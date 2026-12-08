@@ -1,0 +1,51 @@
+{
+  "attempt_id": "2418ff180ab34ff791ad7bf6ca03472f",
+  "started_utc": "2026-12-07T12:00:11.053261+00:00",
+  "raw_response": {
+    "id": "gen-1796644811-kisAw7iu1nvEsGZHd0SC",
+    "object": "chat.completion",
+    "created": 1796644811,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"E-ZPass charges work by deducting tolls from a pre-established balance on your account.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states they deduct tolls from a balance established on your account.\"\n    },\n    {\n      \"text\": \"This balance is initially charged to your credit card.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says they charge a certain amount from your credit card to establish a balance.\"\n    },\n    {\n      \"text\": \"The balance can be $100 for the EZ-Tag.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states it's $100 for the EZ-Tag.\"\n    },\n    {\n      \"text\": \"The balance can be $25 for the TX-Tag.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states it's $25 for the TX-Tag.\"\n    },\n    {\n      \"text\": \"As your vehicle enters the toll lane, the toll tag on your vehicle's windshield is read by an antenna.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence describes the toll tag being read by antennae as vehicle enters toll lane.\"\n    },\n    {\n      \"text\": \"Your E-ZPass account is charged the appropriate amount.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says your E-ZPass account is charged the proper amount.\"\n    },\n    {\n      \"text\": \"If the balance on your account goes below a certain value, such as $10 for the TX-Tag, your credit card is charged again to increase the balance.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states they charge your credit card again when balance goes below $10 for TX-Tag.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 631,
+      "completion_tokens": 387,
+      "total_tokens": 1018,
+      "cost": 0.00029448,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00029448,
+        "upstream_inference_prompt_cost": 0.00014742,
+        "upstream_inference_completions_cost": 0.00014706
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 23.537651200022083
+}

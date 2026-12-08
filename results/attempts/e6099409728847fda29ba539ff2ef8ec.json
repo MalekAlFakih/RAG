@@ -1,0 +1,51 @@
+{
+  "attempt_id": "e6099409728847fda29ba539ff2ef8ec",
+  "started_utc": "2026-12-07T11:57:46.298195+00:00",
+  "raw_response": {
+    "id": "gen-1796644666-1s4sgF2Dp52BuqVLv8RG",
+    "object": "chat.completion",
+    "created": 1796644666,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Ad hominem fallacy occurs when an attack is made on a person's character, motive, or other attribute directly related to their argument, rather than attacking the argument itself.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 defines ad hominem as attacking the person's attributes instead of the argument.\"\n    },\n    {\n      \"text\": \"Ad hominem fallacy can happen at any point during a debate or discussion.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not specify timing; it only describes the nature of the attack.\"\n    },\n    {\n      \"text\": \"Poisoning the well fallacy involves making an ad hominem attack before the merits of a case can be considered.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states it is an ad hominem attack that occurs before considering the case's merits.\"\n    },\n    {\n      \"text\": \"Poisoning the well fallacy is an attempt to discredit a person's argument by attacking their personal integrity or intelligence before the discussion has even begun.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 describes it as an ad hominem attack before considering the case, implying pre-discussion.\"\n    },\n    {\n      \"text\": \"Ad hominem fallacy happens after the argument has been presented.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not state it occurs only after argument presentation; timing is not specified.\"\n    },\n    {\n      \"text\": \"Poisoning the well fallacy happens before the argument is even presented.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 indicates it occurs before considering the case's merits, aligning with pre-presentation.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 638,
+      "completion_tokens": 384,
+      "total_tokens": 1022,
+      "cost": 0.00028684,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00028684,
+        "upstream_inference_prompt_cost": 0.00014092,
+        "upstream_inference_completions_cost": 0.00014592
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 23.859460500010755
+}

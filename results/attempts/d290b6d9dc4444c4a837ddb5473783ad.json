@@ -1,0 +1,51 @@
+{
+  "attempt_id": "d290b6d9dc4444c4a837ddb5473783ad",
+  "started_utc": "2026-12-07T11:54:29.074816+00:00",
+  "raw_response": {
+    "id": "gen-1796644469-gkyHTXFCxMvZPljRUha9",
+    "object": "chat.completion",
+    "created": 1796644469,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Connect your iPhone to your computer using a USB cable.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1, 2, and 3 all mention connecting iPhone to computer via USB.\"\n    },\n    {\n      \"text\": \"Open iTunes and turn on the \\\"Manually manage music\\\" setting.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states to turn on \\\"Manually manage music\\\" in iTunes.\"\n    },\n    {\n      \"text\": \"Transfer the audiobook from OverDrive for Windows to your computer.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions transferring audiobook from OverDrive for Windows to computer.\"\n    },\n    {\n      \"text\": \"Connect your iPhone to the computer and wait for iTunes to sync the audiobook.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says connect iPhone and wait for iTunes to sync.\"\n    },\n    {\n      \"text\": \"Download the audiobook from iTunes and select it in iTunes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says download audiobook from iTunes and select it.\"\n    },\n    {\n      \"text\": \"Connect your iPhone to the computer using a USB cable.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions connecting iPhone via USB cable.\"\n    },\n    {\n      \"text\": \"Click \\\"Sync Audiobooks\\\" and choose the audiobook you want to transfer or select \\\"All Audiobooks\\\" to transfer all of them.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions clicking \\\"Sync Audiobooks\\\" and choosing audiobooks.\"\n    },\n    {\n      \"text\": \"Click \\\"Apply\\\" or \\\"Import\\\" to complete the transfer process.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions clicking \\\"Apply\\\" or \\\"Import\\\" to finish.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1199,
+      "completion_tokens": 432,
+      "total_tokens": 1631,
+      "cost": 0.00045926,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00045926,
+        "upstream_inference_prompt_cost": 0.0002951,
+        "upstream_inference_completions_cost": 0.00016416
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 16.61778790000244
+}

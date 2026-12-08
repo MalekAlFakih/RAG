@@ -1,0 +1,51 @@
+{
+  "attempt_id": "4d86c14de6dc464792cd03d72c6be22e",
+  "started_utc": "2026-12-07T12:00:15.197761+00:00",
+  "raw_response": {
+    "id": "gen-1796644815-0KhANedbxvJSEn2gv0vS",
+    "object": "chat.completion",
+    "created": 1796644815,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Passage 1 provides information on how to perform the Ball Juggle skill move on FIFA 16 for Xbox One.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Ball Juggle (while standing) — LT (hold) + RB (tap).'\"\n    },\n    {\n      \"text\": \"Passage 1 does not provide information on other skill moves.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 only lists Ball Juggle; no other moves are mentioned.\"\n    },\n    {\n      \"text\": \"Unable to answer based on given passages.\",\n      \"supported\": true,\n      \"explanation\": \"The answer contains no factual assertion beyond summarizing evidence.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 547,
+      "completion_tokens": 177,
+      "total_tokens": 724,
+      "cost": 0.00019284,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00019284,
+        "upstream_inference_prompt_cost": 0.00012558,
+        "upstream_inference_completions_cost": 6.726e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.24275370000396
+}

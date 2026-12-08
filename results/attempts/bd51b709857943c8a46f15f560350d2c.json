@@ -1,0 +1,51 @@
+{
+  "attempt_id": "bd51b709857943c8a46f15f560350d2c",
+  "started_utc": "2026-12-07T11:54:31.136689+00:00",
+  "raw_response": {
+    "id": "gen-1796644471-hsj5PeSUOPrdMdlWIn0n",
+    "object": "chat.completion",
+    "created": 1796644471,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"Drinking clove tea soothes the senses and relieves stress.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states clove tea 'soothes the senses and relieves stress.'\"\n        },\n        {\n            \"text\": \"Drinking clove tea provides relief from muscle, joint, or ligament pain.\",\n            \"supported\": false,\n            \"explanation\": \"Evidence mentions clove tea compresses for pain, not drinking it.\"\n        },\n        {\n            \"text\": \"Drinking clove tea helps with abdominal pain and digestion.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 says drinking clove tea soothes abdominal pain and aids digestion.\"\n        },\n        {\n            \"text\": \"Drinking clove tea stimulates blood flow, saliva production, and gastric secretions.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 states cloves stimulate these to aid digestion.\"\n        },\n        {\n            \"text\": \"There are no side effects of drinking clove tea mentioned in the given passages.\",\n            \"supported\": true,\n            \"explanation\": \"No side effects are listed in the provided evidence.\"\n        },\n        {\n            \"text\": \"Excessive consumption of clove tea may cause stomach irritation, nausea, and diarrhea.\",\n            \"supported\": false,\n            \"explanation\": \"This information is not present in the supplied evidence.\"\n        },\n        {\n            \"text\": \"Applying clove tea compresses to broken skin can cause irritation and discomfort.\",\n            \"supported\": false,\n            \"explanation\": \"Evidence says apply to unbroken skin, but doesn't state it causes irritation.\"\n        },\n        {\n            \"text\": \"It is recommended to consult with a healthcare professional before using clove tea as a remedy for any health issues.\",\n            \"supported\": false,\n            \"explanation\": \"This recommendation is not found in the provided passages.\"\n        }\n    ],\n    \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 608,
+      "completion_tokens": 421,
+      "total_tokens": 1029,
+      "cost": 0.00030142,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030142,
+        "upstream_inference_prompt_cost": 0.00014144,
+        "upstream_inference_completions_cost": 0.00015998
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 15.763535500009311
+}

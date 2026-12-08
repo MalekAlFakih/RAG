@@ -1,0 +1,51 @@
+{
+  "attempt_id": "69a4c4ae4c134ca2941f8ef27e691bc4",
+  "started_utc": "2026-12-07T11:52:21.984661+00:00",
+  "raw_response": {
+    "id": "gen-1796644342-RV0DI8DRtVLl7wbjTEMW",
+    "object": "chat.completion",
+    "created": 1796644342,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Elements are made up of a single type of atom.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Elements are composed of only one type of atom.'\"\n    },\n    {\n      \"text\": \"Compounds are made up of two or more different elements.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Compounds are substances composed of two or more different elements.'\"\n    },\n    {\n      \"text\": \"Mixtures consist of two or more substances that are not chemically bonded.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'A mixture is a physical combination... where the parts... are not chemically bonded.'\"\n    },\n    {\n      \"text\": \"Elements are the purest form of a chemical substance.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Elements are the purest form of a chemical substance.'\"\n    },\n    {\n      \"text\": \"Compounds can have a variable composition.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence says mixtures have variable composition; compounds are pure substances.\"\n    },\n    {\n      \"text\": \"Mixtures do not have a fixed composition.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'A mixture has a variable composition.'\"\n    },\n    {\n      \"text\": \"Elements can be separated easily by physical means.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence discusses separating mixtures easily, not elements themselves.\"\n    },\n    {\n      \"text\": \"Separating compounds requires more complex methods like chemical reactions.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not describe how to separate compounds.\"\n    },\n    {\n      \"text\": \"It is easy to physically separate the components of a mixture.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 state mixtures are easy to separate by physical means.\"\n    },\n    {\n      \"text\": \"Elements are held together by covalent bonds.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not specify the bonding type for elements.\"\n    },\n    {\n      \"text\": \"Compounds can have various types of bonds (covalent, ionic, metallic, etc.).\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not discuss the types of bonds in compounds.\"\n    },\n    {\n      \"text\": \"Mixtures do not have any bonds between their components.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states mixture parts are 'not chemically bonded.'\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 785,
+      "completion_tokens": 583,
+      "total_tokens": 1368,
+      "cost": 0.000409,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000409,
+        "upstream_inference_prompt_cost": 0.00018746,
+        "upstream_inference_completions_cost": 0.00022154
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 22.400725399988005
+}

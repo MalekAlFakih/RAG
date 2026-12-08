@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b6086841e05349c1906783db64de803e",
+  "started_utc": "2026-12-07T12:02:17.781100+00:00",
+  "raw_response": {
+    "id": "gen-1796644937-niL944TqMzxCjeVdDWj4",
+    "object": "chat.completion",
+    "created": 1796644937,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The recommended method for attaching multiple picture frames together involves using identical or matching frames.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to use identical frames or matching ones (same wood molding).\"\n    },\n    {\n      \"text\": \"Mark the hinge placement on the connecting sides.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 3 both instruct to mark hinge placement on connecting sides.\"\n    },\n    {\n      \"text\": \"Attach small hinges to join the frames together.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 3 say to attach two small hinges to the connecting sides.\"\n    },\n    {\n      \"text\": \"It's important to test different arrangements of the group of pictures on the floor before attaching the frames together.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 advises testing layouts by laying pictures on the floor first.\"\n    },\n    {\n      \"text\": \"Ensure that the frames are securely attached to the backer board before hanging them on the wall.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to screw the frame to the backer board, repeating for each frame.\"\n    },\n    {\n      \"text\": \"For joining three together, choose either three of the same or one which is larger to be the middle frame.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states this for joining three frames.\"\n    },\n    {\n      \"text\": \"The hinge placement must be the same distance from the bottom edges of each frame to ensure stability when the grouped pictures are placed on a table.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 3 specify this for secure table standing.\"\n    },\n    {\n      \"text\": \"Attach a hanging wire to the back of the frames and hang them on the wall.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions attaching a hanging wire and hanging it up.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1010,
+      "completion_tokens": 455,
+      "total_tokens": 1465,
+      "cost": 0.00041886,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00041886,
+        "upstream_inference_prompt_cost": 0.00024596,
+        "upstream_inference_completions_cost": 0.0001729
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 28.76130209999974
+}

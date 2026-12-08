@@ -1,0 +1,51 @@
+{
+  "attempt_id": "29b430f7b6ac4a1e81a47f68160ad3af",
+  "started_utc": "2026-12-07T11:46:50.135773+00:00",
+  "raw_response": {
+    "id": "gen-1796644010-R5NZl7agcEUbH2NJmO15",
+    "object": "chat.completion",
+    "created": 1796644010,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer's steps for drawing in GeoGebra (e.g., drawing circles, labeling variables, using specific tools) are not mentioned in the evidence. The evidence only provides example dimensions and conceptual descriptions, not software-specific instructions.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 791,
+      "completion_tokens": 62,
+      "total_tokens": 853,
+      "cost": 0.0002209,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002209,
+        "upstream_inference_prompt_cost": 0.00019734,
+        "upstream_inference_completions_cost": 2.356e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 10.266376200015657
+}

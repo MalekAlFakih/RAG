@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b4595b98963a4c0485c9fd33db48b62a",
+  "started_utc": "2026-12-07T11:57:36.384352+00:00",
+  "raw_response": {
+    "id": "gen-1796644656-MiA2wjSkCsQbn1YE8G5w",
+    "object": "chat.completion",
+    "created": 1796644656,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Leasing is a process by which a firm can obtain the use of a certain fixed assets for which it must pay a series of contractual, periodic, tax deductible payments.\",\n      \"supported\": true,\n      \"explanation\": \"Directly stated in passage 1 and passage 2.\"\n    },\n    {\n      \"text\": \"The lessee is the receiver of the services or the assets under the lease contract.\",\n      \"supported\": true,\n      \"explanation\": \"Stated in passage 1 and passage 2.\"\n    },\n    {\n      \"text\": \"The lessor is the owner of the assets.\",\n      \"supported\": true,\n      \"explanation\": \"Stated in passage 1 and passage 2.\"\n    },\n    {\n      \"text\": \"Leasing allows businesses to access fixed assets without the need for a large upfront investment.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions payments, but not absence of large upfront investment.\"\n    },\n    {\n      \"text\": \"Passage 3 expands on the details of the lease agreement, stating that it is a contract between two parties - the lessor and the lessee.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'a lease agreement is a contract between two parties, the lessor and the lessee.'\"\n    },\n    {\n      \"text\": \"The lessor is the legal owner of the asset.\",\n      \"supported\": true,\n      \"explanation\": \"Stated in passage 3.\"\n    },\n    {\n      \"text\": \"The lessee obtains the right to use the asset in exchange for regular rental payments.\",\n      \"supported\": true,\n      \"explanation\": \"Stated in passage 3.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 725,
+      "completion_tokens": 387,
+      "total_tokens": 1112,
+      "cost": 0.00031892,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00031892,
+        "upstream_inference_prompt_cost": 0.00017186,
+        "upstream_inference_completions_cost": 0.00014706
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 16.94336450000992
+}

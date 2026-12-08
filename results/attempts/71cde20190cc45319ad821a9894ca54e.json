@@ -1,0 +1,51 @@
+{
+  "attempt_id": "71cde20190cc45319ad821a9894ca54e",
+  "started_utc": "2026-12-07T11:57:13.329967+00:00",
+  "raw_response": {
+    "id": "gen-1796644633-AJxGZCTWGOXc7ErZggT1",
+    "object": "chat.completion",
+    "created": 1796644633,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"DNA is a nucleic acid responsible for storing genetic information.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states DNA is a nucleic acid containing genetic instructions for long-term storage.\"\n        },\n        {\n            \"text\": \"DNA is made up of molecules called nucleotides.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 explicitly says DNA is made up of molecules called nucleotides.\"\n        },\n        {\n            \"text\": \"Each nucleotide contains a phosphate group, a sugar group, and one of four types of nitrogen bases (adenine, thymine, guanine, or cytosine).\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 states each nucleotide contains a phosphate group, a sugar group, and a nitrogen base, listing A, T, G, C.\"\n        },\n        {\n            \"text\": \"The order of these bases forms the genetic code.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 says the order of nitrogen bases determines DNA's instructions or genetic code.\"\n        },\n        {\n            \"text\": \"The genetic code instructs cells to make proteins.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 indicates the order of bases forms genes that tell cells how to make proteins.\"\n        },\n        {\n            \"text\": \"DNA is a double helix structure.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 states DNA is a double helix formed by base pairs attached to a sugar-phosphate backbone.\"\n        },\n        {\n            \"text\": \"DNA has a sugar-phosphate backbone.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 describes DNA as a double helix with a sugar-phosphate backbone.\"\n        },\n        {\n            \"text\": \"DNA can replicate itself.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 notes an important property of DNA is that it can replicate or make copies of itself.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 748,
+      "completion_tokens": 436,
+      "total_tokens": 1184,
+      "cost": 0.00034352,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00034352,
+        "upstream_inference_prompt_cost": 0.00017784,
+        "upstream_inference_completions_cost": 0.00016568
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 18.528764299990144
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "d45db0bbcb4c4b19b8324ed58125b35a",
+  "started_utc": "2026-12-07T12:00:18.704271+00:00",
+  "raw_response": {
+    "id": "gen-1796644818-P7lP9VZ7HM4XjlJzWmJA",
+    "object": "chat.completion",
+    "created": 1796644818,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"Hiking promotes mental health by exposing individuals to nature and allowing them to disconnect from their daily routines.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states hiking promotes mental health and is varied outdoor recreation.\"\n        },\n        {\n            \"text\": \"Hiking increases vitamin D levels by exposing individuals to sunlight.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 says being exposed to sunshine increases vitamin D levels.\"\n        },\n        {\n            \"text\": \"Hiking improves cardiovascular health and can reduce the risk of heart disease.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 states hiking is cardiovascular activity, reducing chances of heart disease.\"\n        },\n        {\n            \"text\": \"Hiking improves overall fitness.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 says hiking increases overall fitness.\"\n        },\n        {\n            \"text\": \"Hiking combats stress and anxiety by having a positive impact on reducing symptoms.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 says research shows hiking positively impacts combating stress and anxiety symptoms.\"\n        },\n        {\n            \"text\": \"The passages do not provide information on building muscle strength and endurance.\",\n            \"supported\": true,\n            \"explanation\": \"No evidence in passages mentions building muscle strength or endurance.\"\n        },\n        {\n            \"text\": \"The passages do not provide information on improving balance and coordination.\",\n            \"supported\": true,\n            \"explanation\": \"No evidence in passages mentions improving balance or coordination.\"\n        },\n        {\n            \"text\": \"The passages do not provide information on enhancing cognitive function.\",\n            \"supported\": true,\n            \"explanation\": \"No evidence in passages mentions enhancing cognitive function.\"\n        },\n        {\n            \"text\": \"The passages do not provide information on reducing the risk of chronic diseases such as obesity and diabetes.\",\n            \"supported\": true,\n            \"explanation\": \"No evidence in passages mentions reducing risk of obesity or diabetes.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 728,
+      "completion_tokens": 442,
+      "total_tokens": 1170,
+      "cost": 0.0003406,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003406,
+        "upstream_inference_prompt_cost": 0.00017264,
+        "upstream_inference_completions_cost": 0.00016796
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 35.57409889998962
+}

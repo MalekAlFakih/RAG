@@ -1,0 +1,51 @@
+{
+  "attempt_id": "6b7e76fabdba4d1293de7e3405a85b34",
+  "started_utc": "2026-12-07T11:59:40.659156+00:00",
+  "raw_response": {
+    "id": "gen-1796644780-k8XNsmi9nk42oQqFzEob",
+    "object": "chat.completion",
+    "created": 1796644780,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Succinate (Toprol) is a long-acting form of metoprolol.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states succinate is the long-acting form of metoprolol.\"\n    },\n    {\n      \"text\": \"Tartrate (Lopressor) is a shorter-acting form of metoprolol.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states tartrate is the shorter-acting form.\"\n    },\n    {\n      \"text\": \"Succinate stays in the bloodstream for 24 hours.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 and 3 both state succinate stays in the bloodstream for 24 hours.\"\n    },\n    {\n      \"text\": \"Tartrate does not stay in the bloodstream as long and needs to be taken at regular intervals.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states tartrate does not stay as long and needs regular intervals.\"\n    },\n    {\n      \"text\": \"Succinate has a greater dehydrating effect, leading to constipation and dry mouth.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states succinate has greater dehydrating effect causing constipation and dry mouth.\"\n    },\n    {\n      \"text\": \"Tartrate may cause diarrhea.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states tartrate may cause diarrhea.\"\n    },\n    {\n      \"text\": \"Tartrate may cause sleep issues like insomnia or unusual dreams.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states tartrate may cause sleep issues such as insomnia or unusual dreams.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 864,
+      "completion_tokens": 385,
+      "total_tokens": 1249,
+      "cost": 0.00034598,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00034598,
+        "upstream_inference_prompt_cost": 0.00019968,
+        "upstream_inference_completions_cost": 0.0001463
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 31.62221890001092
+}

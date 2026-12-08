@@ -1,0 +1,51 @@
+{
+  "attempt_id": "7593cac93e3c49b5a9e75e3e56c90e4b",
+  "started_utc": "2026-12-07T12:00:26.641504+00:00",
+  "raw_response": {
+    "id": "gen-1796644826-s6wsMF2fzuFw4ktkTGNe",
+    "object": "chat.completion",
+    "created": 1796644826,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Allow the roast to stand at room temperature for at least 1 hour.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Allow roast to stand at room temperature for at least 1 hour.'\"\n    },\n    {\n      \"text\": \"Preheat the oven to 375°F (or 450°F according to Passage 2).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says 375°F; Passage 2 says 450°F.\"\n    },\n    {\n      \"text\": \"Rub the roast with House Seasoning (or season with salt and fresh ground black pepper according to Passage 2).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions House Seasoning; Passage 2 mentions salt and pepper.\"\n    },\n    {\n      \"text\": \"Place the roast on a rack in a pan with the rib side down and the fatty side up.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'place roast on a rack in the pan with the rib side down and the fatty side up.'\"\n    },\n    {\n      \"text\": \"Roast for 1 hour (or until desired level of doneness is reached).\",\n      \"supported\": false,\n      \"explanation\": \"Passage 1 says 'Roast for 1 hour.' The 'until desired doneness' part is not in evidence.\"\n    },\n    {\n      \"text\": \"Turn off the oven (or reduce heat to 350°F and continue to roast for an additional 15-20 minutes per pound for medium-rare, or 20-25 minutes per pound for medium).\",\n      \"supported\": false,\n      \"explanation\": \"Passage 1 says 'Turn off oven.' The reduction to 350°F and per-pound times are not in evidence.\"\n    },\n    {\n      \"text\": \"Let the roast rest for 10-15 minutes before slicing and serving.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence mentions resting for 10-15 minutes.\"\n    },\n    {\n      \"text\": \"It's recommended to use a meat thermometer to ensure the roast reaches a safe internal temperature of at least 145°F for medium-rare, 160°F for medium, and 170°F for well-done.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence mentions meat thermometer or these temperature guidelines.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 985,
+      "completion_tokens": 547,
+      "total_tokens": 1532,
+      "cost": 0.000439,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000439,
+        "upstream_inference_prompt_cost": 0.00023114,
+        "upstream_inference_completions_cost": 0.00020786
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.831176499981666
+}

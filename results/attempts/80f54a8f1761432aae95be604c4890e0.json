@@ -1,0 +1,51 @@
+{
+  "attempt_id": "80f54a8f1761432aae95be604c4890e0",
+  "started_utc": "2026-12-07T11:49:56.436091+00:00",
+  "raw_response": {
+    "id": "gen-1796644196-TT0QLhP7nYLR8m8Ck2Ql",
+    "object": "chat.completion",
+    "created": 1796644196,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The meaning of the name Teresa is Reap; from Therasia (Greek).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Greek Meaning: ... the meaning of the name Teresa is: Reap; from Therasia.'\"\n    },\n    {\n      \"text\": \"The meaning of the name Teresa is Reaper; from Therasia (American).\",\n      \"supported\": false,\n      \"explanation\": \"Passage 1 gives American meaning as 'Reap; from Therasia', not 'Reaper'. Passage 2 gives 'Reaper' for Theresa, not Teresa.\"\n    },\n    {\n      \"text\": \"The meaning of the name Teresa is Harvester (Italian).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Italian Meaning: ... the meaning of the name Teresa is: Harvester.'\"\n    },\n    {\n      \"text\": \"The meaning of the name Teresa is Name of two popular saints 'Teresa of Avila' and 'Therese of Lisieux' (Spanish).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Spanish Meaning: ... the meaning of the name Teresa is: Name of two popular saints 'Teresa of Avila' and 'Therese of Lisieux'.'\"\n    },\n    {\n      \"text\": \"The name Teresa is a Greek baby name.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Greek Meaning: The name Teresa is a Greek baby name.'\"\n    },\n    {\n      \"text\": \"The name Teresa is an American baby name.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'American Meaning: The name Teresa is an American baby name.'\"\n    },\n    {\n      \"text\": \"The name Teresa is an Italian baby name.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Italian Meaning: The name Teresa is an Italian baby name.'\"\n    },\n    {\n      \"text\": \"The name Teresa is a Spanish baby name.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Spanish Meaning: The name Teresa is a Spanish baby name.'\"\n    },\n    {\n      \"text\": \"The meaning of the name Teresa can vary depending on the culture and language.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence lists different meanings for Greek, American, Italian, and Spanish contexts.\"\n    },\n    {\n      \"text\": \"The meaning of the name Teresa generally means \\\"reaper\\\" or \\\"harvester\\\".\",\n      \"supported\": false,\n      \"explanation\": \"Evidence gives 'Reap' (not 'reaper') for Greek/American, 'Harvester' for Italian. 'Reaper' is not directly stated for Teresa.\"\n    },\n    {\n      \"text\": \"The name Teresa is associated with the names of two popular saints.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states Spanish meaning is 'Name of two popular saints 'Teresa of Avila' and 'Therese of Lisieux'.'\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 853,
+      "completion_tokens": 698,
+      "total_tokens": 1551,
+      "cost": 0.00047038,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00047038,
+        "upstream_inference_prompt_cost": 0.00020514,
+        "upstream_inference_completions_cost": 0.00026524
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 28.315614999999525
+}

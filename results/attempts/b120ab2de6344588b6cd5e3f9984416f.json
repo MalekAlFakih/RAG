@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b120ab2de6344588b6cd5e3f9984416f",
+  "started_utc": "2026-12-07T11:54:29.348738+00:00",
+  "raw_response": {
+    "id": "gen-1796644469-VB8bxzkUBWU6hyd9rNn2",
+    "object": "chat.completion",
+    "created": 1796644469,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Run the dryer on a regular setting for 20 minutes to soften the plastic, then scrape it off with a wooden or plastic spatula or paint scraper.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Run the dryer on a regular setting for 20 minutes to soften the plastic. Scrape the plastic off with a wooden or plastic spatula or paint scraper.'\"\n    },\n    {\n      \"text\": \"Heat the plastic with a hair dryer or heat gun to make it easier to peel off.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'You can try heating the plastic with a hair dryer or heat gun. Once it is heated, you may be able to peel off the plastic.'\"\n    },\n    {\n      \"text\": \"Once heated, use a cloth to peel off the plastic.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 2 says to peel off the plastic after heating, but does not specify using a cloth; it says 'you may be able to peel off the plastic.'\"\n    },\n    {\n      \"text\": \"Soak a cloth in an acetone-based nail polish remover and use it to scrub the remaining plastic off of the element after leaving it on the element for 5 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Soak a cloth in an acetone-based nail polish remover and leave it on the element for 5 minutes. Use this cloth to scrub the remaining plastic off of the element.'\"\n    },\n    {\n      \"text\": \"Then, wipe the coils with a clean, damp cloth and remove any remaining residue with a cloth dipped in a solution of warm water and dish soap.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'then wipe the coils with a clean, damp cloth. Remove any remaining nail polish remover residue with a cloth that has been dipped in a solution of warm water and dish soap, then rinse the coils with water.'\"\n    },\n    {\n      \"text\": \"The passages do not provide specific instructions on how to remove plastic from the drum of a clothes dryer.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 1 and 2 refer to the dryer's interior and drum, and Passage 3 refers to coils/element, so they do provide some instructions for removing plastic from dryer parts.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 994,
+      "completion_tokens": 537,
+      "total_tokens": 1531,
+      "cost": 0.00043754,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00043754,
+        "upstream_inference_prompt_cost": 0.00023348,
+        "upstream_inference_completions_cost": 0.00020406
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 18.704511399992043
+}

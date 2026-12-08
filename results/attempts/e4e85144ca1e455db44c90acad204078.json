@@ -1,0 +1,51 @@
+{
+  "attempt_id": "e4e85144ca1e455db44c90acad204078",
+  "started_utc": "2026-12-07T12:01:13.702108+00:00",
+  "raw_response": {
+    "id": "gen-1796644873-OJLcMNJHrsuBCsoTEm2C",
+    "object": "chat.completion",
+    "created": 1796644873,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The weather in Wellesley for Tuesday, August 23rd is expected to be sunny.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'The Wellesley forecast for Aug 23 is 82 degrees and Sunny.'\"\n    },\n    {\n      \"text\": \"The weather in Wellesley for Tuesday, August 23rd is expected to have a high of 82 degrees.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'The Wellesley forecast for Aug 23 is 82 degrees and Sunny.'\"\n    },\n    {\n      \"text\": \"The weather in Wellesley for Tuesday, August 23rd is expected to have a 39% chance of rain.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'There is 39 percentage chance of rain' for Aug 23.\"\n    },\n    {\n      \"text\": \"The wind speed for Tuesday, August 23rd is expected to be 10 mph.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states '10 mph winds' for Aug 23.\"\n    },\n    {\n      \"text\": \"The wind for Tuesday, August 23rd is expected to be from the north-northwest.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states winds are 'from the North-Northwest' for Aug 23.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 556,
+      "completion_tokens": 324,
+      "total_tokens": 880,
+      "cost": 0.00025104,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025104,
+        "upstream_inference_prompt_cost": 0.00012792,
+        "upstream_inference_completions_cost": 0.00012312
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 20.441764799994417
+}

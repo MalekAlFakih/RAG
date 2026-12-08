@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f431cb051db04f28becbeaa9de303bc5",
+  "started_utc": "2026-12-07T12:08:02.871038+00:00",
+  "raw_response": {
+    "id": "gen-1796645282-N5mNvjQuAK3EDctLGo3d",
+    "object": "chat.completion",
+    "created": 1796645282,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Before you go to Germany, check out helpful Germany travel tips such as visa requirements, when and where to go in Germany, what to see in Germany, and how to get around in Germany.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 both mention checking travel tips covering visa, destinations, sights, and transportation.\"\n    },\n    {\n      \"text\": \"Understand the local customs and traditions of Germany to make the most of your trip.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states knowing German culture makes the trip more enjoyable and rewarding.\"\n    },\n    {\n      \"text\": \"Use budget travel tips to find affordable flights and hotels or hostels in Germany.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions budget travel tips for bargain flights and cheap hotels/hostels.\"\n    },\n    {\n      \"text\": \"Decide on the places you want to visit and create an itinerary that suits your interests and budget.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence supports creating an itinerary based on interests and budget.\"\n    },\n    {\n      \"text\": \"If you're planning to bring your pet along, research pet-friendly hotels and train rides in Germany.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions pet-friendly hotels and rules for pets on German trains.\"\n    },\n    {\n      \"text\": \"Make sure to pack appropriate clothing and gear for the season and activities you plan to do in Germany.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence mentions packing clothing or gear for seasons or activities.\"\n    },\n    {\n      \"text\": \"Be aware of local laws and regulations, and take necessary precautions to stay safe during your trip.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence mentions local laws, regulations, or safety precautions.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 858,
+      "completion_tokens": 422,
+      "total_tokens": 1280,
+      "cost": 0.00035848,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035848,
+        "upstream_inference_prompt_cost": 0.00019812,
+        "upstream_inference_completions_cost": 0.00016036
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 20.774394500011113
+}

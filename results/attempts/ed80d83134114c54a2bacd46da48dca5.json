@@ -1,0 +1,51 @@
+{
+  "attempt_id": "ed80d83134114c54a2bacd46da48dca5",
+  "started_utc": "2026-12-07T11:47:48.783452+00:00",
+  "raw_response": {
+    "id": "gen-1796644068-wbSUMOOiSsx2lCkIn3sj",
+    "object": "chat.completion",
+    "created": 1796644068,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Place brown sugar in an airtight container with a damp paper towel or napkin on top.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to place brown sugar in a plastic container with a damp paper towel on top of plastic/foil.\"\n    },\n    {\n      \"text\": \"Cover tightly and let it sit for a couple of days.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to cover tightly and remove damp paper towel in a couple of days.\"\n    },\n    {\n      \"text\": \"Remove the damp paper towel, and the sugar should be soft.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 implies removal after a couple of days, and the method is for softening.\"\n    },\n    {\n      \"text\": \"Preheat the oven to a low temperature (150-200 degrees).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says preheat oven to lowest temperature, 150-200 degrees.\"\n    },\n    {\n      \"text\": \"Place hardened granulated sugar in an ovenproof container.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says remove sugar from package and put in an ovenproof container.\"\n    },\n    {\n      \"text\": \"Tap it with a spoon after 15 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says place in warm oven for approximately 15 minutes, then tap sugar with a spoon.\"\n    },\n    {\n      \"text\": \"If it starts to fall apart, turn off the oven and leave it in for an hour or two to dry out completely.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says if it starts to fall apart, turn oven off and leave sugar in oven for an hour or two to completely dry out.\"\n    },\n    {\n      \"text\": \"Store granulated sugar in an airtight container.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says always store granulated sugar in an airtight container.\"\n    },\n    {\n      \"text\": \"Keep brown sugar soft by storing it in an airtight container with minimal air space between the sugar and the lid.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says keep brown sugar soft by keeping it sealed in an airtight container and limit air exposure.\"\n    },\n    {\n      \"text\": \"Pack the sugar into the smallest container possible.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says pack the sugar into the smallest container possible.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 716,
+      "completion_tokens": 573,
+      "total_tokens": 1289,
+      "cost": 0.00037894,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00037894,
+        "upstream_inference_prompt_cost": 0.0001612,
+        "upstream_inference_completions_cost": 0.00021774
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 31.680913000018336
+}

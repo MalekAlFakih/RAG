@@ -1,0 +1,51 @@
+{
+  "attempt_id": "2f739dfc5af845939ac498dc535b8044",
+  "started_utc": "2026-12-07T12:06:39.369706+00:00",
+  "raw_response": {
+    "id": "gen-1796645199-KCnBSiHLtnjjqEJagd5r",
+    "object": "chat.completion",
+    "created": 1796645199,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer directly paraphrases the evidence, accurately stating leasing as a process for obtaining fixed assets with contractual, periodic, tax-deductible payments, and correctly defining lessee and lessor.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 564,
+      "completion_tokens": 54,
+      "total_tokens": 618,
+      "cost": 0.00015884,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00015884,
+        "upstream_inference_prompt_cost": 0.00013832,
+        "upstream_inference_completions_cost": 2.052e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 2.841375300020445
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "d631ff176f3b47d1ac55dcd3670bdbac",
+  "started_utc": "2026-12-07T12:02:08.179955+00:00",
+  "raw_response": {
+    "id": "gen-1796644928-ruScBeIMPZqiSBxykLhB",
+    "object": "chat.completion",
+    "created": 1796644928,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Indianapolis experiences hot, humid summers and chilly, windy winters.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states summers are warm, humid and winters are chilly, windy.\"\n    },\n    {\n      \"text\": \"The average temperature in Indianapolis ranges from 22°F to 85°F throughout the year.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says temperature typically varies from 22°F to 85°F.\"\n    },\n    {\n      \"text\": \"The average annual snowfall in Indianapolis is 15.3 inches.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence in passages provides an average annual snowfall figure.\"\n    },\n    {\n      \"text\": \"Indianapolis has a moderate climate with four distinct seasons.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 2 describes seasons but does not call it 'moderate' or mention four distinct seasons.\"\n    },\n    {\n      \"text\": \"Summers in Indianapolis are long, warm, and humid.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says summers are long, warm, humid.\"\n    },\n    {\n      \"text\": \"Winters in Indianapolis are cold and windy.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says winters are chilly and windy.\"\n    },\n    {\n      \"text\": \"The wettest year in Indianapolis was 1876 with 57.65 inches of rain.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states wettest year was 1876 with 57.65 inches.\"\n    },\n    {\n      \"text\": \"The driest year in Indianapolis was 1934 with 24.97 inches of rain.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states driest year was 1934 with 24.97 inches.\"\n    },\n    {\n      \"text\": \"The most snowfall in Rockford, IN was 74.5 inches in one season in 1979.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states most snow fall recorded in 1979 in Rockford: 74.5 inches.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 762,
+      "completion_tokens": 497,
+      "total_tokens": 1259,
+      "cost": 0.00037034,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00037034,
+        "upstream_inference_prompt_cost": 0.00018148,
+        "upstream_inference_completions_cost": 0.00018886
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 34.51221749998513
+}

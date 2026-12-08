@@ -1,0 +1,51 @@
+{
+  "attempt_id": "80f51ea407524a3b987e986c868d900e",
+  "started_utc": "2026-12-07T12:06:22.913028+00:00",
+  "raw_response": {
+    "id": "gen-1796645182-8WPB1hvO9o5GWsXPx13i",
+    "object": "chat.completion",
+    "created": 1796645182,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"None of the passages explicitly state what the drawer at the bottom of an oven stove is for.\",\n      \"supported\": true,\n      \"explanation\": \"Passages discuss possible uses but no definitive, explicit statement.\"\n    },\n    {\n      \"text\": \"Some suggest that it may be a warming drawer.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 mention warming drawer as a possible purpose.\"\n    },\n    {\n      \"text\": \"Others indicate that it may be used for storage.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 and 3 mention storage as a possible use.\"\n    },\n    {\n      \"text\": \"Without additional information, it cannot be determined what the specific purpose of this drawer is on a particular oven model.\",\n      \"supported\": true,\n      \"explanation\": \"Passages state purpose depends on model, requiring manual check.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 625,
+      "completion_tokens": 215,
+      "total_tokens": 840,
+      "cost": 0.00022756,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00022756,
+        "upstream_inference_prompt_cost": 0.00014586,
+        "upstream_inference_completions_cost": 8.17e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 10.43173559999559
+}

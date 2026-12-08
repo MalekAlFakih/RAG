@@ -1,0 +1,51 @@
+{
+  "attempt_id": "173b7d83f6964cf5918b22a4311fe397",
+  "started_utc": "2026-12-07T12:02:56.083000+00:00",
+  "raw_response": {
+    "id": "gen-1796644976-pgQeZmUJsrzj3KkjN5sI",
+    "object": "chat.completion",
+    "created": 1796644976,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To remove the door panel on a 2006 Chevy, first remove the two screws located inside of the door pull cup\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says remove two screws inside door pull cup for Chevy HHR.\"\n    },\n    {\n      \"text\": \"and one in the middle of the inside door handle.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says remove one screw in middle of inside door handle.\"\n    },\n    {\n      \"text\": \"Additionally, there's a pin on the outer edge of the door that holds the panel in place which needs to be removed.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence mentions a pin on outer edge of door to remove.\"\n    },\n    {\n      \"text\": \"Then use a door panel removal tool to pry the door panel off.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says use door panel removal tool to pry panel off.\"\n    },\n    {\n      \"text\": \"Ensure to remove all screws and clips in the door panel\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says use screwdriver to remove all screws and clips.\"\n    },\n    {\n      \"text\": \"and gently pull the panel away from the frame.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says gently pull panel away from frame.\"\n    },\n    {\n      \"text\": \"Finally, remove any wiring connections and the panel will come off the frame.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says remove wiring connections and panel comes off.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 818,
+      "completion_tokens": 359,
+      "total_tokens": 1177,
+      "cost": 0.00033246,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00033246,
+        "upstream_inference_prompt_cost": 0.00019604,
+        "upstream_inference_completions_cost": 0.00013642
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.487285200011684
+}

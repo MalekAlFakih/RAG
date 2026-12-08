@@ -1,0 +1,51 @@
+{
+  "attempt_id": "480164cc0ce64d75b27928f1060017d7",
+  "started_utc": "2026-12-07T11:53:06.877113+00:00",
+  "raw_response": {
+    "id": "gen-1796644386-SkgAkhjz7AXguP2Hwt93",
+    "object": "chat.completion",
+    "created": 1796644386,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To guard a tall person in basketball, you can stay as close as possible to them near the three-point line.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to stay close to a tall shooter near the three-point line.\"\n    },\n    {\n      \"text\": \"Actively slide your feet from side to side to stay near your opponent.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 advises sliding feet to stay near the opponent.\"\n    },\n    {\n      \"text\": \"Minimize shot opportunities.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states sliding feet helps minimize shot opportunities.\"\n    },\n    {\n      \"text\": \"Keep a wedge between the basket and the offensive player.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 instructs to keep a wedge between basket and offensive player.\"\n    },\n    {\n      \"text\": \"Defend against them with tips from an experienced basketball player.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions defending with tips from an experienced player.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 519,
+      "completion_tokens": 260,
+      "total_tokens": 779,
+      "cost": 0.0002171,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002171,
+        "upstream_inference_prompt_cost": 0.0001183,
+        "upstream_inference_completions_cost": 9.88e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 14.18858590000309
+}

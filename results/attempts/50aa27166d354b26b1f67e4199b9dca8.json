@@ -1,0 +1,51 @@
+{
+  "attempt_id": "50aa27166d354b26b1f67e4199b9dca8",
+  "started_utc": "2026-12-07T12:08:11.609268+00:00",
+  "raw_response": {
+    "id": "gen-1796645291-OvuHPfV8YsFGJ0DOMplM",
+    "object": "chat.completion",
+    "created": 1796645291,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"For mildly tarnished jewelry, mix a few drops of mild dish soap with warm water and dip a soft cloth into the solution.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to mix mild dish soap with warm water and dip a soft cloth.\"\n    },\n    {\n      \"text\": \"Rub the jewelry gently, then rinse it with cool water and buff it with a clean, dry cloth until the tarnish is removed.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to rub, rinse in cool water, and buff with a cloth until dry.\"\n    },\n    {\n      \"text\": \"If the tarnish is heavier, you can create a paste of three parts baking soda to one part water.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says for heavier tarnish, mix a paste of three parts baking soda to one part water.\"\n    },\n    {\n      \"text\": \"Wet the silver, and apply the cleaner with a soft, lint-free cloth.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to wet the silver and apply with a soft, lint-free cloth.\"\n    },\n    {\n      \"text\": \"Rinse the jewelry with cool water and buff it dry with a soft cloth.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to rinse in cool water and buff with a cloth until dry.\"\n    },\n    {\n      \"text\": \"For diamond jewelry, use warm soapy water and a soft-bristle brush or old toothbrush to gently clean the stones.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says to clean a diamond with warm soapy water and a soft-bristle brush or old toothbrush.\"\n    },\n    {\n      \"text\": \"Pat the jewelry dry with a soft cloth.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says to pat it dry with a soft cloth.\"\n    },\n    {\n      \"text\": \"Alternatively, you can also use a salt bath to remove tarnish from silver jewelry.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 describes a salt bath method for removing tarnish.\"\n    },\n    {\n      \"text\": \"Pour two cups of hot water into a bowl and add two tablespoons of salt.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 3 says pour two cups of hot water, but does not specify two tablespoons of salt.\"\n    },\n    {\n      \"text\": \"Soak the jewelry in the solution for about 30 minutes.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 3 does not mention soaking for 30 minutes.\"\n    },\n    {\n      \"text\": \"Rinse it with cool water and buff it dry with a soft cloth.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 3 does not mention rinsing with cool water or buffing dry.\"\n    },\n    {\n      \"text\": \"This method is gentle and effective.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says it works as a gentle cleanser.\"\n    },\n    {\n      \"text\": \"Make sure the gemstones will not be affected by being submerged in a saltwater solution before using this method.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to make sure gemstones won't be affected by being submerged.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 858,
+      "completion_tokens": 760,
+      "total_tokens": 1618,
+      "cost": 0.00049524,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00049524,
+        "upstream_inference_prompt_cost": 0.00020644,
+        "upstream_inference_completions_cost": 0.0002888
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 31.47546839999268
+}

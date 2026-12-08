@@ -1,0 +1,51 @@
+{
+  "attempt_id": "5e370563d54648cc9dc5fdb9f52ebb63",
+  "started_utc": "2026-12-07T12:01:34.157962+00:00",
+  "raw_response": {
+    "id": "gen-1796644894-NeZ0KIiEmenY0OziPVv9",
+    "object": "chat.completion",
+    "created": 1796644894,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer provides detailed steps for drawing a truncated cone in GeoGebra, but the supplied evidence only describes physical cone dimensions and does not mention GeoGebra or any of the software-specific tools and steps listed.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 788,
+      "completion_tokens": 58,
+      "total_tokens": 846,
+      "cost": 0.0002186,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002186,
+        "upstream_inference_prompt_cost": 0.00019656,
+        "upstream_inference_completions_cost": 2.204e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 14.806785699998727
+}

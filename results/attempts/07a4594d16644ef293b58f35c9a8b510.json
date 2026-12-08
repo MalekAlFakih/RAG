@@ -1,0 +1,51 @@
+{
+  "attempt_id": "07a4594d16644ef293b58f35c9a8b510",
+  "started_utc": "2026-12-07T12:05:30.553472+00:00",
+  "raw_response": {
+    "id": "gen-1796645130-bECkxJtQipHpjwjdEUiK",
+    "object": "chat.completion",
+    "created": 1796645130,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"When an asset is discarded by a business but not sold, the Income Tax Act allows the scrap value of the asset to be deducted from the opening work-in-progress (WDV) of such asset in the previous year in which it was discarded.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence says scrap value is reduced from the 'block', not from 'opening work-in-progress (WDV)'.\"\n    },\n    {\n      \"text\": \"This reduction is taken into account while computing the depreciation expense for the subsequent years.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states depreciation is claimed on residual value (opening WDV less scrap value) in subsequent years.\"\n    },\n    {\n      \"text\": \"Any changes made to the value of the block must be made strictly in accordance with the provisions of Chapter IV D of Income Tax Act 1961.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 explicitly states this requirement.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 790,
+      "completion_tokens": 234,
+      "total_tokens": 1024,
+      "cost": 0.00027768,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027768,
+        "upstream_inference_prompt_cost": 0.00018876,
+        "upstream_inference_completions_cost": 8.892e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.992170000012266
+}

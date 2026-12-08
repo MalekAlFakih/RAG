@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b8204b911cba421ea2dfff0cf084a1a8",
+  "started_utc": "2026-12-07T11:54:20.729570+00:00",
+  "raw_response": {
+    "id": "gen-1796644460-O4oJhkqlRZUSv7UQ9fYR",
+    "object": "chat.completion",
+    "created": 1796644460,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"You can recover deleted photos from your iPhone in three ways: directly from your iPhone, scanning and extracting your iTunes backup file, or recovering photos from iCloud.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states the same three ways.\"\n    },\n    {\n      \"text\": \"To recover directly from your iPhone or from iCloud, you need to use iPhone Data Recovery.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 and 3 mention using iPhone Data Recovery for iCloud recovery.\"\n    },\n    {\n      \"text\": \"Run the program, select \\\"Recover from iCloud Backup File\\\" mode, sign in to your iCloud account, choose the deleted iPhone photos and click the \\\"Recover\\\" button to restore them to your computer.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 and 3 describe these steps for iCloud recovery.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 809,
+      "completion_tokens": 217,
+      "total_tokens": 1026,
+      "cost": 0.00027616,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027616,
+        "upstream_inference_prompt_cost": 0.0001937,
+        "upstream_inference_completions_cost": 8.246e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 8.922331700014183
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "ce7facc92b4940d28032469d54018dc2",
+  "started_utc": "2026-12-07T11:46:13.151361+00:00",
+  "raw_response": {
+    "id": "gen-1796643973-2SZJSFrQqGcQ1oryCj93",
+    "object": "chat.completion",
+    "created": 1796643973,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The word \\\"Gemini\\\" is derived from the Latin word for twins.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'The word “Gemini” is a Latin word for twins'.\"\n    },\n    {\n      \"text\": \"The constellation Gemini is named after the twin stars Castor and Pollux in Greek mythology.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says it is named after twin stars Castor and Pollux.\"\n    },\n    {\n      \"text\": \"Gemini is a mutable sign in the zodiac.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Gemini is a mutable sign'.\"\n    },\n    {\n      \"text\": \"Gemini precedes the summer season.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says it is 'preceding the summer'.\"\n    },\n    {\n      \"text\": \"Gemini announces change.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states it 'announces change'.\"\n    },\n    {\n      \"text\": \"The twins represented in Gemini mythology are Castor and Pollux.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'the twins represented in Gemini mythology are Castor and Pollux'.\"\n    },\n    {\n      \"text\": \"Castor and Pollux share the same mother but have different fathers.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states they share mother Leda but have different fathers.\"\n    },\n    {\n      \"text\": \"The history of the word Gemini can be traced back to ancient Greek mythology, specifically the story of Castor and Pollux.\",\n      \"supported\": true,\n      \"explanation\": \"Passages 1 and 3 link Gemini to Castor and Pollux in Greek mythology.\"\n    },\n    {\n      \"text\": \"Castor and Pollux were considered to be twins and were associated with the constellation Gemini.\",\n      \"supported\": true,\n      \"explanation\": \"Passages 1 and 3 establish they are twins linked to Gemini.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 682,
+      "completion_tokens": 480,
+      "total_tokens": 1162,
+      "cost": 0.00034308,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00034308,
+        "upstream_inference_prompt_cost": 0.00016068,
+        "upstream_inference_completions_cost": 0.0001824
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 26.496047200023895
+}

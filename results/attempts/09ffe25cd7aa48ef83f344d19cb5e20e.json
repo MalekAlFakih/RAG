@@ -1,0 +1,51 @@
+{
+  "attempt_id": "09ffe25cd7aa48ef83f344d19cb5e20e",
+  "started_utc": "2026-12-07T12:06:06.481308+00:00",
+  "raw_response": {
+    "id": "gen-1796645166-7iLO14qtCtQIOwsV7St5",
+    "object": "chat.completion",
+    "created": 1796645166,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Shut off the water supply valve to the toilet.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Shutoff the water supply valve to the toilet.'\"\n    },\n    {\n      \"text\": \"Remove the old flapper valve by slipping it off the mounting arms.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Remove the old flapper valve by slipping it off the mounting arms.'\"\n    },\n    {\n      \"text\": \"Remove any remaining broken lift chain from the lift arm.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Remove what’s left of the broken lift chain from the lift arm.'\"\n    },\n    {\n      \"text\": \"Install a new flapper valve and chain for a 1.6 gallon per flush toilet.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions 'The new flapper valve and chain for a 1.6 gallon per flush toilet.'\"\n    },\n    {\n      \"text\": \"Open the water valve to fill the tank.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Open the water valve to fill the tank.'\"\n    },\n    {\n      \"text\": \"Flush the toilet to check for correct operation.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Flush the toilet to check for correct operation.'\"\n    },\n    {\n      \"text\": \"Adjust the lift chain by moving the metal clip up or down a couple of links if necessary.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'readjust the lift chain by moving the metal clip up or down a couple of links.'\"\n    },\n    {\n      \"text\": \"Cut off any excess lift chain to prevent it from getting tangled.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'cut off the excess lift chain to prevent it from getting tangled.'\"\n    },\n    {\n      \"text\": \"Push the small solid end of the toilet lift arm into the flush handle.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Push the small solid end of the toilet lift arm into the flush handle.'\"\n    },\n    {\n      \"text\": \"If a screw is included, screw it in tightly.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'If a screw is included with your part, screw it in tightly.'\"\n    },\n    {\n      \"text\": \"Connect the chain to the third hole on the lift arm, which is the hole closest to the edge of the lift arm.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Connect the chain to the third hole on the lift arm. This is the hole closest to the edge of the lift arm.'\"\n    },\n    {\n      \"text\": \"Use pliers to ensure it is securely fastened.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Use the pliers to make sure it is securely fastened.'\"\n    },\n    {\n      \"text\": \"Turn the water valve back on and test out the flush of the toilet.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Turn the water valve back on and test out the flush of the toilet.'\"\n    },\n    {\n      \"text\": \"If the toilet flushes slowly, adjust the chain to make it a little tighter on the lift arm.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'If the toilet flushes slowly, adjust the chain to make it a little tighter on the lift arm.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 826,
+      "completion_tokens": 835,
+      "total_tokens": 1661,
+      "cost": 0.00051542,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00051542,
+        "upstream_inference_prompt_cost": 0.00019812,
+        "upstream_inference_completions_cost": 0.0003173
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 32.618479199998546
+}

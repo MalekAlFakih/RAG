@@ -1,0 +1,51 @@
+{
+  "attempt_id": "bf37a56b405b4cc2bd029980b1aece84",
+  "started_utc": "2026-12-07T11:53:05.105779+00:00",
+  "raw_response": {
+    "id": "gen-1796644385-UpqT6mI81zjvHB5EUnwH",
+    "object": "chat.completion",
+    "created": 1796644385,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer includes installing a new flapper valve and connecting the chain to the third hole, but the evidence only describes removing the old flapper and chain, and connecting a chain to a lift arm's third hole without specifying it's for a new flapper.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 619,
+      "completion_tokens": 68,
+      "total_tokens": 687,
+      "cost": 0.00017846,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017846,
+        "upstream_inference_prompt_cost": 0.00015262,
+        "upstream_inference_completions_cost": 2.584e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 6.303975199989509
+}

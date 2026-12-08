@@ -1,0 +1,51 @@
+{
+  "attempt_id": "1ee176ffe3014c11b08a9d8aa63494dd",
+  "started_utc": "2026-12-07T11:49:00.452860+00:00",
+  "raw_response": {
+    "id": "gen-1796644140-wik0dm4fXW45LLeXvTwW",
+    "object": "chat.completion",
+    "created": 1796644140,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"You can change your US postal service address in three ways.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'There are three ways you can change your address:'\"\n    },\n    {\n      \"text\": \"One way is to visit https://moversguide.usps.com/ and validate your identity with a simple $1 charge to your credit or debit card.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists: '1.Visit https://moversguide.usps.com/. Safeguard your personal information with identity validation by a simple $1 charge to your credit or debit card.'\"\n    },\n    {\n      \"text\": \"Another way is to call the USPS Call Center at 1-800-ASK-USPS (1-800-275-8777).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists: '2.Call the USPS Call Center at 1-800-ASK-USPS (1-800-275-8777).'\"\n    },\n    {\n      \"text\": \"Another way is to fill out and submit PS Form 3575, which you can pick up at any U.S. Post Office and submit at the Post Office.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists: '3.Fill out and submit PS Form 3575, which you can pick up at any U.S. Post Office, and submit it at the Post Office.'\"\n    },\n    {\n      \"text\": \"This form may also be mailed to any Post Office, or provided to any Postal Mail Carrier.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'The form may be submitted at any U.S. Post Office, mailed to any Post Office, or provided to any Postal Mail Carrier.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 716,
+      "completion_tokens": 419,
+      "total_tokens": 1135,
+      "cost": 0.00032874,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00032874,
+        "upstream_inference_prompt_cost": 0.00016952,
+        "upstream_inference_completions_cost": 0.00015922
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 15.271233400009805
+}

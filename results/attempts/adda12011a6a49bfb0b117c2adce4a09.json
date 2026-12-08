@@ -1,0 +1,51 @@
+{
+  "attempt_id": "adda12011a6a49bfb0b117c2adce4a09",
+  "started_utc": "2026-12-07T11:49:15.735574+00:00",
+  "raw_response": {
+    "id": "gen-1796644155-o1yqnJ4t0NQZ84mvid7H",
+    "object": "chat.completion",
+    "created": 1796644155,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Preheat your oven to 400°F (205°C).\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states: 'Preheat your oven to 400°F (205° C).'\"\n    },\n    {\n      \"text\": \"Peel and discard the papery outer layers of the whole garlic bulb, leaving intact the skins of the individual cloves of garlic.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states: 'Peel and discard the papery outer layers of the whole garlic bulb, leaving intact the skins of the individual cloves of garlic.'\"\n    },\n    {\n      \"text\": \"Using a sharp knife, cut 1/4 to 1/2 inch from the top of each clove, exposing the individual cloves of garlic.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states: 'Using a sharp knife, cut 1/4 to a 1/2 inch from the top of cloves, exposing the individual cloves of garlic.'\"\n    },\n    {\n      \"text\": \"Place the garlic heads in a baking pan, cut side up.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states: 'Place the garlic heads in a baking pan, cut side up.'\"\n    },\n    {\n      \"text\": \"Drizzle a couple of teaspoons of olive oil over each exposed head, using your fingers to rub the olive oil over all the cut, exposed garlic cloves.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states: 'Drizzle a couple teaspoons of olive oil over each exposed head, using your fingers to rub the olive oil over all the cut, exposed garlic cloves.'\"\n    },\n    {\n      \"text\": \"Season the garlic cloves to taste with herbs and spices, if desired.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states: 'Season the garlic cloves to taste with herbs and spices, if you like.'\"\n    },\n    {\n      \"text\": \"Roast the garlic in the preheated oven for up to 45 minutes or until the cloves are softened to your liking.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states: 'it may take up to 45 minutes or even an hour for your cloves to soften' and 'Roast the garlic in the preheated oven' is implied.\"\n    },\n    {\n      \"text\": \"Store roasted garlic cloves in an airtight container in the refrigerator for up to 10 days.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states: 'Store roasted garlic cloves in an airtight container in the refrigerator for up to 10 days.'\"\n    },\n    {\n      \"text\": \"The roasting time may vary depending on the size of your garlic cloves.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states: 'Garlic roasting time is dependent on the size of your garlic cloves.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 809,
+      "completion_tokens": 631,
+      "total_tokens": 1440,
+      "cost": 0.00043348,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00043348,
+        "upstream_inference_prompt_cost": 0.0001937,
+        "upstream_inference_completions_cost": 0.00023978
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 27.178518100001384
+}

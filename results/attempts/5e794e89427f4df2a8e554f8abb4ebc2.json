@@ -1,0 +1,51 @@
+{
+  "attempt_id": "5e794e89427f4df2a8e554f8abb4ebc2",
+  "started_utc": "2026-12-07T12:04:36.306398+00:00",
+  "raw_response": {
+    "id": "gen-1796645076-YTxMh0HLa1V36ugY4ZJf",
+    "object": "chat.completion",
+    "created": 1796645076,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"Refined coconut oil is made from dried coconut fruit\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states refined oil is made from dried coconut fruit.\"\n        },\n        {\n            \"text\": \"Unrefined coconut oil is made from fresh coconuts\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 says unrefined oil is made from fresh coconuts.\"\n        },\n        {\n            \"text\": \"Unrefined coconut oil has a distinct aroma and flavor\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 and 3 mention unrefined oil's aroma and flavor.\"\n        },\n        {\n            \"text\": \"Refined coconut oil has no discernible taste or smell due to deodorization\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 states refined oil is deodorized, losing taste and smell.\"\n        },\n        {\n            \"text\": \"Refined coconut oil has a higher smoking point (450°F) compared to unrefined coconut oil (350°F)\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 gives smoking points as 450°F for refined and 350°F for unrefined.\"\n        },\n        {\n            \"text\": \"Refined coconut oil is more suitable for high-temperature cooking methods like frying\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 says refined oil's heat tolerance makes it better for frying.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 568,
+      "completion_tokens": 340,
+      "total_tokens": 908,
+      "cost": 0.00026024,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00026024,
+        "upstream_inference_prompt_cost": 0.00013104,
+        "upstream_inference_completions_cost": 0.0001292
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.38425170001574
+}

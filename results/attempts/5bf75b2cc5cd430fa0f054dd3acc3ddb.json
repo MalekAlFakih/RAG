@@ -1,0 +1,51 @@
+{
+  "attempt_id": "5bf75b2cc5cd430fa0f054dd3acc3ddb",
+  "started_utc": "2026-12-07T12:04:44.622522+00:00",
+  "raw_response": {
+    "id": "gen-1796645084-TMe3vhk2bXpunmHiNffZ",
+    "object": "chat.completion",
+    "created": 1796645084,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Diarrhea (often described as violent episodes of diarrhea) is a symptom of IBS.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists diarrhea as a symptom.\"\n    },\n    {\n      \"text\": \"Constipation is a symptom of IBS.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists constipation as a symptom.\"\n    },\n    {\n      \"text\": \"Constipation alternating with diarrhea is a symptom of IBS.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists constipation alternating with diarrhea as a symptom.\"\n    },\n    {\n      \"text\": \"Belly pains or cramps, usually in the lower half of the belly, that get worse after meals and feel better after a bowel movement are symptoms of IBS.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 describes these belly pains or cramps as symptoms.\"\n    },\n    {\n      \"text\": \"A lot of gas or bloating is a symptom of IBS.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists a lot of gas or bloating as a symptom.\"\n    },\n    {\n      \"text\": \"Abnormal gastrointestinal (GI) tract movements are a cause of IBS.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states IBS is thought to result from abnormal GI tract movements.\"\n    },\n    {\n      \"text\": \"Increased awareness of bodily functions is a cause of IBS.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states IBS is thought to result from increased awareness of bodily functions.\"\n    },\n    {\n      \"text\": \"Disruption in the communication between the brain and the GI tract is a cause of IBS.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states IBS is thought to result from a disruption in brain-GI tract communication.\"\n    },\n    {\n      \"text\": \"Alterations in the GI tract motility are a cause of IBS.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists alteration in GI tract motility as a factor.\"\n    },\n    {\n      \"text\": \"Abnormal nervous system signals are a cause of IBS.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists abnormal nervous system signals as a factor.\"\n    },\n    {\n      \"text\": \"Increased sensitivity to pain is a cause of IBS.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists increased sensitivity to pain as a factor.\"\n    },\n    {\n      \"text\": \"Food intolerances are a cause of IBS.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists food intolerances as a factor.\"\n    },\n    {\n      \"text\": \"Poor absorption of sugars or acids in food is a cause of IBS.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 links poor absorption to food sensitivities, a risk factor.\"\n    },\n    {\n      \"text\": \"The exact cause of IBS is still unknown.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and passage 2 state the cause is unknown.\"\n    },\n    {\n      \"text\": \"IBS is believed to be a complex interaction of various factors.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says it is believed to be due to a number of factors.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 726,
+      "completion_tokens": 750,
+      "total_tokens": 1476,
+      "cost": 0.00045712,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00045712,
+        "upstream_inference_prompt_cost": 0.00017212,
+        "upstream_inference_completions_cost": 0.000285
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 32.43551299997489
+}

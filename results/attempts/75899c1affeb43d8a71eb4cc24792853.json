@@ -1,0 +1,51 @@
+{
+  "attempt_id": "75899c1affeb43d8a71eb4cc24792853",
+  "started_utc": "2026-12-07T12:00:40.739244+00:00",
+  "raw_response": {
+    "id": "gen-1796644840-dOHMqJpgEhedPxQeWq7g",
+    "object": "chat.completion",
+    "created": 1796644840,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To remove oil stains from a concrete driveway, start by cleaning the area with water from a hose or bucket.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Clean the area with oil stains with water from a hose or bucket.'\"\n    },\n    {\n      \"text\": \"Take care not to use high pressure to avoid pushing the oil deeper into the pavement.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'do not use a high pressure hose... because you could end up pushing the oil deeper into the pavement.'\"\n    },\n    {\n      \"text\": \"For fresh or small stains, consider using the poultice method.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions: 'if you have an oil stain that is still fresh or if you have a small and stubborn stain, you may want to use the poultice method.'\"\n    },\n    {\n      \"text\": \"For larger or older stains, apply a commercial-grade cleaner, scrub with a brush or broom, and then use a pressure washer with detergent.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'apply a commercial-grade cleaner to the oil stain and scrub with a brush or broom. Then add detergent to your pressure washer and begin spraying.'\"\n    },\n    {\n      \"text\": \"Move at an even pace and keep the nozzle at a consistent distance from the surface to avoid streaks.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Move at an even pace and keep the nozzle at the same distance from the surface... to ensure that no streaking occurs.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 750,
+      "completion_tokens": 384,
+      "total_tokens": 1134,
+      "cost": 0.00031596,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00031596,
+        "upstream_inference_prompt_cost": 0.00017004,
+        "upstream_inference_completions_cost": 0.00014592
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.342576399998507
+}

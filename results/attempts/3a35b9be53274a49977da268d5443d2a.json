@@ -1,0 +1,51 @@
+{
+  "attempt_id": "3a35b9be53274a49977da268d5443d2a",
+  "started_utc": "2026-12-07T11:49:49.349792+00:00",
+  "raw_response": {
+    "id": "gen-1796644189-Vh3U7BOVppYOFnlDgI9L",
+    "object": "chat.completion",
+    "created": 1796644189,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To create a graph for your research, you first need to collect all of your data\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says 'The first thing you have to do is to collect all of your data.'\"\n    },\n    {\n      \"text\": \"the graph should show a comparison among categories\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says 'Remember that a bar graph should show a comparison among categories.'\"\n    },\n    {\n      \"text\": \"If you are creating a bar graph, you will use rectangular bars to represent different values\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says 'a bar graph... uses rectangular bars to represent different values.'\"\n    },\n    {\n      \"text\": \"You need to title your graph\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says 'First, you'll need to title it...'\"\n    },\n    {\n      \"text\": \"You need to determine how high your graph needs to go\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says 'First, you'll need to... find out how high your graph needs to go.'\"\n    },\n    {\n      \"text\": \"If your data points are substantially different in scale, you can use a pie chart\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says pie charts work best 'when... each one is substantially different in scale.'\"\n    },\n    {\n      \"text\": \"The y-axis of your graph will have a scale\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says 'The y-axis will have a scale...'\"\n    },\n    {\n      \"text\": \"each bar’s height should be proportionate to the size of the category it represents\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says 'each bar’s height should be proportionate to the size of the category it represents.'\"\n    },\n    {\n      \"text\": \"Make sure to consider any disproportionate responses that might impact the scale of your graph\",\n      \"supported\": true,\n      \"explanation\": \"Evidence mentions 'disproportionate responses that impact the scale of your graph.'\"\n    },\n    {\n      \"text\": \"Regardless of the type of graph you choose, it should provide a clear visual representation of your information\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says 'a really nice bar graph will give great visual representation of your information.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 857,
+      "completion_tokens": 545,
+      "total_tokens": 1402,
+      "cost": 0.00041328,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00041328,
+        "upstream_inference_prompt_cost": 0.00020618,
+        "upstream_inference_completions_cost": 0.0002071
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 22.672742599999765
+}

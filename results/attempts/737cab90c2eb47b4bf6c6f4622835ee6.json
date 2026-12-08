@@ -1,0 +1,51 @@
+{
+  "attempt_id": "737cab90c2eb47b4bf6c6f4622835ee6",
+  "started_utc": "2026-12-07T11:56:35.714811+00:00",
+  "raw_response": {
+    "id": "gen-1796644595-66w3MfbzE5lBbrBCBAMf",
+    "object": "chat.completion",
+    "created": 1796644595,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Sterilize a needle with a flame.\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 states: 'First sterilize the needle with a flame.'\"\n    },\n    {\n      \"text\": \"Put a drop of blood toward one end of a clean glass slide.\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 says: 'Put a drop of blood toward one end of a slide.'\"\n    },\n    {\n      \"text\": \"Hold another clean slide at an angle of about 45 degrees, and touch the blood with one end of the slide.\",\n      \"supported\": true,\n      \"explanation\": \"passage 3 instructs: 'holding at an angle of about 45 deg, touch the blood with one end of the slide.'\"\n    },\n    {\n      \"text\": \"Run the blood along the edge of the slide using capillary action.\",\n      \"supported\": true,\n      \"explanation\": \"passage 3 says: 'so the blood runs along the edge of the slide by capillary action.'\"\n    },\n    {\n      \"text\": \"Gently push the slide to produce a thin smear of blood.\",\n      \"supported\": true,\n      \"explanation\": \"passage 3 states: 'Push carefully along the length of the first slide to produce a thin smear of blood.'\"\n    },\n    {\n      \"text\": \"Repeat the process, making two smears and allowing them to air dry.\",\n      \"supported\": true,\n      \"explanation\": \"passage 3 says: 'Make 2 smears, allow to air dry.'\"\n    },\n    {\n      \"text\": \"Label the smears clearly.\",\n      \"supported\": true,\n      \"explanation\": \"passage 3 states: 'and label clearly.'\"\n    },\n    {\n      \"text\": \"Place them in the provided slide transport containers.\",\n      \"supported\": true,\n      \"explanation\": \"passage 3 says: 'Once dried place in the provided slide transport containers.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 654,
+      "completion_tokens": 450,
+      "total_tokens": 1104,
+      "cost": 0.00031608,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00031608,
+        "upstream_inference_prompt_cost": 0.00014508,
+        "upstream_inference_completions_cost": 0.000171
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 16.365221399988513
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "a5f7499c3a4b496785f70f597ee74388",
+  "started_utc": "2026-12-07T12:04:01.613059+00:00",
+  "raw_response": {
+    "id": "gen-1796645041-3phQL6FQZeVLZDKKJePy",
+    "object": "chat.completion",
+    "created": 1796645041,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Company goodwill is a business asset that is created when a business provides good service or product to their customers, leading to customer trust.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states goodwill is created when a business provides good service/product, leading to customer trust.\"\n    },\n    {\n      \"text\": \"This trust results in repeat customers and positive word-of-mouth.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says customers become repeat customers and tell others about good experiences.\"\n    },\n    {\n      \"text\": \"Repeat customers and positive word-of-mouth can increase a company's customer base and retain old clients.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence directly states goodwill will increase customer base and retain old clients.\"\n    },\n    {\n      \"text\": \"Goodwill represents the value of the attraction to the customers which the name and reputation of the business possesses.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence defines goodwill as representing the value of attraction from name and reputation.\"\n    },\n    {\n      \"text\": \"Goodwill is important because it can attract investors and future buyers.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states goodwill will attract investors and attract future buyers.\"\n    },\n    {\n      \"text\": \"Goodwill is an advantage of the reputation and connection with customers which tends to make that connection permanent.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence describes goodwill as the advantage of reputation/connection making it permanent.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 602,
+      "completion_tokens": 339,
+      "total_tokens": 941,
+      "cost": 0.0002687,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002687,
+        "upstream_inference_prompt_cost": 0.00013988,
+        "upstream_inference_completions_cost": 0.00012882
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 19.681479100021534
+}

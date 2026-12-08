@@ -1,0 +1,51 @@
+{
+  "attempt_id": "78fc75a84af7442f946d3b83a411109b",
+  "started_utc": "2026-12-07T11:58:12.683321+00:00",
+  "raw_response": {
+    "id": "gen-1796644692-1rOHJNYodBkLVOMQgeoi",
+    "object": "chat.completion",
+    "created": 1796644692,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To achieve an antique effect on wood using normal paint, one should start by painting the wood piece with a basecoat of flat or satin paint.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Paint your wood piece with a basecoat of flat or satin paint.'\"\n    },\n    {\n      \"text\": \"Then, mix paint that is two shades darker than the basecoat with an equal amount of glaze.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Mix paint that’s two shades darker than your basecoat with an equal amount of glaze.'\"\n    },\n    {\n      \"text\": \"Once the basecoat is dry, apply the glaze mixture using a crumpled rag or plastic bag.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Once your basecoat dries, drip a crumpled rag or plastic bag in the glaze mixture.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 828,
+      "completion_tokens": 228,
+      "total_tokens": 1056,
+      "cost": 0.00028528,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00028528,
+        "upstream_inference_prompt_cost": 0.00019864,
+        "upstream_inference_completions_cost": 8.664e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 10.827383499999996
+}

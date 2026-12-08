@@ -1,0 +1,51 @@
+{
+  "attempt_id": "c73ed9868bcf47af8eea06d6a75c9e02",
+  "started_utc": "2026-12-07T11:58:06.237468+00:00",
+  "raw_response": {
+    "id": "gen-1796644686-NM8w68QVDDLlEx0T6Xsq",
+    "object": "chat.completion",
+    "created": 1796644686,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"trends in India are more typical than those in Vietnam\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 states 'the trends in India are much more typical than are the trends in Vietnam'.\"\n    },\n    {\n      \"text\": \"Vietnam's education system is relatively equitable\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 says 'the education system in Vietnam is relatively equitable'.\"\n    },\n    {\n      \"text\": \"poorer children in Vietnam receive the same treatment as better-off counterparts\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 states 'poorer children really get the same deal as those who are better-off'.\"\n    },\n    {\n      \"text\": \"India's early focus was on getting children into school\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 says 'the early focus... was getting children into school'.\"\n    },\n    {\n      \"text\": \"India's early focus involved setting up schools and training teachers\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 mentions 'setting up schools, training teachers'.\"\n    },\n    {\n      \"text\": \"India supported Vietnam's independence from France\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 states 'India supported Vietnam's independence from France'.\"\n    },\n    {\n      \"text\": \"India opposed American involvement in the Vietnam War\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 says 'opposed American involvement in the Vietnam War'.\"\n    },\n    {\n      \"text\": \"India supported unification of Vietnam\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 states 'supported unification of Vietnam'.\"\n    },\n    {\n      \"text\": \"India supported the North during the Vietnam War\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 says 'India supported the North'.\"\n    },\n    {\n      \"text\": \"India did not conduct military hostilities against the South during the Vietnam War\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 states 'albeit not by conducting military hostilities against the South'.\"\n    },\n    {\n      \"text\": \"India and Vietnam enjoy strong bilateral relations\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 says 'enjoy strong bilateral relations'.\"\n    },\n    {\n      \"text\": \"cultural and economic links between India and Vietnam date back to the 2nd century\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 states 'Cultural and economic links... date back to 2nd century'.\"\n    },\n    {\n      \"text\": \"both countries have a history of colonialism\",\n      \"supported\": true,\n      \"explanation\": \"passage 3 discusses colonial loss for both India and Vietnam.\"\n    },\n    {\n      \"text\": \"India was a former colony of the United Kingdom\",\n      \"supported\": true,\n      \"explanation\": \"passage 3 states 'The United Kingdom lost India in 1947'.\"\n    },\n    {\n      \"text\": \"Vietnam was a former colony of France\",\n      \"supported\": true,\n      \"explanation\": \"passage 3 says 'France lost the colony of Indochina, modern day Vietnam'.\"\n    },\n    {\n      \"text\": \"post-colonization, India experienced division and conflict among Hindus, Muslims and Sikhs\",\n      \"supported\": true,\n      \"explanation\": \"passage 3 states 'the country became divided between the Hindus, Muslims and Sikhs, which resulted in numerous conflicts'.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 757,
+      "completion_tokens": 801,
+      "total_tokens": 1558,
+      "cost": 0.00048456,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00048456,
+        "upstream_inference_prompt_cost": 0.00018018,
+        "upstream_inference_completions_cost": 0.00030438
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 25.312432200007606
+}

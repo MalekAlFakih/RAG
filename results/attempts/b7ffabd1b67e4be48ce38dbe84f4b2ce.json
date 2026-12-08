@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b7ffabd1b67e4be48ce38dbe84f4b2ce",
+  "started_utc": "2026-12-07T11:58:31.564385+00:00",
+  "raw_response": {
+    "id": "gen-1796644732-cUpUXzrf1innNmSaTqoU",
+    "object": "chat.completion",
+    "created": 1796644732,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Preheat a gas or charcoal grill to medium temperature (350°F to 450°F).\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 1 states: 'Heat a gas or charcoal grill to medium (350°F to 450°F).'\"\n    },\n    {\n      \"text\": \"Remove the ribs from their foil wrap, and place them meaty-side up on the grill.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 1 states: 'Remove the ribs from the foil, place them meaty-side up on the grill.'\"\n    },\n    {\n      \"text\": \"Brush the ribs with some sauce and cover the grill.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 1 states: 'brush them with some of the sauce. Cover the grill.'\"\n    },\n    {\n      \"text\": \"Cook for 5 minutes, then flip and brush again before cooking for an additional 5 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 1 states: 'cook for 5 minutes. Flip and brush the ribs and cook another 5 minutes.'\"\n    },\n    {\n      \"text\": \"Continue this process until the sauce has thickened and the ribs have grill marks.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 1 states: 'Continue to cook, flipping and brushing every 5 minutes, until the sauce has thickened and the ribs are heated through and have grill marks.'\"\n    },\n    {\n      \"text\": \"The total grilling time will be 20 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 1 states: 'for a total grilling time of 20 minutes.'\"\n    },\n    {\n      \"text\": \"If you prefer to cook the ribs in an oven, remove the membrane from the bottom of the ribs using a knife.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 3 states: 'Remove the membrane from the bottom of the ribs. Use a knife to start it near the narrow end.'\"\n    },\n    {\n      \"text\": \"Start at the narrow end and pull off the membrane in one piece.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 3 states: 'Use a knife to start it near the narrow end, and pull off in one piece.'\"\n    },\n    {\n      \"text\": \"Place the ribs in a resealable bag and add enough BBQ sauce to cover them.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 3 states: 'Put the ribs in a resealable bag. Add sufficient BBQ sauce to cover.'\"\n    },\n    {\n      \"text\": \"Line a baking pan with heavy-duty foil, making sure there is plenty of overlapping foil to create a tent around the ribs.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 3 states: 'Line the baking pan with heavy duty foil. Use plenty of overlapping foil to make a tent.'\"\n    },\n    {\n      \"text\": \"Bake in the preheated oven at 275°F for 2 hours.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not specify oven temperature or baking time.\"\n    },\n    {\n      \"text\": \"After 2 hours, increase the temperature to 375°F and bake for an additional 15 minutes.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention increasing temperature or additional baking time.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 788,
+      "completion_tokens": 768,
+      "total_tokens": 1556,
+      "cost": 0.00048008,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00048008,
+        "upstream_inference_prompt_cost": 0.00018824,
+        "upstream_inference_completions_cost": 0.00029184
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 70.04942749999464
+}

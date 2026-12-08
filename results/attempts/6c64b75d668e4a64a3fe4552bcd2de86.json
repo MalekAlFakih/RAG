@@ -1,0 +1,51 @@
+{
+  "attempt_id": "6c64b75d668e4a64a3fe4552bcd2de86",
+  "started_utc": "2026-12-07T12:07:36.943902+00:00",
+  "raw_response": {
+    "id": "gen-1796645256-u0d7wnARAbG2d0Cbu50a",
+    "object": "chat.completion",
+    "created": 1796645256,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The effect of a carbon footprint is a measure of the negative impact of human activities on the environment.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence describes carbon footprint as measuring environmental impact, not specifying it as negative.\"\n    },\n    {\n      \"text\": \"The measurement of a carbon footprint typically indicates the amount of carbon dioxide and other greenhouse gases produced through daily activities.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states it indicates amount of CO2 and other greenhouse gases from daily activities.\"\n    },\n    {\n      \"text\": \"Reducing one's carbon footprint can have a positive impact on the environment.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says reducing footprint by changing lifestyle can make a significant difference.\"\n    },\n    {\n      \"text\": \"Reducing one's carbon footprint can have a positive impact on the environment, even if the changes may seem small.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 notes even tiny changes can make a significant difference.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 645,
+      "completion_tokens": 245,
+      "total_tokens": 890,
+      "cost": 0.00023584,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00023584,
+        "upstream_inference_prompt_cost": 0.00014274,
+        "upstream_inference_completions_cost": 9.31e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 14.273937299993122
+}

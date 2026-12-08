@@ -1,0 +1,51 @@
+{
+  "attempt_id": "a4cefbdba1ce45928b0387522e6e5c5c",
+  "started_utc": "2026-12-07T11:49:58.074272+00:00",
+  "raw_response": {
+    "id": "gen-1796644198-2kQkFSYCvbo3ltKhmv2r",
+    "object": "chat.completion",
+    "created": 1796644198,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims the diaphragm processes air, but the evidence only describes its mechanical role in inhalation, not processing (e.g., filtering, warming, humidifying). It also adds gas exchange, which occurs in the lungs, not before air reaches them.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 640,
+      "completion_tokens": 66,
+      "total_tokens": 706,
+      "cost": 0.00018316,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00018316,
+        "upstream_inference_prompt_cost": 0.00015808,
+        "upstream_inference_completions_cost": 2.508e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.994783600006485
+}

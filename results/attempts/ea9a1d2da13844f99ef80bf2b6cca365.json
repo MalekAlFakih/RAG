@@ -1,0 +1,51 @@
+{
+  "attempt_id": "ea9a1d2da13844f99ef80bf2b6cca365",
+  "started_utc": "2026-12-07T12:00:12.818105+00:00",
+  "raw_response": {
+    "id": "gen-1796644812-qgM0yxBB8DI03TqPwyyv",
+    "object": "chat.completion",
+    "created": 1796644812,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To get a free VoIP service and phone number, you can visit https://www.google.com/voice.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions Google for a free number, but not the specific URL google.com/voice.\"\n    },\n    {\n      \"text\": \"Once there, you can sign up for a free account and get a phone number that you can use to call and receive calls over the internet.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 describes getting a free VoIP number from Google for internet calls.\"\n    },\n    {\n      \"text\": \"The phone number will work with any device that has an internet connection, such as a computer, smartphone, or tablet.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not specify compatibility with any internet-connected device.\"\n    },\n    {\n      \"text\": \"You can use the phone number to make calls to other phone numbers, both in the US and internationally.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions outgoing calls to US numbers, but not international calls.\"\n    },\n    {\n      \"text\": \"Additionally, you can also use SIP devices to make outgoing calls using your Google Voice account.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions SIP devices for outgoing calls with a cloud account, not specifically Google Voice.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 820,
+      "completion_tokens": 310,
+      "total_tokens": 1130,
+      "cost": 0.00031436,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00031436,
+        "upstream_inference_prompt_cost": 0.00019656,
+        "upstream_inference_completions_cost": 0.0001178
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 15.35190509998938
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b3afa03dd4ec4ef1a85dd9fd9b4e2cab",
+  "started_utc": "2026-12-07T11:55:47.088397+00:00",
+  "raw_response": {
+    "id": "gen-1796644547-pxBLgW1UONKfJRUGj1Rb",
+    "object": "chat.completion",
+    "created": 1796644547,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To attach multiple picture frames together, you can use small hinges to connect the frames.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states to attach two small hinges to the connecting sides of the frames.\"\n    },\n    {\n      \"text\": \"Lay the frames beside each other to determine the desired arrangement.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to lay them beside each other to see if you like the effect.\"\n    },\n    {\n      \"text\": \"For two frames, use identical ones.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 specifies for joining two together, use identical frames.\"\n    },\n    {\n      \"text\": \"For three frames, either choose three identical frames or use a larger one as the middle frame.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says for three, choose either three of the same or one larger as the middle frame.\"\n    },\n    {\n      \"text\": \"Mark the hinge placement on the connecting sides of the frames.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 instructs to mark the hinge placement on the connecting sides.\"\n    },\n    {\n      \"text\": \"Ensure the hinge placement is the same distance from the bottom edges.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states the placement must be the same distance from the bottom edges.\"\n    },\n    {\n      \"text\": \"Attach the hinges to securely join the frames.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to attach two small hinges to the connecting sides.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 770,
+      "completion_tokens": 377,
+      "total_tokens": 1147,
+      "cost": 0.0003185,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003185,
+        "upstream_inference_prompt_cost": 0.00017524,
+        "upstream_inference_completions_cost": 0.00014326
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.09585480001988
+}

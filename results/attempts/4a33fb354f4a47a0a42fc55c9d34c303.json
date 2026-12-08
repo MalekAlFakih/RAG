@@ -1,0 +1,51 @@
+{
+  "attempt_id": "4a33fb354f4a47a0a42fc55c9d34c303",
+  "started_utc": "2026-12-07T11:56:55.640395+00:00",
+  "raw_response": {
+    "id": "gen-1796644615-Eeg4CtcYUXOqe2RbDoaE",
+    "object": "chat.completion",
+    "created": 1796644615,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"All three points in the answer are directly supported by evidence: regeneration/growth (Passage 1), clearing dead vegetation (Passage 2), and seed dispersal via serotinous cones (Passage 2).\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 589,
+      "completion_tokens": 61,
+      "total_tokens": 650,
+      "cost": 0.000168,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000168,
+        "upstream_inference_prompt_cost": 0.00014482,
+        "upstream_inference_completions_cost": 2.318e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 4.631461999990279
+}

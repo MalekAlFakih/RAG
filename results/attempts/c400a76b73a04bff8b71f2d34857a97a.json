@@ -1,0 +1,51 @@
+{
+  "attempt_id": "c400a76b73a04bff8b71f2d34857a97a",
+  "started_utc": "2026-12-07T11:49:15.723030+00:00",
+  "raw_response": {
+    "id": "gen-1796644155-YChldbVmQiIZJgI7lXot",
+    "object": "chat.completion",
+    "created": 1796644155,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Severe osteoporosis can be characterized by sudden, severe back pain.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 mention sudden, severe back pain as a symptom of osteoporosis/compression fractures.\"\n    },\n    {\n      \"text\": \"Severe osteoporosis can be characterized by back pain that worsens when standing or walking.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states back pain gets worse when standing or walking.\"\n    },\n    {\n      \"text\": \"Severe osteoporosis can be characterized by pain relief when lying down.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions some pain relief when lying down.\"\n    },\n    {\n      \"text\": \"Severe osteoporosis can be characterized by back pain.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists back pain as a symptom.\"\n    },\n    {\n      \"text\": \"Severe osteoporosis can be characterized by loss of height over time with stooped posture.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists loss of height over time with stooped posture as a symptom.\"\n    },\n    {\n      \"text\": \"Severe osteoporosis can be characterized by frequent fractures of the vertebrae, wrists, hips, or other bones.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists fractures of vertebrae, wrists, hips, or other bones as symptoms.\"\n    },\n    {\n      \"text\": \"Osteoporosis can be a silent disease.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 3 state osteoporosis can be silent/has virtually no symptoms initially.\"\n    },\n    {\n      \"text\": \"Symptoms may not appear until significant bone damage has already occurred.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says osteoporosis has virtually no symptoms until severe bone damage has occurred.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 756,
+      "completion_tokens": 430,
+      "total_tokens": 1186,
+      "cost": 0.00034332,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00034332,
+        "upstream_inference_prompt_cost": 0.00017992,
+        "upstream_inference_completions_cost": 0.0001634
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 18.63311400002567
+}

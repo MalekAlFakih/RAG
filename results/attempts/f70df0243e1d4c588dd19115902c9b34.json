@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f70df0243e1d4c588dd19115902c9b34",
+  "started_utc": "2026-12-07T12:06:10.412823+00:00",
+  "raw_response": {
+    "id": "gen-1796645170-j1PVTLwmqjXwHzEfXoMf",
+    "object": "chat.completion",
+    "created": 1796645170,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Cut the sprouted potato into chunks with two or three eyes each, making sure to not break the long sprouts.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to cut large, sprouted potatoes into chunks with two or three eyes each, being careful to not break the long sprouts.\"\n    },\n    {\n      \"text\": \"Allow the cut ends to dry out overnight in a cool, dark location.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states to set the potato chunks in a cool, dark location overnight so the cut ends can dry out.\"\n    },\n    {\n      \"text\": \"Plant the potato chunks or whole potatoes in well-draining soil.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions planting in soil but does not specify it must be well-draining.\"\n    },\n    {\n      \"text\": \"Space them 24 to 36 inches apart.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to space rows apart by about 24 to 36 inches.\"\n    },\n    {\n      \"text\": \"Dig a trench about 4 inches wide and 6 to 8 inches deep.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 instructs to dig a trench about 4 inches wide and 6 to 8 inches deep.\"\n    },\n    {\n      \"text\": \"Place the potato pieces in the bottom of the trench with the sprouted side facing up.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to place the cubes into the bottom of the trench with the sprouted or eye side facing up.\"\n    },\n    {\n      \"text\": \"Cover the potatoes with a layer of compost and then replace the dirt on top of the plantings.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states to cover the potatoes with a layer of compost and then replace the dirt on top.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 920,
+      "completion_tokens": 440,
+      "total_tokens": 1360,
+      "cost": 0.00038144,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00038144,
+        "upstream_inference_prompt_cost": 0.00021424,
+        "upstream_inference_completions_cost": 0.0001672
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.98357469998882
+}

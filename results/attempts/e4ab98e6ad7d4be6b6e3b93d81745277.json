@@ -1,0 +1,51 @@
+{
+  "attempt_id": "e4ab98e6ad7d4be6b6e3b93d81745277",
+  "started_utc": "2026-12-07T11:53:27.338469+00:00",
+  "raw_response": {
+    "id": "gen-1796644428-DasVj47TlOEX9Yy8qsv3",
+    "object": "chat.completion",
+    "created": 1796644428,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer adds 'separating each chunk by about 6 to 8 inches' and 'dig a trench about 4 inches wide and 6 to 8 inches deep' as steps, but these details are from passage 3's general potato planting instructions, not specifically for sprouted potatoes. Passage 1's instructions for sprouted potatoes do not mention trench dimensions or spacing.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1036,
+      "completion_tokens": 93,
+      "total_tokens": 1129,
+      "cost": 0.00029638,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00029638,
+        "upstream_inference_prompt_cost": 0.00026104,
+        "upstream_inference_completions_cost": 3.534e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 28.451061799976742
+}

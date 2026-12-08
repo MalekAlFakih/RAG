@@ -1,0 +1,51 @@
+{
+  "attempt_id": "011340f9e9ec497189e43e40530249ea",
+  "started_utc": "2026-12-07T11:53:21.082146+00:00",
+  "raw_response": {
+    "id": "gen-1796644401-iTinGmKJ2HNm6JEDooSp",
+    "object": "chat.completion",
+    "created": 1796644401,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer states 'The average temperature in Tallahassee ranges from 32 to 56 degrees Fahrenheit during the months of January to December (passage 2).' Passage 2 only provides a table header with month abbreviations and no numerical temperature data, so this claim is unsupported by the evidence.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 603,
+      "completion_tokens": 77,
+      "total_tokens": 680,
+      "cost": 0.00017772,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017772,
+        "upstream_inference_prompt_cost": 0.00014846,
+        "upstream_inference_completions_cost": 2.926e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.870777999982238
+}

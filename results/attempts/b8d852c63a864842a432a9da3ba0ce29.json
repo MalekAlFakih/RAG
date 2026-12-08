@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b8d852c63a864842a432a9da3ba0ce29",
+  "started_utc": "2026-12-07T11:47:20.154763+00:00",
+  "raw_response": {
+    "id": "gen-1796644040-lF9HPkChTnAjHUTYs4Yh",
+    "object": "chat.completion",
+    "created": 1796644040,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Boil the potatoes until they are tender, which takes about 15 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says boil for about 15 minutes.\"\n    },\n    {\n      \"text\": \"Transfer the potatoes to an ice water bath to stop the cooking process and make them easier to peel.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says transfer to an ice water bath; passage 3 includes this step.\"\n    },\n    {\n      \"text\": \"Once the potatoes have cooled, use a knife to score the potatoes all the way around the center. This will help loosen the skin.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to score potatoes all the way around the center before boiling.\"\n    },\n    {\n      \"text\": \"Remove the potatoes from the ice water bath and swish them around in the water for a few seconds to cool them down further.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says swish around for a few seconds to cool.\"\n    },\n    {\n      \"text\": \"Remove the potatoes from the water and peel off the skin. The skin should come off easily, leaving you with perfectly peeled potatoes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 3 describe peeling after cooling.\"\n    },\n    {\n      \"text\": \"Time needed for peeling: 5 seconds per potato.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says 5 seconds to peel each cooked potato.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 738,
+      "completion_tokens": 358,
+      "total_tokens": 1096,
+      "cost": 0.00031128,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00031128,
+        "upstream_inference_prompt_cost": 0.00017524,
+        "upstream_inference_completions_cost": 0.00013604
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 11.633914700010791
+}

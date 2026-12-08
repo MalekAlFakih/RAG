@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b9a45c7ebea44ca68b6f5fe95efcbb10",
+  "started_utc": "2026-12-07T11:46:55.057139+00:00",
+  "raw_response": {
+    "id": "gen-1796644015-RI80O4MYnJVS46Ojm9CQ",
+    "object": "chat.completion",
+    "created": 1796644015,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Gravitational potential energy is energy stored in an object due to its vertical position or height.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states gravitational potential energy is stored due to vertical position or height.\"\n    },\n    {\n      \"text\": \"Elastic potential energy is energy stored in an object due to its stretching or compressing.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions elastic potential energy but does not describe it as due to stretching or compressing.\"\n    },\n    {\n      \"text\": \"Kinetic energy of an object depends on its mass and velocity.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says kinetic energy depends on mass and velocity.\"\n    },\n    {\n      \"text\": \"An airplane in flight is an example of kinetic energy.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 lists airplane in flight as an example.\"\n    },\n    {\n      \"text\": \"A baseball thrown by a pitcher is an example of kinetic energy.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 lists baseball thrown by pitcher as an example.\"\n    },\n    {\n      \"text\": \"A car moving is an example of kinetic energy.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 includes car moves as an example of kinetic energy.\"\n    },\n    {\n      \"text\": \"A ball rolling is an example of kinetic energy.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 includes ball rolls as an example of kinetic energy.\"\n    },\n    {\n      \"text\": \"An athlete running is an example of kinetic energy.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 includes athlete runs as an example of kinetic energy.\"\n    },\n    {\n      \"text\": \"A satellite in orbit is an example of kinetic energy.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 includes satellite in orbit as an example of kinetic energy.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 670,
+      "completion_tokens": 451,
+      "total_tokens": 1121,
+      "cost": 0.00032894,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00032894,
+        "upstream_inference_prompt_cost": 0.00015756,
+        "upstream_inference_completions_cost": 0.00017138
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.13910610001767
+}

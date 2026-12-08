@@ -1,0 +1,51 @@
+{
+  "attempt_id": "2aa1fa15f8f746139df32eac22c20d8e",
+  "started_utc": "2026-12-07T12:00:24.396368+00:00",
+  "raw_response": {
+    "id": "gen-1796644824-Nc0yI5noatbRXP7NxF88",
+    "object": "chat.completion",
+    "created": 1796644824,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"A hot water circulation pump can be used to circulate water through the hot water heater and ensure that hot water is always available.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states a pump circulates water through the water heater to ensure hot water is always available.\"\n    },\n    {\n      \"text\": \"The pump sends cooled water in the pipes back to the water heater through a return line.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says the pump sends cool water back to the water heater through a return line.\"\n    },\n    {\n      \"text\": \"The pump circulates the water through the water heater as needed to keep it hot.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 explicitly states a pump circulates this water through the water heater as needed to keep it hot.\"\n    },\n    {\n      \"text\": \"Demand systems can be controlled by the push of a button, a timer, or motion sensor to activate the pump and circulate the water.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states demand systems can be controlled by a push of a button, a timer, or motion sensor.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 609,
+      "completion_tokens": 278,
+      "total_tokens": 887,
+      "cost": 0.00024734,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00024734,
+        "upstream_inference_prompt_cost": 0.0001417,
+        "upstream_inference_completions_cost": 0.00010564
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.195954299997538
+}

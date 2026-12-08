@@ -1,0 +1,51 @@
+{
+  "attempt_id": "94f683c785364a1b9434a225b75eb6ab",
+  "started_utc": "2026-12-07T11:50:39.111870+00:00",
+  "raw_response": {
+    "id": "gen-1796644239-bv8xQVigomsmNjjUQ3mn",
+    "object": "chat.completion",
+    "created": 1796644239,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims Aristotle's Meteorologica mentioned Gemini over 300 years BC, but the evidence only says he observed an occulting star in Gemini, not that he first mentioned the constellation.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 557,
+      "completion_tokens": 53,
+      "total_tokens": 610,
+      "cost": 0.00015664,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00015664,
+        "upstream_inference_prompt_cost": 0.0001365,
+        "upstream_inference_completions_cost": 2.014e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 3.7676569999894127
+}

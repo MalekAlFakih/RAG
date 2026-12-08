@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f4f119d2466f4fef946c8adff3064267",
+  "started_utc": "2026-12-07T12:07:12.406587+00:00",
+  "raw_response": {
+    "id": "gen-1796645232-YhpCMhYOr4fYbvlredJj",
+    "object": "chat.completion",
+    "created": 1796645232,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Safety pins can be used to immobilize an arm by pinning the cuff of a long sleeve shirt to its chest to fashion a makeshift arm sling.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 explicitly states this use.\"\n    },\n    {\n      \"text\": \"Safety pins can be used to secure a bandana over a wounded and bleeding arm or leg.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 explicitly states this use.\"\n    },\n    {\n      \"text\": \"Safety pins can be used to help keep a severe wound closed in place of stitches in dire circumstances.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 explicitly states this use.\"\n    },\n    {\n      \"text\": \"Safety pins can be used for removing splinters in the wilderness.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 explicitly states this use.\"\n    },\n    {\n      \"text\": \"Safety pins can be used for fastening two pieces of fabric or clothing together.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 explicitly states this use.\"\n    },\n    {\n      \"text\": \"Safety pins can be used for holding a dressing or bandage in place.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention this specific use.\"\n    },\n    {\n      \"text\": \"Safety pins can be used for hanging a picture or ornament.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention this specific use.\"\n    },\n    {\n      \"text\": \"Safety pins can be used for repairing a ripped seam.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention this specific use.\"\n    },\n    {\n      \"text\": \"Safety pins can be used for closing openings on a backpack or tent.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention this specific use.\"\n    },\n    {\n      \"text\": \"Safety pins can be used for creating a makeshift fishing hook.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention this specific use.\"\n    },\n    {\n      \"text\": \"Safety pins can be used for making a simple tool for cutting or prying.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention this specific use.\"\n    },\n    {\n      \"text\": \"Safety pins can be used for creating a makeshift mirror or reflective surface.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention this specific use.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 919,
+      "completion_tokens": 563,
+      "total_tokens": 1482,
+      "cost": 0.00043624,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00043624,
+        "upstream_inference_prompt_cost": 0.0002223,
+        "upstream_inference_completions_cost": 0.00021394
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 23.38025769998785
+}

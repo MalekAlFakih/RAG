@@ -1,0 +1,51 @@
+{
+  "attempt_id": "399511ef5a8c413aaf45813f00309f1b",
+  "started_utc": "2026-12-07T11:47:54.241164+00:00",
+  "raw_response": {
+    "id": "gen-1796644074-lqHbkkSbDXJFqbJF547v",
+    "object": "chat.completion",
+    "created": 1796644074,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer's three steps are directly supported by evidence: returning/signing certificate (passage 2), proof of ownership and $75 fee (passage 2), and issuing new certificate (passage 1).\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 602,
+      "completion_tokens": 61,
+      "total_tokens": 663,
+      "cost": 0.00017138,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017138,
+        "upstream_inference_prompt_cost": 0.0001482,
+        "upstream_inference_completions_cost": 2.318e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 7.476427199988393
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "1f44a06da02342ecb072d7856107756c",
+  "started_utc": "2026-12-07T11:59:24.270912+00:00",
+  "raw_response": {
+    "id": "gen-1796644764-GBx2HkIaPEITCBH4Y4Mm",
+    "object": "chat.completion",
+    "created": 1796644764,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"The Windward Islands are located in the southeastern part of the Caribbean Sea.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 states: 'The Windward Islands are southeastern islands of the Caribbean.'\"\n        },\n        {\n            \"text\": \"The Windward Islands are exposed to the wind (\\\"windward\\\") of the northeast trade winds (northeasterlies).\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 and 3 both state they are exposed to the northeast trade winds.\"\n        },\n        {\n            \"text\": \"The Leeward Islands are located in the northwestern part of the Lesser Antilles.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states: 'The Leeward Islands are the northwestern islands of the Lesser Antilles.'\"\n        },\n        {\n            \"text\": \"The Leeward Islands are away from the wind (\\\"lee\\\").\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states: 'They’re called the Leeward Islands because they’re away from the wind (\\\"lee\\\").'\"\n        },\n        {\n            \"text\": \"The main difference is their exposure to the wind and the resulting climate.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 discusses differences in rain and wetness due to wind exposure.\"\n        },\n        {\n            \"text\": \"The Windward Islands get more rain and are wetter due to their exposure to the wind.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 states: 'windward gets more rain, is wetter.'\"\n        },\n        {\n            \"text\": \"The Leeward Islands are drier but still get rain.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 states: 'the leeward is... drier but still gets rain.'\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 619,
+      "completion_tokens": 430,
+      "total_tokens": 1049,
+      "cost": 0.0003077,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003077,
+        "upstream_inference_prompt_cost": 0.0001443,
+        "upstream_inference_completions_cost": 0.0001634
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 23.59182260002126
+}

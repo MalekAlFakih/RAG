@@ -1,0 +1,51 @@
+{
+  "attempt_id": "1a04b95ad2f94c859b5a97a9010533b8",
+  "started_utc": "2026-12-07T12:03:13.584422+00:00",
+  "raw_response": {
+    "id": "gen-1796644993-ISUzHfuotI4jpRujJNvH",
+    "object": "chat.completion",
+    "created": 1796644993,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Forest fires are beneficial to conifers like jack pines because they help in the regeneration of the forest.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states fire is the mechanism by which the forest is continually regenerated.\"\n    },\n    {\n      \"text\": \"Fires consume dead and decaying vegetation, clearing the way for new growth.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says fires consume dead, decaying vegetation, clearing the way for new growth.\"\n    },\n    {\n      \"text\": \"Jack pines rely on fire to spread their seeds.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states some species, such as jack pine, rely on fire to spread seeds.\"\n    },\n    {\n      \"text\": \"Jack pines produce seratonous (resin-filled) cones that remain dormant until a fire occurs and melts the resin, causing the cones to open and the seeds to fall or blow out.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence describes seratonous cones that open when fire melts resin, releasing seeds.\"\n    },\n    {\n      \"text\": \"Fires can disrupt the growth of other trees like spruce, providing an advantage to the more fire-tolerant jack pines and allowing them to proliferate.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says fire disturbs the cycle, letting fire-tolerant jack pines regain advantage and proliferate.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 649,
+      "completion_tokens": 322,
+      "total_tokens": 971,
+      "cost": 0.00027446,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027446,
+        "upstream_inference_prompt_cost": 0.0001521,
+        "upstream_inference_completions_cost": 0.00012236
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.549735500011593
+}

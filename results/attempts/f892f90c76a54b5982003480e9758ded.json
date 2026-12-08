@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f892f90c76a54b5982003480e9758ded",
+  "started_utc": "2026-12-07T11:49:20.584217+00:00",
+  "raw_response": {
+    "id": "gen-1796644160-u9AjGU8WYQxKgTyV90h7",
+    "object": "chat.completion",
+    "created": 1796644160,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Red urine indicates the presence of blood in the urine.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states red urine is a sign of blood in urine.\"\n    },\n    {\n      \"text\": \"Blood in urine can be a sign of something serious like an infection or cancer.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says blood can be a sign of serious issues like infection or cancer.\"\n    },\n    {\n      \"text\": \"Deep purple urine is associated with porphyria.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states deep purple urine identifies porphyria.\"\n    },\n    {\n      \"text\": \"Porphyria is a rare inherited disorder of red blood cells.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 describes porphyria as a rare inherited disorder of red blood cells.\"\n    },\n    {\n      \"text\": \"Certain foods and medications can also change urine color.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says pigments in foods/medications may change urine color.\"\n    },\n    {\n      \"text\": \"The normal color of urine is pale yellow.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states the normal urine color is pale yellow.\"\n    },\n    {\n      \"text\": \"Pale yellow color is due to the pigment urochrome.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says the pale yellow color is due to urochrome.\"\n    },\n    {\n      \"text\": \"Urine color can be altered in cases of kidney diseases.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says urine color is altered in kidney diseases.\"\n    },\n    {\n      \"text\": \"Kidney diseases involve malfunctioning filtration and selective re-absorption stages.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states kidney diseases involve malfunctioning filtration/re-absorption.\"\n    },\n    {\n      \"text\": \"Changes in urine color can be caused by kidney diseases.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says urine color is altered in kidney diseases.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 646,
+      "completion_tokens": 495,
+      "total_tokens": 1141,
+      "cost": 0.00033942,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00033942,
+        "upstream_inference_prompt_cost": 0.00015132,
+        "upstream_inference_completions_cost": 0.0001881
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 24.184906399983447
+}

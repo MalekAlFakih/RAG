@@ -1,0 +1,51 @@
+{
+  "attempt_id": "6565edaf9d464d12be50fcb699a6b909",
+  "started_utc": "2026-12-07T11:53:58.684797+00:00",
+  "raw_response": {
+    "id": "gen-1796644438-RYYE0MIhBc20Kk2kJhzj",
+    "object": "chat.completion",
+    "created": 1796644438,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"unsupported\": false,\n    \"explanation\": \"The answer states that the normal BNP level is not mentioned in the passages and abstains from providing a factual assertion, which is consistent with the evidence.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 611,
+      "completion_tokens": 47,
+      "total_tokens": 658,
+      "cost": 0.0001684,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001684,
+        "upstream_inference_prompt_cost": 0.00015054,
+        "upstream_inference_completions_cost": 1.786e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 2.1516106999770273
+}

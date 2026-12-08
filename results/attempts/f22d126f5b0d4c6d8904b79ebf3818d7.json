@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f22d126f5b0d4c6d8904b79ebf3818d7",
+  "started_utc": "2026-12-07T12:02:37.631863+00:00",
+  "raw_response": {
+    "id": "gen-1796644957-DQcAj5Lj92n289fTr9t4",
+    "object": "chat.completion",
+    "created": 1796644957,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims precipitation averages 50-60 inches per year, but the evidence only provides specific records (e.g., 57.65 inches in 1876) and no average. It also states snowfall averages 20-30 inches, which is not supported by the evidence.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 619,
+      "completion_tokens": 73,
+      "total_tokens": 692,
+      "cost": 0.00018036,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00018036,
+        "upstream_inference_prompt_cost": 0.00015262,
+        "upstream_inference_completions_cost": 2.774e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 6.1760164000152145
+}

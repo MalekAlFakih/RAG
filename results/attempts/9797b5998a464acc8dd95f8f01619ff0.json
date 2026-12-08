@@ -1,0 +1,51 @@
+{
+  "attempt_id": "9797b5998a464acc8dd95f8f01619ff0",
+  "started_utc": "2026-12-07T12:03:52.067548+00:00",
+  "raw_response": {
+    "id": "gen-1796645032-LYvqEZpzI6iVj86AWStJ",
+    "object": "chat.completion",
+    "created": 1796645032,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Necrotizing fasciitis is caused primarily by bacteria.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states it is caused by bacteria in the vast majority of cases.\"\n    },\n    {\n      \"text\": \"Specifically group A beta-hemolytic streptococci, also known as Streptococcus pyogenes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 confirm group A streptococcus is a common cause.\"\n    },\n    {\n      \"text\": \"This is the same bacteria that causes strep throat, impetigo, and rheumatic fever.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states group A streptococcus causes strep throat, impetigo, and rheumatic fever.\"\n    },\n    {\n      \"text\": \"Other bacteria types, such as staphylococcus, are also associated with the disease.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions staphylococcus and others have been associated.\"\n    },\n    {\n      \"text\": \"The bacteria infect the superficial fascia, a layer of connective tissue below the skin.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states bacteria infect the superficial fascia below the skin.\"\n    },\n    {\n      \"text\": \"Prior trauma, such as a cut or scrape, insect bite, burn, or needle puncture wound can serve as a source of infection.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 lists these as history of prior trauma.\"\n    },\n    {\n      \"text\": \"Surgical incision sites and various surgical procedures can serve as a source of infection.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states surgical sites and procedures may serve as a source.\"\n    },\n    {\n      \"text\": \"In rare cases, fungi can lead to this condition.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says fungi can rarely lead to this condition.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 831,
+      "completion_tokens": 447,
+      "total_tokens": 1278,
+      "cost": 0.00036928,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00036928,
+        "upstream_inference_prompt_cost": 0.00019942,
+        "upstream_inference_completions_cost": 0.00016986
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 19.323280299984617
+}

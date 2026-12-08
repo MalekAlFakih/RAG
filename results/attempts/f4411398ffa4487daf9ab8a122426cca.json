@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f4411398ffa4487daf9ab8a122426cca",
+  "started_utc": "2026-12-07T11:56:45.941854+00:00",
+  "raw_response": {
+    "id": "gen-1796644608-J8Eq7zWj3j6G0bJD5Qad",
+    "object": "chat.completion",
+    "created": 1796644608,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To properly wash wine glasses, you should scrub them by hand as it's the safest cleaning method.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'The safest cleaning method for your wine glasses is to scrub them by hand.'\"\n    },\n    {\n      \"text\": \"First, lay a towel in the sink before filling it with hot water.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Lay a towel in the sink before filling with hot water.'\"\n    },\n    {\n      \"text\": \"Wash one wine glass at a time to avoid damage.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Wash one wine glass at a time to avoid damage.'\"\n    },\n    {\n      \"text\": \"Use a small amount of detergent only where it's needed -- in the bottom of the glass and around the rim.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'use a small amount of detergent and use it only where it's needed -- in the bottom of the glass and around the rim.'\"\n    },\n    {\n      \"text\": \"To clean the inside of a glass, use a stemware brush with soft-foam bristles.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'To clean the inside of a glass, use a stemware brush with soft-foam bristles.'\"\n    },\n    {\n      \"text\": \"If hot water and mild detergent can’t get your glasses clean, use baking soda to remove any stubborn wine residue.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'If hot water and mild detergent can’t get your glasses clean, use baking soda to remove any stubborn wine residue.'\"\n    },\n    {\n      \"text\": \"Dissolve a small amount of soda with hot water and let it stand in the glass for a few minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Dissolve a small amount of soda with hot water and let it stand in the glass for a few minutes.'\"\n    },\n    {\n      \"text\": \"The soda will dissolve any residual wine adhering to the glass.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'The soda will dissolve any residual wine adhering to the glass.'\"\n    },\n    {\n      \"text\": \"Cradle the bowl of the glass in one hand while washing to protect the stem.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Cradle the bowl of the glass in one hand while washing to protect the stem.'\"\n    },\n    {\n      \"text\": \"After rinsing thoroughly with hot water, dry the wine glasses with a smooth lint-free cloth, such as a microfiber or flour sack towel.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'After rinsing thoroughly with hot water, dry the wine glasses with a smooth lint-free cloth, such as a microfiber or flour sack towel.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 725,
+      "completion_tokens": 693,
+      "total_tokens": 1418,
+      "cost": 0.0004352,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004352,
+        "upstream_inference_prompt_cost": 0.00017186,
+        "upstream_inference_completions_cost": 0.00026334
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 26.396844900009455
+}

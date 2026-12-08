@@ -1,0 +1,51 @@
+{
+  "attempt_id": "98467788e7074ecb80e23f66443bea99",
+  "started_utc": "2026-12-07T12:06:11.768927+00:00",
+  "raw_response": {
+    "id": "gen-1796645171-JehAH5BVvUO8VhSn64YK",
+    "object": "chat.completion",
+    "created": 1796645171,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"It is difficult to determine what the normal range of brain natriuretic peptide (BNP) levels would be.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states normal values are just a guide, implying no precise range is given.\"\n    },\n    {\n      \"text\": \"BNP values tend to increase with age.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 explicitly states BNP values tend to increase with age.\"\n    },\n    {\n      \"text\": \"BNP values are higher in women than men.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 explicitly states BNP values are higher in women than men.\"\n    },\n    {\n      \"text\": \"BNP is primarily used to check for heart failure.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states the BNP test is used to check for heart failure.\"\n    },\n    {\n      \"text\": \"BNP levels can vary depending on factors such as a person's age, gender, and medical condition.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions age and gender; medical condition is implied by heart failure context.\"\n    },\n    {\n      \"text\": \"A doctor would typically use a BNP test to diagnose heart failure.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 and 3 state the test is for heart failure diagnosis.\"\n    },\n    {\n      \"text\": \"A doctor would take into account other relevant factors in interpreting the results.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 notes normal values are a guide, implying other factors matter.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 761,
+      "completion_tokens": 383,
+      "total_tokens": 1144,
+      "cost": 0.00032676,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00032676,
+        "upstream_inference_prompt_cost": 0.00018122,
+        "upstream_inference_completions_cost": 0.00014554
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 11.771507099998416
+}

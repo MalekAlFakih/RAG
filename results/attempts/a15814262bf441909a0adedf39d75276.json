@@ -1,0 +1,51 @@
+{
+  "attempt_id": "a15814262bf441909a0adedf39d75276",
+  "started_utc": "2026-12-07T11:50:54.665011+00:00",
+  "raw_response": {
+    "id": "gen-1796644254-sBqmNVyqSle3XJKbKUtZ",
+    "object": "chat.completion",
+    "created": 1796644254,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To build a lean-to shed, start by preparing the site with a 4\\\" layer of compacted gravel.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'Prepare the site with a 4″ layer of compacted gravel.'\"\n    },\n    {\n      \"text\": \"Cut two 4 x 4 skids to a length of 70 2/4\\\".\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'Cut the two 4 x 4 skids at 70 2/4″.'\"\n    },\n    {\n      \"text\": \"Set and level them according to the shed building plans.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'Set and level the skids following the shed building plans.'\"\n    },\n    {\n      \"text\": \"Cut two 2 x 6 rim joists at 7 3/4\\\".\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'Cut two 2 x 6 rim joists at 7 3/4 ”.'\"\n    },\n    {\n      \"text\": \"Cut six joists at 44 3/4\\\".\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'six joists at 44 3/4″.'\"\n    },\n    {\n      \"text\": \"Assemble the floor and place it on the skids as indicated in the floor framing section of the plans.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'Assemble the floor and set it on the skids as shown in the floor framing section of the lean to shed plans.'\"\n    },\n    {\n      \"text\": \"Check for squareness and anchor the frame to the skids with four joist clip angles.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'Check for square, and then anchor the frame to the skids with four joist clip angles.'\"\n    },\n    {\n      \"text\": \"Cut two more 4 x 4s to a length of 6 feet for the skids.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'Cut two pressure-treated 4 by 4s to a length of 6 feet for the skids.'\"\n    },\n    {\n      \"text\": \"When the frame is square, toenail the floor joists to the skids.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'when square, toenail the floor joists to the skids.'\"\n    },\n    {\n      \"text\": \"Attach 3/4-inch tongue-and-groove plywood flooring onto the frame.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'Attach 3/4-inch tongue-and-groove plywood flooring onto the frame.'\"\n    },\n    {\n      \"text\": \"The walls for the shed are constructed separately and then raised onto the frame.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'The walls for the shed are constructed separately and then raised onto the frame.'\"\n    },\n    {\n      \"text\": \"The size of the shed can be adjusted as needed.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'You can easily expand its dimensions in increments of 2 or 4 feet.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 788,
+      "completion_tokens": 783,
+      "total_tokens": 1571,
+      "cost": 0.00048578,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00048578,
+        "upstream_inference_prompt_cost": 0.00018824,
+        "upstream_inference_completions_cost": 0.00029754
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 28.281155600008788
+}

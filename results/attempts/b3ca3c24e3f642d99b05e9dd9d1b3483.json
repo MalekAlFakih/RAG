@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b3ca3c24e3f642d99b05e9dd9d1b3483",
+  "started_utc": "2026-12-07T11:46:13.135726+00:00",
+  "raw_response": {
+    "id": "gen-1796643973-xYUPSH5AOz0pcdJGafue",
+    "object": "chat.completion",
+    "created": 1796643973,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"Start by applying a layer of molding paste, which dries white.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence states: 'Apply a layer of molding paste, which dries white.'\"\n        },\n        {\n            \"text\": \"Mix in a rust or dull color, such as yellow ochre or paynes grey.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence states: 'Mix in a rust or dull color, such as yellow ochre or paynes grey.'\"\n        },\n        {\n            \"text\": \"Use a palette knife to spread the mixture over the canvas and let it dry.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence states: 'Use a palette knife to spread the mixture over the canvas and let dry.'\"\n        },\n        {\n            \"text\": \"Once the first layer dries, use a stencil to create an embossed design with the remaining molding paste mixture.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence states: 'Patty uses a stencil to create an embossed design with the remaining molding paste mixture.'\"\n        },\n        {\n            \"text\": \"After that, apply a layer of blue paint and let it dry.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence states: 'Spread a layer of blue paint and dry this.'\"\n        },\n        {\n            \"text\": \"Next, use a palette knife to spread on acrylic gel medium thinly and let it dry.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence states: 'Use a palette knife to spread on acrylic gel medium thinly, and let this dry also.'\"\n        },\n        {\n            \"text\": \"Then, paint a thin layer with burnt seanna or an approximate color.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence states: 'Paint a thin layer with burnt seanna or an approximate color.'\"\n        },\n        {\n            \"text\": \"Finally, dab this with a paper towel or cloth to remove excess paint.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence states: 'Dab this with a paper towel or cloth to remove excess paint.'\"\n        },\n        {\n            \"text\": \"Repeat these steps until you achieve the desired antique effect.\",\n            \"supported\": false,\n            \"explanation\": \"Evidence does not mention repeating steps.\"\n        },\n        {\n            \"text\": \"If you want a more realistic antique look, you can also use techniques such as sanding, distressing, or applying wax or varnish to your wood piece after painting.\",\n            \"supported\": false,\n            \"explanation\": \"Evidence mentions distressing and staining, but not sanding, wax, or varnish in this context.\"\n        }\n    ],\n    \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 978,
+      "completion_tokens": 594,
+      "total_tokens": 1572,
+      "cost": 0.00046336,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00046336,
+        "upstream_inference_prompt_cost": 0.00023764,
+        "upstream_inference_completions_cost": 0.00022572
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 29.486034800007474
+}

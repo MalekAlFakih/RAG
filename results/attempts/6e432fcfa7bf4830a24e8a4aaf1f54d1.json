@@ -1,0 +1,51 @@
+{
+  "attempt_id": "6e432fcfa7bf4830a24e8a4aaf1f54d1",
+  "started_utc": "2026-12-07T12:08:24.899639+00:00",
+  "raw_response": {
+    "id": "gen-1796645304-ZxhmwsCj5p31Yi1ksFyu",
+    "object": "chat.completion",
+    "created": 1796645304,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims vinegar can be used to 'clean a dog's ears by using apple cider vinegar' and 'remove fleas using a flea comb after bathing a dog in an apple cider vinegar soap mixture.' The evidence only supports cleaning ears with ACV as a rinse and using a flea comb after an ACV-soap bath, but does not specify apple cider vinegar for cleaning ears or that the soap mixture includes ACV for flea removal.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 657,
+      "completion_tokens": 104,
+      "total_tokens": 761,
+      "cost": 0.00020202,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020202,
+        "upstream_inference_prompt_cost": 0.0001625,
+        "upstream_inference_completions_cost": 3.952e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 11.470669600006659
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "5e7e353c1d1244d6a599e52313d7736c",
+  "started_utc": "2026-12-07T11:53:07.567877+00:00",
+  "raw_response": {
+    "id": "gen-1796644387-5ecjskKmXgZRabPTnzzN",
+    "object": "chat.completion",
+    "created": 1796644387,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Hiking promotes mental health\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Outdoor Hiking Promotes Mental Health.'\"\n    },\n    {\n      \"text\": \"Hiking increases levels of vitamin D\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Being exposed to sunshine will also increase your levels of vitamin D.'\"\n    },\n    {\n      \"text\": \"Hiking has cardiovascular benefits\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Hiking is a cardiovascular activity... and thus has benefits for your cardiovascular system.'\"\n    },\n    {\n      \"text\": \"Hiking reduces the risk of heart disease\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'reducing the chances of heart disease.'\"\n    },\n    {\n      \"text\": \"Hiking increases overall fitness\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'increasing your overall fitness.'\"\n    },\n    {\n      \"text\": \"Hiking has a positive impact on combating symptoms of stress and anxiety\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'hiking has a positive impact on combating the symptoms of stress and anxiety.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 557,
+      "completion_tokens": 307,
+      "total_tokens": 864,
+      "cost": 0.00024484,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00024484,
+        "upstream_inference_prompt_cost": 0.00012818,
+        "upstream_inference_completions_cost": 0.00011666
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 19.25605260001612
+}

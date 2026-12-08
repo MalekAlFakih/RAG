@@ -1,0 +1,51 @@
+{
+  "attempt_id": "50886620ca4043de8b33f0ed8742f853",
+  "started_utc": "2026-12-07T12:04:37.294195+00:00",
+  "raw_response": {
+    "id": "gen-1796645077-JFjzS9Xvi47hSXbCESi2",
+    "object": "chat.completion",
+    "created": 1796645077,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"PSA levels refer to the measurement of prostate-specific antigen in a man's blood.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'The PSA test measures the level of PSA in a man’s blood.'\"\n    },\n    {\n      \"text\": \"Elevated PSA levels can indicate various conditions such as prostate cancer, prostatitis, or an enlarged prostate.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'Elevated PSA levels may indicate prostate cancer, a noncancerous condition such as prostatitis, or an enlarged prostate.'\"\n    },\n    {\n      \"text\": \"The PSA test is used to monitor the progression of prostate cancer.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'the PSA test was originally approved by the FDA in 1986 to monitor the progression of prostate cancer.'\"\n    },\n    {\n      \"text\": \"The PSA test is reported in nanograms of PSA per milliliter of blood.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'The results are usually reported as nanograms of PSA per milliliter (ng/mL) of blood.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 713,
+      "completion_tokens": 281,
+      "total_tokens": 994,
+      "cost": 0.00027552,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027552,
+        "upstream_inference_prompt_cost": 0.00016874,
+        "upstream_inference_completions_cost": 0.00010678
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 11.957155699987197
+}

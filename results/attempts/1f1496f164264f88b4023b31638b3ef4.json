@@ -1,0 +1,51 @@
+{
+  "attempt_id": "1f1496f164264f88b4023b31638b3ef4",
+  "started_utc": "2026-12-07T11:49:38.136275+00:00",
+  "raw_response": {
+    "id": "gen-1796644178-K3J0nIkAGx7qMtuQ7hCg",
+    "object": "chat.completion",
+    "created": 1796644178,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To execute a skill move while standing, press and hold the LT button and then tap the RB button.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Ball Juggle (while standing) — LT (hold) + RB (tap).'\"\n    },\n    {\n      \"text\": \"This will allow your player to perform various skill moves such as flip fouls, step-overs, and heel-to-heel turns.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not list flip fouls, step-overs, or heel-to-heel turns as examples for this button combination.\"\n    },\n    {\n      \"text\": \"You can find more tutorials and guides on executing skill moves in FIFA 16 by visiting the official website or watching video tutorials available online.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions video guides; passage 3 mentions a complete guide with tutorial videos.\"\n    },\n    {\n      \"text\": \"Additionally, the complete FIFA 16 Skill Moves guide with a list and tutorial videos can be found on the official website.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Take a look at the complete FIFA 16 Skill Moves guide with a list and tutorial videos...'\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 625,
+      "completion_tokens": 300,
+      "total_tokens": 925,
+      "cost": 0.00025154,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025154,
+        "upstream_inference_prompt_cost": 0.00013754,
+        "upstream_inference_completions_cost": 0.000114
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 18.287402099987958
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "da5a109eab834d7397a0daae0cefe27b",
+  "started_utc": "2026-12-07T11:53:30.245710+00:00",
+  "raw_response": {
+    "id": "gen-1796644410-Px7BDcddaUQw48WBJyjy",
+    "object": "chat.completion",
+    "created": 1796644410,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"SMS allows sending only text messages.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states SMS sends up to 160 characters; passage 2 says it's restricted to text-only.\"\n    },\n    {\n      \"text\": \"MMS enables sending multimedia content such as images, videos, audio, and combinations of these.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says MMS can include pictures, video, or audio; passage 3 says pictures, sounds, videos, text, or combinations.\"\n    },\n    {\n      \"text\": \"MMS messages can have a larger size limit of up to 300 KB.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states MMS can carry content up to 300KB.\"\n    },\n    {\n      \"text\": \"SMS messages are limited to 160 characters or less.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says SMS can send up to 160 characters.\"\n    },\n    {\n      \"text\": \"MMS supports sending multimedia content.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 3 describe MMS sending pictures, video, audio, etc.\"\n    },\n    {\n      \"text\": \"SMS only allows text messages.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says SMS is restricted to text-only; passage 3 says SMS only allows text.\"\n    },\n    {\n      \"text\": \"MMS allows message extensions in formats like WAV, JPEG, and GIF.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions extensions of WAV, JPEG, Gif for MMS.\"\n    },\n    {\n      \"text\": \"SMS does not allow message extensions in formats like WAV, JPEG, and GIF.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence only describes SMS as text-only, implying no such extensions.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 849,
+      "completion_tokens": 444,
+      "total_tokens": 1293,
+      "cost": 0.00037282,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00037282,
+        "upstream_inference_prompt_cost": 0.0002041,
+        "upstream_inference_completions_cost": 0.00016872
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 26.645881400007056
+}

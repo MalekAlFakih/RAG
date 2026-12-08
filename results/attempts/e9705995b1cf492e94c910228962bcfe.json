@@ -1,0 +1,51 @@
+{
+  "attempt_id": "e9705995b1cf492e94c910228962bcfe",
+  "started_utc": "2026-12-07T12:01:59.589550+00:00",
+  "raw_response": {
+    "id": "gen-1796644919-v0Uhcv7xGRopO5lXQHRI",
+    "object": "chat.completion",
+    "created": 1796644919,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Preheat the oven to 300 degrees F (150 degrees C).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 specify 300°F; passage 1 also gives 150°C.\"\n    },\n    {\n      \"text\": \"Push torn pieces of bread or chunks of white bread through the shredding disk of a food processor to make coarse crumbs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions torn pieces; passage 2 mentions chunks of white bread.\"\n    },\n    {\n      \"text\": \"Spread the crumbs on a baking sheet.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 both instruct to spread crumbs on a baking sheet.\"\n    },\n    {\n      \"text\": \"Bake in preheated oven until crumbs are dry but not toasted, 6 to 8 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 state bake until dry but not toasted, 6-8 minutes.\"\n    },\n    {\n      \"text\": \"Shake the sheet twice during baking to evenly dry the crumbs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 mention shaking the sheet twice during baking.\"\n    },\n    {\n      \"text\": \"Remove from the oven and cool completely.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states remove from oven and cool completely.\"\n    },\n    {\n      \"text\": \"You can transfer them to an airtight container and keep them at room temperature for up to 2 weeks.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says transfer to airtight container, store at room temperature up to 2 weeks.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 891,
+      "completion_tokens": 399,
+      "total_tokens": 1290,
+      "cost": 0.00035832,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035832,
+        "upstream_inference_prompt_cost": 0.0002067,
+        "upstream_inference_completions_cost": 0.00015162
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 27.128034700028365
+}

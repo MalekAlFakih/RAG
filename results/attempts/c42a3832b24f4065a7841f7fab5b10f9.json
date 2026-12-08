@@ -1,0 +1,51 @@
+{
+  "attempt_id": "c42a3832b24f4065a7841f7fab5b10f9",
+  "started_utc": "2026-12-07T12:01:51.543113+00:00",
+  "raw_response": {
+    "id": "gen-1796644911-WRhkpdl3BuPMfR932Sg4",
+    "object": "chat.completion",
+    "created": 1796644911,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"Severe osteoporosis refers to a condition where there is significant bone density loss.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 states osteoporosis involves bones weakened by bone density loss.\"\n        },\n        {\n            \"text\": \"Severe osteoporosis leads to symptoms such as sudden and severe back pain.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 mentions sudden, severe back pain as a sign of weak bones.\"\n        },\n        {\n            \"text\": \"Severe osteoporosis leads to symptoms such as loss of height.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 lists loss of height as a symptom of osteoporosis.\"\n        },\n        {\n            \"text\": \"Severe osteoporosis leads to an increased risk of fractures.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 states fractures occur due to weakened bones.\"\n        },\n        {\n            \"text\": \"Severe osteoporosis leads to fractures particularly in the spine, hips, and wrists.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 specifies fractures in vertebrae, hips, and wrists.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 723,
+      "completion_tokens": 261,
+      "total_tokens": 984,
+      "cost": 0.00027052,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027052,
+        "upstream_inference_prompt_cost": 0.00017134,
+        "upstream_inference_completions_cost": 9.918e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 10.279675199999474
+}

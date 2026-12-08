@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f5a1f32f356445f5a49563cabf5374ea",
+  "started_utc": "2026-12-07T12:05:39.517246+00:00",
+  "raw_response": {
+    "id": "gen-1796645139-jykZSfVtk0HCIReW3kU6",
+    "object": "chat.completion",
+    "created": 1796645139,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Open Print Manager or Printers folder.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions using Print Manager or Printers folder to remove a printer.\"\n    },\n    {\n      \"text\": \"Close Print Manager or the Printers folder.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to close Print Manager or the Printers folder.\"\n    },\n    {\n      \"text\": \"Stop and restart the Spooler Service.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 instructs to stop and restart the Spooler Service.\"\n    },\n    {\n      \"text\": \"Remove the printer from the devices list.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states to remove the printer from the devices list.\"\n    },\n    {\n      \"text\": \"Uninstall any Windows print drivers using Windows Devices and Printers.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to uninstall any Windows print drivers using Windows Devices and Printers.\"\n    },\n    {\n      \"text\": \"Disconnect the USB cable from the printer, turn it off and on again, and ensure it is in a ready state.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 includes disconnecting USB, turning printer off/on, ensuring ready state.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 765,
+      "completion_tokens": 315,
+      "total_tokens": 1080,
+      "cost": 0.00029364,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00029364,
+        "upstream_inference_prompt_cost": 0.00017394,
+        "upstream_inference_completions_cost": 0.0001197
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 12.651653900014935
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "a6494aa4796048c18799a807fe5d7c97",
+  "started_utc": "2026-12-07T11:56:12.925486+00:00",
+  "raw_response": {
+    "id": "gen-1796644572-AyWVX4iUYfiXzsfC1ZMJ",
+    "object": "chat.completion",
+    "created": 1796644572,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"If your Sperrys get wet, it's usually not a big deal.\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 states getting topsiders wet is no big deal.\"\n    },\n    {\n      \"text\": \"If they are light tan, water might stain them.\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 says water might stain light tan ones.\"\n    },\n    {\n      \"text\": \"If you washed your Sperrys with detergent, it's important to use a leather conditioner afterwards.\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 says using conditioner is especially important if washed with detergent.\"\n    },\n    {\n      \"text\": \"Detergent can dry the leather out.\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 states detergent has a tendency to dry leather out.\"\n    },\n    {\n      \"text\": \"The conditioner helps to revitalize the leather by infusing moisture back into it.\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 says conditioner revitalizes leather by infusing moisture back.\"\n    },\n    {\n      \"text\": \"For stains, you can use a suede bar & leather brush.\",\n      \"supported\": true,\n      \"explanation\": \"passage 3 mentions using a suede bar & leather brush for stains.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 562,
+      "completion_tokens": 312,
+      "total_tokens": 874,
+      "cost": 0.00024804,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00024804,
+        "upstream_inference_prompt_cost": 0.00012948,
+        "upstream_inference_completions_cost": 0.00011856
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 16.924843999993755
+}

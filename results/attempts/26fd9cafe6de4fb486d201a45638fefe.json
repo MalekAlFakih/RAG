@@ -1,0 +1,51 @@
+{
+  "attempt_id": "26fd9cafe6de4fb486d201a45638fefe",
+  "started_utc": "2026-12-07T12:01:31.606406+00:00",
+  "raw_response": {
+    "id": "gen-1796644891-4ynye94TBON8VQh6SCQG",
+    "object": "chat.completion",
+    "created": 1796644891,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"Passage 1 explicitly states that some states use winner-take-all and others use proportional allocation, directly supporting the answer.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 403,
+      "completion_tokens": 41,
+      "total_tokens": 444,
+      "cost": 7.876e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 320,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 7.876e-05,
+        "upstream_inference_prompt_cost": 6.318e-05,
+        "upstream_inference_completions_cost": 1.558e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 3.4804657000058796
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "53930ff87fcf41648004cba2686706da",
+  "started_utc": "2026-12-07T11:54:00.851019+00:00",
+  "raw_response": {
+    "id": "gen-1796644440-hjt0whQXQInsYTxMWX0r",
+    "object": "chat.completion",
+    "created": 1796644440,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"A crab trap is a large square metal cage with a system of nets inside.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'The crab pot uses a system of nets inside a large metal cage made of wire or flat metal mesh.'\"\n    },\n    {\n      \"text\": \"Crabs enter through a narrow slit at the top.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 1 says the slit is about 2 feet into the pot, not at the top; crabs crawl up leads to it.\"\n    },\n    {\n      \"text\": \"To set the trap, the ends with lead-ins are placed in the water.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions 'Two ends have lead-ins' and describes crabs crawling up them, implying placement.\"\n    },\n    {\n      \"text\": \"Crabs are attracted to the free meal offered by the trap.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says crabs realize they must crawl up to get to 'their free meal.'\"\n    },\n    {\n      \"text\": \"The Alaska Department of Fish and Game recommends using king crab pots that range from 6 by 6 feet to 8 by 8 feet with heights between 2 and 3 feet.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 3 reports these dimensions but does not state the ADFG recommends them; it describes general ranges.\"\n    },\n    {\n      \"text\": \"Over time, these mechanisms may disable the trap, preventing it from ghost fishing.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions biodegradable mechanisms disable pots over time, preventing ghost fishing.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 761,
+      "completion_tokens": 391,
+      "total_tokens": 1152,
+      "cost": 0.0003298,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003298,
+        "upstream_inference_prompt_cost": 0.00018122,
+        "upstream_inference_completions_cost": 0.00014858
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.78833919999306
+}

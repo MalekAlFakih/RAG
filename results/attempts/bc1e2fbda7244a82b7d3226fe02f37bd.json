@@ -1,0 +1,51 @@
+{
+  "attempt_id": "bc1e2fbda7244a82b7d3226fe02f37bd",
+  "started_utc": "2026-12-07T11:51:56.802534+00:00",
+  "raw_response": {
+    "id": "gen-1796644337-skbjc7XFSLVyVq5okSQd",
+    "object": "chat.completion",
+    "created": 1796644337,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The average cost to install a second floor in a house cannot be determined from the provided passages.\",\n      \"supported\": true,\n      \"explanation\": \"The passages give cost ranges for specific projects but no overall average for a second floor.\"\n    },\n    {\n      \"text\": \"The passages provide information on carpet installation costs, deck construction costs, and the cost of building a second story.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 discusses second story costs, passage 2 discusses carpet installation, passage 3 discusses deck costs.\"\n    },\n    {\n      \"text\": \"The passages do not provide an overall average cost for installing a second floor.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 gives a per-square-foot range but not a single average figure.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 762,
+      "completion_tokens": 193,
+      "total_tokens": 955,
+      "cost": 0.00025482,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025482,
+        "upstream_inference_prompt_cost": 0.00018148,
+        "upstream_inference_completions_cost": 7.334e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 29.340754200005904
+}

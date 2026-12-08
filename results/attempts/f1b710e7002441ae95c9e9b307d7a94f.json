@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f1b710e7002441ae95c9e9b307d7a94f",
+  "started_utc": "2026-12-07T11:52:35.358667+00:00",
+  "raw_response": {
+    "id": "gen-1796644355-mG8hxnNvlBkztXxaHQEn",
+    "object": "chat.completion",
+    "created": 1796644355,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Safety pins in a first aid box are used for immobilizing an arm by pinning the cuff of a long sleeve shirt to its chest to fashion a makeshift arm sling.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states safety pins can immobilize an arm by pinning a shirt cuff to the chest for a sling.\"\n    },\n    {\n      \"text\": \"Safety pins in a first aid box are used for securing a bandana over a wounded and bleeding arm or leg.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states safety pins can secure a bandana over a wounded, bleeding arm or leg.\"\n    },\n    {\n      \"text\": \"Safety pins in a first aid box are used for helping keep a severe wound closed in place of stitches in dire circumstances.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states safety pins can help keep a severe wound closed instead of stitches.\"\n    },\n    {\n      \"text\": \"Safety pins in a first aid box are used for removing splinters.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states the author has removed splinters using a safety pin.\"\n    },\n    {\n      \"text\": \"Safety pins are useful in providing temporary solutions for injuries and wounds in emergency situations.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence describes uses for injuries, implying temporary emergency solutions.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 783,
+      "completion_tokens": 314,
+      "total_tokens": 1097,
+      "cost": 0.00030626,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030626,
+        "upstream_inference_prompt_cost": 0.00018694,
+        "upstream_inference_completions_cost": 0.00011932
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 15.997599599999376
+}

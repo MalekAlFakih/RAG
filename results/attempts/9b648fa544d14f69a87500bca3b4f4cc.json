@@ -1,0 +1,51 @@
+{
+  "attempt_id": "9b648fa544d14f69a87500bca3b4f4cc",
+  "started_utc": "2026-12-07T11:50:53.239203+00:00",
+  "raw_response": {
+    "id": "gen-1796644253-6HmCFdeMOhPGWUVIStrH",
+    "object": "chat.completion",
+    "created": 1796644253,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The colonists responded to the Stamp Act of 1765 through various means, both violent and non-violent.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states colonists reacted in many ways, violent and non-violent.\"\n    },\n    {\n      \"text\": \"Initially, they engaged in peaceful protests such as holding signs and chanting slogans like \\\"No Taxation without Representation.\\\"\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 describes peaceful protests with signs and chants.\"\n    },\n    {\n      \"text\": \"However, conflicts arose when some Red Coats instigated fights and arrested people.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions Red Coats causing fights and arrests.\"\n    },\n    {\n      \"text\": \"The Stamp Act was particularly upsetting to the colonists because it was the first direct tax imposed on them by Parliament.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 and 3 call it the first direct tax imposed by Parliament.\"\n    },\n    {\n      \"text\": \"It required the use of tax-stamped paper for newspapers, legal documents, and other items.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 and 3 specify tax-stamped paper for newspapers, legal documents, etc.\"\n    },\n    {\n      \"text\": \"This led to widespread public protests, legislative resolutions, town meetings, and citizen boycotts of British goods throughout the colonies.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists public protests, resolutions, meetings, and boycotts.\"\n    },\n    {\n      \"text\": \"Eventually, in 1766, the Stamp Act was repealed by Parliament.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states the Stamp Act was repealed in 1766.\"\n    },\n    {\n      \"text\": \"It was accompanied by the passage of the Declaratory Act, which affirmed Parliament's authority to make laws binding the colonies and the people of America.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says the Declaratory Act affirmed Parliament's authority to bind the colonies.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 769,
+      "completion_tokens": 490,
+      "total_tokens": 1259,
+      "cost": 0.0003695,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003695,
+        "upstream_inference_prompt_cost": 0.0001833,
+        "upstream_inference_completions_cost": 0.0001862
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 20.650232299987692
+}

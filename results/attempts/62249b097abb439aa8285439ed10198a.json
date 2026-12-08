@@ -1,0 +1,51 @@
+{
+  "attempt_id": "62249b097abb439aa8285439ed10198a",
+  "started_utc": "2026-12-07T11:53:27.365900+00:00",
+  "raw_response": {
+    "id": "gen-1796644428-VflX3sMb8c8liNXAZNQq",
+    "object": "chat.completion",
+    "created": 1796644428,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The nervous system and endocrine system are both critical to maintaining homeostasis in the body by coordinating and regulating the activities of other cells, tissues, organs, and systems.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states both systems maintain homeostasis by coordinating and regulating activities.\"\n    },\n    {\n      \"text\": \"They both use chemical messengers, although their method of transmission and release differs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says chemical messengers are important in both systems, with differing transmission and release.\"\n    },\n    {\n      \"text\": \"The nervous system is made of interconnected neuron cells.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says it is made of neuron cells; passage 2 says cells are interconnected.\"\n    },\n    {\n      \"text\": \"The nervous system uses electrochemical pulses for signal transmission.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states transmission is performed by electrochemical pulses in the nervous system.\"\n    },\n    {\n      \"text\": \"The endocrine system is made of discrete glands.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says it is made of glands; passage 2 describes them as discrete.\"\n    },\n    {\n      \"text\": \"The endocrine system uses hormones for signal transmission.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states hormones are responsible for signal transmission in the Endocrine System.\"\n    },\n    {\n      \"text\": \"The endocrine system utilizes the circulatory system to carry these signals.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says the circulatory system is used by the Endocrine System to transmit signals.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 562,
+      "completion_tokens": 386,
+      "total_tokens": 948,
+      "cost": 0.00027616,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027616,
+        "upstream_inference_prompt_cost": 0.00012948,
+        "upstream_inference_completions_cost": 0.00014668
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 32.60355229998822
+}

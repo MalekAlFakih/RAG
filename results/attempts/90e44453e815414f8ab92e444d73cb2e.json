@@ -1,0 +1,51 @@
+{
+  "attempt_id": "90e44453e815414f8ab92e444d73cb2e",
+  "started_utc": "2026-12-07T12:04:29.486890+00:00",
+  "raw_response": {
+    "id": "gen-1796645069-CgCkB7EeUzGtFv7SQoUR",
+    "object": "chat.completion",
+    "created": 1796645069,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To grill ribs, heat a gas or charcoal grill to medium temperature (350°F to 450°F).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Heat a gas or charcoal grill to medium (350°F to 450°F).'\"\n    },\n    {\n      \"text\": \"Remove the ribs from the foil, place them meaty-side up on the grill, and brush them with some of the sauce.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Remove the ribs from the foil, place them meaty-side up on the grill, and brush them with some of the sauce.'\"\n    },\n    {\n      \"text\": \"Cover the grill and cook for 5 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Cover the grill and cook for 5 minutes.'\"\n    },\n    {\n      \"text\": \"Flip and brush the ribs and cook for another 5 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Flip and brush the ribs and cook another 5 minutes.'\"\n    },\n    {\n      \"text\": \"Continue to cook, flipping and brushing every 5 minutes, until the sauce has thickened and the ribs are heated through and have grill marks, for a total grilling time of 20 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Continue to cook, flipping and brushing every 5 minutes, until the sauce has thickened and the ribs are heated through and have grill marks, for a total grilling time of 20 minutes.'\"\n    },\n    {\n      \"text\": \"To prepare ribs before grilling, lay the ribs on top of the rack in a single layer.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Lay the ribs on top of the rack in a single layer.'\"\n    },\n    {\n      \"text\": \"Season the ribs by mixing the mustard and liquid smoke (if using), and brushing the ribs on both sides.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Mix the mustard and the liquid smoke, if using, and brush the ribs on both sides.'\"\n    },\n    {\n      \"text\": \"Sprinkle the ribs with the dry rub and pat gently to make sure the rub adheres to the rib meat.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Sprinkle the ribs with the dry rub and pat gently to make sure the rub adheres to the rib meat.'\"\n    },\n    {\n      \"text\": \"For oven-cooked BBQ ribs, remove the membrane from the bottom of the ribs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Remove the membrane from the bottom of the ribs.'\"\n    },\n    {\n      \"text\": \"Put the ribs in a resealable bag.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Put the ribs in a resealable bag.'\"\n    },\n    {\n      \"text\": \"Add sufficient BBQ sauce to cover the ribs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Add sufficient BBQ sauce to cover.'\"\n    },\n    {\n      \"text\": \"Line the baking pan with heavy-duty foil.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Line the baking pan with heavy duty foil.'\"\n    },\n    {\n      \"text\": \"Place the ribs in the baking pan and bake at 350°F for 2-3 hours, or until the ribs are tender and the meat starts to pull away from the bone.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not specify baking temperature, time, or doneness for oven-cooked ribs.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 875,
+      "completion_tokens": 862,
+      "total_tokens": 1737,
+      "cost": 0.0005301,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005301,
+        "upstream_inference_prompt_cost": 0.00020254,
+        "upstream_inference_completions_cost": 0.00032756
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 32.267892000003485
+}

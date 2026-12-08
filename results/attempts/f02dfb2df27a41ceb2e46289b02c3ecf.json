@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f02dfb2df27a41ceb2e46289b02c3ecf",
+  "started_utc": "2026-12-07T11:59:30.805360+00:00",
+  "raw_response": {
+    "id": "gen-1796644770-T5J00icuFw0VDJni22Vf",
+    "object": "chat.completion",
+    "created": 1796644770,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Bucharest, Romania has a humid continental climate.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 3 states: 'Bucharest has a humid continental climate.'\"\n    },\n    {\n      \"text\": \"The winters can be windy and temperatures often dip below 0 °Celsius (32 °Fahrenheit).\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 3 states: 'Winters can get windy and temperatures often dip below 0 °Celsius (32 °Fahrenheit).'\"\n    },\n    {\n      \"text\": \"Temperatures sometimes even drop to minus 20 °C (4 °F).\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 3 states: 'sometimes even dropping to minus 20 °C (4 °F).'\"\n    },\n    {\n      \"text\": \"In summer, specifically July and August, the average temperature is around 23 °C (73 °F).\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 3 states: 'In summer (July and August), the average temperature is around 23 °C (73 °F).'\"\n    },\n    {\n      \"text\": \"Temperatures often reach 35 °C (95 °F) to 40 °C (104 °F) in mid-summer.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 3 states: 'Temperatures often reach 35 °C (95 °F) to 40 °C (104 °F) in mid-summer.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 604,
+      "completion_tokens": 362,
+      "total_tokens": 966,
+      "cost": 0.00027796,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027796,
+        "upstream_inference_prompt_cost": 0.0001404,
+        "upstream_inference_completions_cost": 0.00013756
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 19.274743799993303
+}

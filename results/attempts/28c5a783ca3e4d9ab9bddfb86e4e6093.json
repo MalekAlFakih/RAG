@@ -1,0 +1,51 @@
+{
+  "attempt_id": "28c5a783ca3e4d9ab9bddfb86e4e6093",
+  "started_utc": "2026-12-07T12:05:58.512199+00:00",
+  "raw_response": {
+    "id": "gen-1796645158-gRefUinyCtVhZQ7x307V",
+    "object": "chat.completion",
+    "created": 1796645158,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims to be for a 2006 Chevy, but the evidence only describes removing the rear door panel on a Chevy HHR, which is a specific model. It also adds steps like removing wiring connections and pulling the panel away, which are not explicitly supported by the evidence for a 2006 Chevy.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 795,
+      "completion_tokens": 82,
+      "total_tokens": 877,
+      "cost": 0.00022122,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00022122,
+        "upstream_inference_prompt_cost": 0.00019006,
+        "upstream_inference_completions_cost": 3.116e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.417851599981077
+}

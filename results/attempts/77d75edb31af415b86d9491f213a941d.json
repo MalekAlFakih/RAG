@@ -1,0 +1,51 @@
+{
+  "attempt_id": "77d75edb31af415b86d9491f213a941d",
+  "started_utc": "2026-12-07T11:55:59.162117+00:00",
+  "raw_response": {
+    "id": "gen-1796644559-DPm2VnKGxYrbq7t4el4G",
+    "object": "chat.completion",
+    "created": 1796644559,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Eliminates toxins: Cupping massage is an effective way to remove toxins from the body.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states cupping massage eliminates toxins from the body.\"\n    },\n    {\n      \"text\": \"Improved circulation: Cupping can increase blood circulation.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says increased blood circulation can be brought about by cupping.\"\n    },\n    {\n      \"text\": \"Pain relief: Cupping massage can reduce inflammation and alleviate pain in tissues.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says cupping massage helps reduce inflammation of tissues and control pain.\"\n    },\n    {\n      \"text\": \"Pain relief: Cupping massage can improve range of motion and flexibility.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says reducing inflammation can increase range of motion and improve flexibility.\"\n    },\n    {\n      \"text\": \"Mental benefits: Cupping massage has been shown to have therapeutic effects on mental health, such as reducing anxiety and depression.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states cupping massage has therapeutic benefits like decreasing anxiety and depression.\"\n    },\n    {\n      \"text\": \"Detoxification: Cupping can help detoxify the body by removing impurities and toxins through the skin.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence states toxins are removed through the skin.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 655,
+      "completion_tokens": 336,
+      "total_tokens": 991,
+      "cost": 0.00028134,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00028134,
+        "upstream_inference_prompt_cost": 0.00015366,
+        "upstream_inference_completions_cost": 0.00012768
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 20.455054899997776
+}

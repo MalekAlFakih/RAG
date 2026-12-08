@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f8709794b00a407bb34aa54ae805121b",
+  "started_utc": "2026-12-07T11:57:09.245845+00:00",
+  "raw_response": {
+    "id": "gen-1796644629-rRnp3OoKxnFg8g8rMqLh",
+    "object": "chat.completion",
+    "created": 1796644629,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Turn off the water supply valve to the toilet.\",\n      \"supported\": true,\n      \"explanation\": \"Step 1 in passage 1 says to shut off the water supply valve.\"\n    },\n    {\n      \"text\": \"Remove the old flapper valve by slipping it off the mounting arms.\",\n      \"supported\": true,\n      \"explanation\": \"Step 2 in passage 1 describes removing the old flapper valve this way.\"\n    },\n    {\n      \"text\": \"Remove any remaining broken lift chain from the lift arm.\",\n      \"supported\": true,\n      \"explanation\": \"Step 2 in passage 1 includes removing what's left of the broken lift chain.\"\n    },\n    {\n      \"text\": \"Fill the tank by turning on the water valve and then flushing the toilet.\",\n      \"supported\": true,\n      \"explanation\": \"Step 4 in passage 2 says to open the water valve to fill the tank and flush.\"\n    },\n    {\n      \"text\": \"Adjust the lift chain as needed by moving the metal clip up or down a few links.\",\n      \"supported\": true,\n      \"explanation\": \"Step 4 in passage 2 mentions readjusting the lift chain by moving the metal clip.\"\n    },\n    {\n      \"text\": \"Cut off any excess lift chain to prevent tangling.\",\n      \"supported\": true,\n      \"explanation\": \"Step 4 in passage 2 says to cut off excess chain to prevent tangling.\"\n    },\n    {\n      \"text\": \"Push the solid end of the toilet lift arm into the flush handle.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 starts with pushing the small solid end into the flush handle.\"\n    },\n    {\n      \"text\": \"Connect the chain to the third hole on the lift arm.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states to connect the chain to the third hole on the lift arm.\"\n    },\n    {\n      \"text\": \"Make sure it is securely fastened.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to use pliers to make sure it is securely fastened.\"\n    },\n    {\n      \"text\": \"Turn the water valve back on and test out the flush of the toilet.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 includes turning the water valve back on and testing the flush.\"\n    },\n    {\n      \"text\": \"If it flushes slowly, adjust the chain to make it tighter on the lift arm.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says if the toilet flushes slowly, adjust the chain tighter.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 713,
+      "completion_tokens": 586,
+      "total_tokens": 1299,
+      "cost": 0.00039142,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00039142,
+        "upstream_inference_prompt_cost": 0.00016874,
+        "upstream_inference_completions_cost": 0.00022268
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 19.382354200002737
+}

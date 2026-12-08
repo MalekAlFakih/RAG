@@ -1,0 +1,51 @@
+{
+  "attempt_id": "042ced41011b4926ae7628f787f05a7f",
+  "started_utc": "2026-12-07T11:49:49.498755+00:00",
+  "raw_response": {
+    "id": "gen-1796644189-z1gdHqaKJUCUgcT9tfeC",
+    "object": "chat.completion",
+    "created": 1796644189,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Succinate and tartrate are derived from succinic acid and tartaric acid respectively.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states succinate is derived from succinic acid and tartrate from tartaric acid.\"\n    },\n    {\n      \"text\": \"They are both used in the beverage industry and drug manufacturing.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says these substances are widely used in beverage industry and drug manufacturing.\"\n    },\n    {\n      \"text\": \"Succinate, in the form of metoprolol succinate, is a long acting, extended release drug.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 calls it long acting; passage 2 says it is extended release.\"\n    },\n    {\n      \"text\": \"Metoprolol succinate stays in the bloodstream for 24 hours.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 and passage 3 both state it stays in bloodstream for 24 hours.\"\n    },\n    {\n      \"text\": \"Metoprolol succinate allows it to be taken once a day.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says Toprol (succinate) can be taken once a day.\"\n    },\n    {\n      \"text\": \"Metoprolol succinate may have side effects such as constipation and dry mouth due to its dehydrating effect.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 links dehydrating effect to constipation and dry mouth for succinate.\"\n    },\n    {\n      \"text\": \"Tartrate, in the form of metoprolol tartrate, is shorter acting.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states tartrate is the shorter acting form.\"\n    },\n    {\n      \"text\": \"Metoprolol tartrate does not stay in the bloodstream as long.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says tartrate will not stay in bloodstream as long.\"\n    },\n    {\n      \"text\": \"Metoprolol tartrate requires it to be taken at least twice a day.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says Lopressor (tartrate) is usually taken at least twice a day.\"\n    },\n    {\n      \"text\": \"Metoprolol tartrate may cause side effects such as diarrhea.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states tartrate may cause diarrhea.\"\n    },\n    {\n      \"text\": \"Metoprolol tartrate may cause sleep issues.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says tartrate has potential to cause sleep issues like insomnia.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 854,
+      "completion_tokens": 619,
+      "total_tokens": 1473,
+      "cost": 0.00044062,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00044062,
+        "upstream_inference_prompt_cost": 0.0002054,
+        "upstream_inference_completions_cost": 0.00023522
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 25.799980599986156
+}

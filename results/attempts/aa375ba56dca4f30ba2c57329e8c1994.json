@@ -1,0 +1,51 @@
+{
+  "attempt_id": "aa375ba56dca4f30ba2c57329e8c1994",
+  "started_utc": "2026-12-07T12:06:39.353023+00:00",
+  "raw_response": {
+    "id": "gen-1796645199-oiuDmKkHRUWx20Gx4STB",
+    "object": "chat.completion",
+    "created": 1796645199,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Preheat a gas or charcoal grill to medium heat (350°F to 450°F).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Heat a gas or charcoal grill to medium (350°F to 450°F).'\"\n    },\n    {\n      \"text\": \"Remove the membrane from the bottom of the ribs and discard.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Remove the membrane from the bottom of the ribs.'\"\n    },\n    {\n      \"text\": \"Season the ribs by mixing mustard and liquid smoke, brushing the mixture on both sides of the ribs, and sprinkling with a dry rub.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Mix the mustard and the liquid smoke, if using, and brush the ribs on both sides. Sprinkle the ribs with the dry rub...'\"\n    },\n    {\n      \"text\": \"Place the ribs on a rack in a single layer, allowing for heat circulation on all sides.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Lay the ribs on top of the rack in a single layer. This arrangement allows for heat circulations on all sides of the ribs.'\"\n    },\n    {\n      \"text\": \"Brush the ribs with BBQ sauce and cover the grill. Cook for 5 minutes, flipping and brushing the ribs every 5 minutes, until the sauce has thickened and the ribs are heated through and have grill marks, for a total grilling time of 20 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 describes brushing with sauce, covering, cooking 5 minutes, flipping/brushing every 5 minutes, until sauce thickens and ribs are heated through with grill marks, total 20 minutes.\"\n    },\n    {\n      \"text\": \"Alternatively, you can oven-cook the ribs by placing them in a resealable bag with sufficient BBQ sauce to cover, lining a baking pan with heavy-duty foil, and baking at 300°F for 2 hours.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions placing ribs in bag with sauce and lining pan with foil, but does not specify baking temperature or time.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 787,
+      "completion_tokens": 506,
+      "total_tokens": 1293,
+      "cost": 0.00038026,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00038026,
+        "upstream_inference_prompt_cost": 0.00018798,
+        "upstream_inference_completions_cost": 0.00019228
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 18.903206299990416
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "943d05b21ef14e6e9c9433f68d0dc528",
+  "started_utc": "2026-12-07T11:54:00.863549+00:00",
+  "raw_response": {
+    "id": "gen-1796644440-cx8FxqK783e5PduhIWSy",
+    "object": "chat.completion",
+    "created": 1796644440,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"All factual assertions in the answer are directly supported by evidence from the passages, including the definition, measurement, contribution to climate change, and potential for reduction through lifestyle changes.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 567,
+      "completion_tokens": 50,
+      "total_tokens": 617,
+      "cost": 0.0001581,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001581,
+        "upstream_inference_prompt_cost": 0.0001391,
+        "upstream_inference_completions_cost": 1.9e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 4.089786099997582
+}

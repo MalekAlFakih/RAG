@@ -1,0 +1,51 @@
+{
+  "attempt_id": "cfe590d2fe1747518e5e4f5e7d63aa1f",
+  "started_utc": "2026-12-07T11:59:26.207785+00:00",
+  "raw_response": {
+    "id": "gen-1796644766-eKH66vWi6krsoa1DEIcT",
+    "object": "chat.completion",
+    "created": 1796644766,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Magellan of Virginia is the Behavioral Health Services Administrator for the Virginia Department of Medical Assistance Services.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states Magellan was selected by DMAS to serve as the BHSA.\"\n    },\n    {\n      \"text\": \"They administer behavioral health services for members enrolled in Virginia’s Medicaid and FAMIS programs.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states Magellan administers behavioral health services for those members.\"\n    },\n    {\n      \"text\": \"The site is also for providers, offering them resources like weekly Q&A sessions each Friday from 1 p.m. - 2:30 p.m.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states Magellan hosts a weekly call for providers on Fridays at that time.\"\n    },\n    {\n      \"text\": \"The Q&A sessions are where providers can address their questions and issues.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states the call is open to all providers to address questions and issues.\"\n    },\n    {\n      \"text\": \"They offer continuing education clock hours/credits for e-learning courses.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states Magellan offers CE clock hours/credits for e-learning courses.\"\n    },\n    {\n      \"text\": \"The continuing education offerings are approved by organizations like the American Psychological Association and the Association of Social Work Boards.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states Magellan is approved by APA and ASWB to offer CE credits.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 631,
+      "completion_tokens": 352,
+      "total_tokens": 983,
+      "cost": 0.00028118,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00028118,
+        "upstream_inference_prompt_cost": 0.00014742,
+        "upstream_inference_completions_cost": 0.00013376
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 14.436257499997737
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "71ffb4a828004e76a74abf117debd223",
+  "started_utc": "2026-12-07T11:50:25.545118+00:00",
+  "raw_response": {
+    "id": "gen-1796644225-uFqEvpwms6HmZ6nPYP7A",
+    "object": "chat.completion",
+    "created": 1796644225,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"All answer claims are directly supported by the evidence: Favotter.net and Favstar.fm (passage 1), web-based websites (passage 2), and email notifications via Twitter settings (passage 3).\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 727,
+      "completion_tokens": 63,
+      "total_tokens": 790,
+      "cost": 0.00020464,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020464,
+        "upstream_inference_prompt_cost": 0.0001807,
+        "upstream_inference_completions_cost": 2.394e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 3.507080900017172
+}

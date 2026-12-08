@@ -1,0 +1,51 @@
+{
+  "attempt_id": "2742fd68ed494832833ab80970d73bed",
+  "started_utc": "2026-12-07T12:06:16.851123+00:00",
+  "raw_response": {
+    "id": "gen-1796645176-ZkrgKmsw5ASYx6eRRaEQ",
+    "object": "chat.completion",
+    "created": 1796645176,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"It takes 6-8 hours on low heat.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 state 'Cook on low for 6 - 8 hours'.\"\n    },\n    {\n      \"text\": \"It takes 4 hours on high heat if you're short on time.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 'You can cook it for 4 hours on high if your pinched for time'.\"\n    },\n    {\n      \"text\": \"You may cook on high for 1 hour, then on low about 5 hours.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 include this as an alternative method.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 859,
+      "completion_tokens": 183,
+      "total_tokens": 1042,
+      "cost": 0.00027624,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027624,
+        "upstream_inference_prompt_cost": 0.0002067,
+        "upstream_inference_completions_cost": 6.954e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 6.0127554000064265
+}

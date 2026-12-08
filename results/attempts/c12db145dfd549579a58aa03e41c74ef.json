@@ -1,0 +1,51 @@
+{
+  "attempt_id": "c12db145dfd549579a58aa03e41c74ef",
+  "started_utc": "2026-12-07T12:02:53.019842+00:00",
+  "raw_response": {
+    "id": "gen-1796644973-OfdWfSLwQ9iScS1djf1X",
+    "object": "chat.completion",
+    "created": 1796644973,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"All factual assertions in the answer are directly supported by the evidence passages, including cleaning with water, avoiding high pressure, using poultice for fresh/small stains, and commercial cleaner with pressure washer for larger/older stains.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 677,
+      "completion_tokens": 62,
+      "total_tokens": 739,
+      "cost": 0.00019126,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00019126,
+        "upstream_inference_prompt_cost": 0.0001677,
+        "upstream_inference_completions_cost": 2.356e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 3.0446336999884807
+}

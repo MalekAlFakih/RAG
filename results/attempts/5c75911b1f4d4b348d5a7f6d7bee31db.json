@@ -1,0 +1,51 @@
+{
+  "attempt_id": "5c75911b1f4d4b348d5a7f6d7bee31db",
+  "started_utc": "2026-12-07T12:07:28.848636+00:00",
+  "raw_response": {
+    "id": "gen-1796645248-zJNpa4CU1xqEGaKjnNtt",
+    "object": "chat.completion",
+    "created": 1796645248,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The weighted average method of inventory costing assigns an average cost to each item of inventory when it is sold.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'assigns an average cost to each piece of inventory when it is sold.'\"\n    },\n    {\n      \"text\": \"This is calculated by taking the average cost of all inventories currently available.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'takes the average cost of all inventories currently available.'\"\n    },\n    {\n      \"text\": \"This cost fluctuates as inventory prices change.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 notes: 'Since inventory prices fluctuate, the weighted average cost will also change.'\"\n    },\n    {\n      \"text\": \"The weighted average cost per unit is determined by dividing the cost of goods available for sale by the number of units available for sale.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'divide the cost of goods available for sale by the number of units available for sale.'\"\n    },\n    {\n      \"text\": \"This cost is then assigned to both ending inventory and the cost of goods sold.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'assign a cost to both ending inventory and the cost of goods sold.'\"\n    },\n    {\n      \"text\": \"This method is often used when it's impossible to assign specific costs to individual units.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists: 'Inventory items are so intermingled that it is impossible to assign a specific cost.'\"\n    },\n    {\n      \"text\": \"This method is often used when the accounting system isn't sophisticated enough to track FIFO or LIFO inventory layers.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists: 'The accounting system is not sufficiently sophisticated to track FIFO or LIFO inventory layers.'\"\n    },\n    {\n      \"text\": \"The recorded amount of inventory on hand using this method represents a value between the oldest and newest units purchased into stock.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'represents a value somewhere between the oldest and newest units purchased.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 826,
+      "completion_tokens": 517,
+      "total_tokens": 1343,
+      "cost": 0.00039458,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00039458,
+        "upstream_inference_prompt_cost": 0.00019812,
+        "upstream_inference_completions_cost": 0.00019646
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.97374720001244
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "03d0f9b70c6443b29caf991585de7ca7",
+  "started_utc": "2026-12-07T11:59:07.163163+00:00",
+  "raw_response": {
+    "id": "gen-1796644747-FCets1fRp4V6kJ39liZb",
+    "object": "chat.completion",
+    "created": 1796644747,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer correctly states that bowel movements do not cause weight loss, aligning with evidence that weight loss comes from calorie deficits, not body fat loss in stools, and that scale differences are unlikely.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 641,
+      "completion_tokens": 54,
+      "total_tokens": 695,
+      "cost": 0.00017886,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017886,
+        "upstream_inference_prompt_cost": 0.00015834,
+        "upstream_inference_completions_cost": 2.052e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 3.852226100018015
+}

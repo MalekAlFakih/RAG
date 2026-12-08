@@ -1,0 +1,51 @@
+{
+  "attempt_id": "84f3bd668dea45bd9a2531a482ab35fa",
+  "started_utc": "2026-12-07T11:53:14.029194+00:00",
+  "raw_response": {
+    "id": "gen-1796644394-voZLkdx12B3n7HEYchIF",
+    "object": "chat.completion",
+    "created": 1796644394,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"unsupported\": true,\n    \"explanation\": \"The answer states to simmer bratwurst for 15-20 minutes, then grill for 10-14 minutes. Evidence says to simmer for 15-20 minutes, but then grill for only 5-10 minutes (passage 1) or 10-14 minutes (passage 2), creating a contradiction in grilling time.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 781,
+      "completion_tokens": 88,
+      "total_tokens": 869,
+      "cost": 0.00022818,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00022818,
+        "upstream_inference_prompt_cost": 0.00019474,
+        "upstream_inference_completions_cost": 3.344e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 3.639370399992913
+}

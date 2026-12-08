@@ -1,0 +1,51 @@
+{
+  "attempt_id": "8a6725b49c254f058f4401771386ac0f",
+  "started_utc": "2026-12-07T11:55:01.749098+00:00",
+  "raw_response": {
+    "id": "gen-1796644501-Pb3LcbRQtqVMAzylsibY",
+    "object": "chat.completion",
+    "created": 1796644501,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer incorrectly states that the steps are to set the default browser 'to Windows' rather than 'in Windows,' and it includes unsupported steps like selecting 'Use the current tab' under 'Browsing history' from passage 3, which is not in the evidence.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 835,
+      "completion_tokens": 72,
+      "total_tokens": 907,
+      "cost": 0.00023614,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00023614,
+        "upstream_inference_prompt_cost": 0.00020878,
+        "upstream_inference_completions_cost": 2.736e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 3.6643666999880224
+}

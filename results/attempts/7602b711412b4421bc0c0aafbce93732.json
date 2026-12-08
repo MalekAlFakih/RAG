@@ -1,0 +1,51 @@
+{
+  "attempt_id": "7602b711412b4421bc0c0aafbce93732",
+  "started_utc": "2026-12-07T12:04:30.868725+00:00",
+  "raw_response": {
+    "id": "gen-1796645070-4sPfDr0W4CWtwxtaVDnI",
+    "object": "chat.completion",
+    "created": 1796645070,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Vinegar can be used to improve a dog's skin and coat.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states vinegar rinse improves skin and coat.\"\n    },\n    {\n      \"text\": \"Vinegar can be used to clean out their ears.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says ACV cleans dog's ears.\"\n    },\n    {\n      \"text\": \"Vinegar can be used to repel fleas.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states spraying coat repels fleas.\"\n    },\n    {\n      \"text\": \"Vinegar can be used to soothe itchy ears.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says diluted ACV soothes itchy ears.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 541,
+      "completion_tokens": 187,
+      "total_tokens": 728,
+      "cost": 0.00019508,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00019508,
+        "upstream_inference_prompt_cost": 0.00012402,
+        "upstream_inference_completions_cost": 7.106e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 9.324473999993643
+}

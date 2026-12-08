@@ -1,0 +1,51 @@
+{
+  "attempt_id": "972a687d6ec444b7b4df82198bbdc176",
+  "started_utc": "2026-12-07T12:04:43.109581+00:00",
+  "raw_response": {
+    "id": "gen-1796645083-f89fUOr1VuFt5VMwJmqf",
+    "object": "chat.completion",
+    "created": 1796645083,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Immigration has shaped the United States as a nation since its founding\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states immigration shaped the US since the first newcomers arrived over 400 years ago.\"\n    },\n    {\n      \"text\": \"The Civil War challenged the country with issues such as crop lien work contracts, segregation, and unresolved problems with seceded states\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists these as issues after the Civil War.\"\n    },\n    {\n      \"text\": \"The War brought political changes, including the abolition of slavery and the establishment of the first federal income tax\",\n      \"supported\": false,\n      \"explanation\": \"Evidence mentions political changes but does not specify abolition of slavery or income tax.\"\n    },\n    {\n      \"text\": \"Immigration has contributed to the country's economic growth and diversification\",\n      \"supported\": false,\n      \"explanation\": \"Passage 1 says immigration shaped the nation, but not economic growth or diversification.\"\n    },\n    {\n      \"text\": \"The South's transition to a market economy after the Civil War led to industrialization and the rise of large economic enterprises\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states the South joined the market system, leading to industrialization and large enterprises.\"\n    },\n    {\n      \"text\": \"Immigrants have helped shape the country's cultural identity and demographics\",\n      \"supported\": false,\n      \"explanation\": \"Passage 1 says immigration shaped the nation, but not cultural identity or demographics.\"\n    },\n    {\n      \"text\": \"The post-Civil War period saw the settlement of freed slaves with their former owners, leading to issues of segregation and discrimination\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 describes freed slaves settling with former masters and facing segregation.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 737,
+      "completion_tokens": 414,
+      "total_tokens": 1151,
+      "cost": 0.0003323,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003323,
+        "upstream_inference_prompt_cost": 0.00017498,
+        "upstream_inference_completions_cost": 0.00015732
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 20.646145400009118
+}

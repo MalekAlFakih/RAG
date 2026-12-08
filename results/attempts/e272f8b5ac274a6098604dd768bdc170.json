@@ -1,0 +1,51 @@
+{
+  "attempt_id": "e272f8b5ac274a6098604dd768bdc170",
+  "started_utc": "2026-12-07T11:59:48.073611+00:00",
+  "raw_response": {
+    "id": "gen-1796644788-ePDcgIzK7HU4fWoFMsXz",
+    "object": "chat.completion",
+    "created": 1796644788,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"All three recommendations are directly supported by the evidence: netting on eaves (passage 1:4), netting over light fixtures (passage 2:1), and a plastic hawk (passage 3:1). The answer paraphrases these faithfully.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 803,
+      "completion_tokens": 70,
+      "total_tokens": 873,
+      "cost": 0.00022706,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00022706,
+        "upstream_inference_prompt_cost": 0.00020046,
+        "upstream_inference_completions_cost": 2.66e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 8.456078999995952
+}

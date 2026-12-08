@@ -1,0 +1,51 @@
+{
+  "attempt_id": "5d6603c13af840a9aeba4f53a0432235",
+  "started_utc": "2026-12-07T11:57:49.583349+00:00",
+  "raw_response": {
+    "id": "gen-1796644669-k9y00PRjy1xh06XiLqLk",
+    "object": "chat.completion",
+    "created": 1796644669,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Cupping massage helps eliminate toxins from the body\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states cupping massage eliminates toxins.\"\n    },\n    {\n      \"text\": \"Cupping massage improves blood circulation\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states cupping improves circulation.\"\n    },\n    {\n      \"text\": \"Cupping massage aids in pain relief by reducing tissue inflammation\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states cupping reduces inflammation of tissues.\"\n    },\n    {\n      \"text\": \"Reducing tissue inflammation improves flexibility\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states reducing inflammation can improve flexibility.\"\n    },\n    {\n      \"text\": \"Reducing tissue inflammation increases range of motion\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states reducing inflammation can increase range of motion.\"\n    },\n    {\n      \"text\": \"Cupping massage has mental benefits such as decreasing anxiety and depression\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states cupping decreases anxiety and depression.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 515,
+      "completion_tokens": 252,
+      "total_tokens": 767,
+      "cost": 0.00021302,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021302,
+        "upstream_inference_prompt_cost": 0.00011726,
+        "upstream_inference_completions_cost": 9.576e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 8.281956899998477
+}

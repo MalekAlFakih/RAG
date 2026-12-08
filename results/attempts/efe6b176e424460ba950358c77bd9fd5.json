@@ -1,0 +1,51 @@
+{
+  "attempt_id": "efe6b176e424460ba950358c77bd9fd5",
+  "started_utc": "2026-12-07T12:03:14.143934+00:00",
+  "raw_response": {
+    "id": "gen-1796644994-tk70Py3uvL8NHx7AabXZ",
+    "object": "chat.completion",
+    "created": 1796644994,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The lyrics refer to a song titled \\\"He Was a Friend of Mine\\\".\",\n      \"supported\": true,\n      \"explanation\": \"Passages 1, 2, and 3 all mention the song title.\"\n    },\n    {\n      \"text\": \"The song was recorded by the Greenbriar Boys.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states the Greenbriar Boys recorded it.\"\n    },\n    {\n      \"text\": \"The song was recorded by the Briarwood Singers.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states the Briarwood Singers released a version.\"\n    },\n    {\n      \"text\": \"The song was recorded by Bobby Bare.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states Bobby Bare recorded it in 1964.\"\n    },\n    {\n      \"text\": \"The song was recorded by Petula Clark.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states Petula Clark released a French version.\"\n    },\n    {\n      \"text\": \"The song was written by Bob Dylan.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists Bob Dylan as songwriter.\"\n    },\n    {\n      \"text\": \"The song was published by Bob Dylan.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 'Published by' after Dylan's name.\"\n    },\n    {\n      \"text\": \"The song was published by Bob.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence only mentions Bob Dylan, not a separate 'Bob'.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 639,
+      "completion_tokens": 375,
+      "total_tokens": 1014,
+      "cost": 0.00028368,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00028368,
+        "upstream_inference_prompt_cost": 0.00014118,
+        "upstream_inference_completions_cost": 0.0001425
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 16.591364000021713
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "16bfeb3956484fbdb7b4b88870a6176e",
+  "started_utc": "2026-12-07T11:47:45.325517+00:00",
+  "raw_response": {
+    "id": "gen-1796644065-2Vqlfo7i6iRUL0AJT062",
+    "object": "chat.completion",
+    "created": 1796644065,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The Windward Islands are exposed to the northeasterly trade winds.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 3 state they are exposed to the northeast trade winds.\"\n    },\n    {\n      \"text\": \"The Windward Islands receive more rainfall.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says windward gets more rain and is wetter.\"\n    },\n    {\n      \"text\": \"The Windward Islands are wetter and more humid.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 indicates windward is wetter; humidity is a logical inference from wetness.\"\n    },\n    {\n      \"text\": \"The Leeward Islands are located on the leeward side of the mountains.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention mountains in relation to Leeward Islands' location.\"\n    },\n    {\n      \"text\": \"The Leeward Islands receive less rainfall.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states leeward is drier.\"\n    },\n    {\n      \"text\": \"The Leeward Islands are drier.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 explicitly says leeward is drier.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 625,
+      "completion_tokens": 301,
+      "total_tokens": 926,
+      "cost": 0.00026024,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00026024,
+        "upstream_inference_prompt_cost": 0.00014586,
+        "upstream_inference_completions_cost": 0.00011438
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 23.958224100002553
+}

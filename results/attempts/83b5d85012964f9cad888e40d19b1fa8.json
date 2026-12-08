@@ -1,0 +1,51 @@
+{
+  "attempt_id": "83b5d85012964f9cad888e40d19b1fa8",
+  "started_utc": "2026-12-07T11:46:23.267881+00:00",
+  "raw_response": {
+    "id": "gen-1796643983-q6KfODDX4ogICiEoLHW4",
+    "object": "chat.completion",
+    "created": 1796643983,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Magellan of Virginia provides continuing education clock hours/credits for e-learning courses.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states Magellan offers CE clock hours/credits for e-learning courses.\"\n    },\n    {\n      \"text\": \"Magellan of Virginia is approved to offer CE clock hours/credits by the American Psychological Association (APA).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 lists APA as an approving organization.\"\n    },\n    {\n      \"text\": \"Magellan of Virginia is approved to offer CE clock hours/credits by the Association of Social Work Boards (ASWB).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 lists ASWB as an approving organization.\"\n    },\n    {\n      \"text\": \"Magellan of Virginia is the Behavioral Health Services Administrator (BHSA) for Virginia's Medicaid and FAMIS programs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states Magellan of Virginia serves as BHSA for Virginia's Medicaid and FAMIS programs.\"\n    },\n    {\n      \"text\": \"Magellan of Virginia hosts weekly call sessions for providers to address their questions and issues.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 describes weekly Friday calls for providers.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 626,
+      "completion_tokens": 303,
+      "total_tokens": 929,
+      "cost": 0.00025294,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025294,
+        "upstream_inference_prompt_cost": 0.0001378,
+        "upstream_inference_completions_cost": 0.00011514
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 14.47348200000124
+}

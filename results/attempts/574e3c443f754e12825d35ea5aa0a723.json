@@ -1,0 +1,51 @@
+{
+  "attempt_id": "574e3c443f754e12825d35ea5aa0a723",
+  "started_utc": "2026-12-07T12:05:20.878942+00:00",
+  "raw_response": {
+    "id": "gen-1796645120-WWJ6ODhLrQmTSl3kGoDM",
+    "object": "chat.completion",
+    "created": 1796645120,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer describes specific GeoGebra tools and steps (e.g., 'measure tool', 'extend command', 'perpendicular line as axis') not mentioned in the evidence. The evidence only provides general dimensions and conceptual descriptions, not software-specific instructions.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 669,
+      "completion_tokens": 67,
+      "total_tokens": 736,
+      "cost": 0.00018276,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00018276,
+        "upstream_inference_prompt_cost": 0.0001573,
+        "upstream_inference_completions_cost": 2.546e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 8.77333520000684
+}

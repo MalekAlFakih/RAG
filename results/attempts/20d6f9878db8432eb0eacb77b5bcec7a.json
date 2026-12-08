@@ -1,0 +1,51 @@
+{
+  "attempt_id": "20d6f9878db8432eb0eacb77b5bcec7a",
+  "started_utc": "2026-12-07T11:52:50.361815+00:00",
+  "raw_response": {
+    "id": "gen-1796644370-SPnSfcLq3LNRmGEggefh",
+    "object": "chat.completion",
+    "created": 1796644370,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Calderas are formed as a result of the collapse of a large cavity created underground when a chamber of magma and lava empties.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states a caldera results from a large underground cavity collapsing after magma chamber empties.\"\n    },\n    {\n      \"text\": \"Craters are caused by impacts from meteorites.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 explicitly states craters are caused by impacts from meteorites.\"\n    },\n    {\n      \"text\": \"Calderas are typically larger than craters.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence says calderas are at least 1 km, craters can be several hundred km, so craters can be larger.\"\n    },\n    {\n      \"text\": \"Calderas have a diameter of at least 1 kilometer or more.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states a caldera is at least one km across.\"\n    },\n    {\n      \"text\": \"Craters can range in size from very small to several hundred kilometers across.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states craters range from very small to several hundred km across.\"\n    },\n    {\n      \"text\": \"Calderas are found at the top of volcanoes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says a caldera is formed at the top of a volcano.\"\n    },\n    {\n      \"text\": \"Craters can be found on the surface of other planetary bodies such as the moon or asteroids.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence only mentions craters from meteorites, not specifically their location on other bodies.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 849,
+      "completion_tokens": 404,
+      "total_tokens": 1253,
+      "cost": 0.00035762,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035762,
+        "upstream_inference_prompt_cost": 0.0002041,
+        "upstream_inference_completions_cost": 0.00015352
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.41454959998373
+}

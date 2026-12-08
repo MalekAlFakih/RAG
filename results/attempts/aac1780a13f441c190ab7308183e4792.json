@@ -1,0 +1,51 @@
+{
+  "attempt_id": "aac1780a13f441c190ab7308183e4792",
+  "started_utc": "2026-12-07T12:05:21.343063+00:00",
+  "raw_response": {
+    "id": "gen-1796645121-hGfr1Qw0NuOhopLY9NUH",
+    "object": "chat.completion",
+    "created": 1796645121,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer's assertions about severe bone weakening, increased fracture risk, and symptoms like back pain, height loss, and fractures in spine/hips/wrists are all directly supported by the evidence passages.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 704,
+      "completion_tokens": 56,
+      "total_tokens": 760,
+      "cost": 0.000196,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000196,
+        "upstream_inference_prompt_cost": 0.00017472,
+        "upstream_inference_completions_cost": 2.128e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.543708200013498
+}

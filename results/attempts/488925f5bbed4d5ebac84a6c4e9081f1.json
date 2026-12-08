@@ -1,0 +1,51 @@
+{
+  "attempt_id": "488925f5bbed4d5ebac84a6c4e9081f1",
+  "started_utc": "2026-12-07T11:52:47.978083+00:00",
+  "raw_response": {
+    "id": "gen-1796644367-7nJsVUTH68i7D1voHkRi",
+    "object": "chat.completion",
+    "created": 1796644367,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The name Teresa is of Greek origin.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'Greek Meaning: The name Teresa is a Greek baby name.'\"\n    },\n    {\n      \"text\": \"The name Teresa is of American origin.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'American Meaning: The name Teresa is an American baby name.'\"\n    },\n    {\n      \"text\": \"The name Teresa is of Italian origin.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'Italian Meaning: The name Teresa is an Italian baby name.'\"\n    },\n    {\n      \"text\": \"The name Teresa is of Spanish origin.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'Spanish Meaning: The name Teresa is a Spanish baby name.'\"\n    },\n    {\n      \"text\": \"In Greek, the name Teresa means 'Reap; from Therasia.'\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'In Greek the meaning of the name Teresa is: Reap; from Therasia.'\"\n    },\n    {\n      \"text\": \"In American, the name Teresa means 'Reap; from Therasia.'\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'In American the meaning of the name Teresa is: Reap; from Therasia.'\"\n    },\n    {\n      \"text\": \"In Italian, the name Teresa is interpreted as 'Harvester.'\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'In Italian the meaning of the name Teresa is: Harvester.'\"\n    },\n    {\n      \"text\": \"In Spanish, the name Teresa is associated with two popular saints, 'Teresa of Avila' and 'Therese of Lisieux.'\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'In Spanish the meaning of the name Teresa is: Name of two popular saints 'Teresa of Avila' and 'Therese of Lisieux'.'\"\n    },\n    {\n      \"text\": \"The name Teresa is also thought to originate from the Greek “therizein” meaning “to harvest, harvester”.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 'It is thought to come from the Greek “therizein” meaning “to harvest, harvester”'.\"\n    },\n    {\n      \"text\": \"The name Teresa is also thought to originate from the Greek “theros” meaning “summer”.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 'or from the Greek “theros” meaning “summer”.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 812,
+      "completion_tokens": 614,
+      "total_tokens": 1426,
+      "cost": 0.0004278,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004278,
+        "upstream_inference_prompt_cost": 0.00019448,
+        "upstream_inference_completions_cost": 0.00023332
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.913469699997222
+}

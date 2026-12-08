@@ -1,0 +1,51 @@
+{
+  "attempt_id": "459d8f79c6f74f9da60076cdfbf989f8",
+  "started_utc": "2026-12-07T11:58:40.120962+00:00",
+  "raw_response": {
+    "id": "gen-1796644720-e1oVrFusLhyi9TjreIIg",
+    "object": "chat.completion",
+    "created": 1796644720,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"You can check the status of your tax return by using the IRS2Go app on your smartphone.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states you can use IRS2Go, a smartphone app, to check tax return status.\"\n    },\n    {\n      \"text\": \"You can check the status of your tax return over the phone by calling the IRS.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions checking a federal tax return over the phone by phoning the IRS.\"\n    },\n    {\n      \"text\": \"You can check the status of your state tax return online or over the phone.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 includes a method for checking the status of a state tax return.\"\n    },\n    {\n      \"text\": \"To check the status of your tax return, you will need your Social Security number, tax filing status, and the amount of any refund due.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists these three required pieces of information.\"\n    },\n    {\n      \"text\": \"If you e-filed your return, you can check the status 24 hours after the IRS acknowledged receipt of your return.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to wait 24 hours after IRS acknowledgment for e-filed returns.\"\n    },\n    {\n      \"text\": \"If you mailed your taxes, you will have to wait 3 or 4 weeks after mailing in your taxes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 state a 3-4 week wait after mailing for mailed taxes.\"\n    },\n    {\n      \"text\": \"You can check the status of your tax return online.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions checking a federal tax return online.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 859,
+      "completion_tokens": 427,
+      "total_tokens": 1286,
+      "cost": 0.00036896,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00036896,
+        "upstream_inference_prompt_cost": 0.0002067,
+        "upstream_inference_completions_cost": 0.00016226
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 24.02724739999394
+}

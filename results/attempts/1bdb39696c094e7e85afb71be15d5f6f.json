@@ -1,0 +1,51 @@
+{
+  "attempt_id": "1bdb39696c094e7e85afb71be15d5f6f",
+  "started_utc": "2026-12-07T12:06:57.426576+00:00",
+  "raw_response": {
+    "id": "gen-1796645217-1GElboHPxZBBE1ah8sJK",
+    "object": "chat.completion",
+    "created": 1796645217,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"For items that are merely dull, filmy or starting to discolor, mix a few drops of mild dish soap with warm water and dip in a soft cloth.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 directly states this method for cleaning dull or discolored items.\"\n    },\n    {\n      \"text\": \"Rub the jewelry, then rinse in cool water and buff with a cloth until dry.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 includes these steps after using the soap mixture.\"\n    },\n    {\n      \"text\": \"For heavier tarnish, mix a paste of three parts baking soda to one part water.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 specifies this paste for heavier tarnish.\"\n    },\n    {\n      \"text\": \"Wet the silver and apply the cleaner with a soft, lint-free cloth (not paper towels, which can scratch).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 describes wetting silver and using a soft cloth, avoiding paper towels.\"\n    },\n    {\n      \"text\": \"To clean a diamond, use warm soapy water and a soft-bristle brush or old toothbrush.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 recommends warm soapy water and a soft-bristle brush or toothbrush for diamonds.\"\n    },\n    {\n      \"text\": \"Rinse in cool water and pat dry with a soft cloth.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says to pat dry with a soft cloth; rinsing is implied but not explicitly stated.\"\n    },\n    {\n      \"text\": \"If your silver is lightly tarnished, a salt bath should take the tarnish right off.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states a salt bath removes tarnish from lightly tarnished silver.\"\n    },\n    {\n      \"text\": \"Pour two cups of hot water into a bowl, cover the jewelry with the water, and let it sit for an hour.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 3 mentions two cups of hot water but does not specify letting it sit for an hour.\"\n    },\n    {\n      \"text\": \"For just one piece of jewelry, use less water.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 advises using less water for one piece of jewelry.\"\n    },\n    {\n      \"text\": \"If you're cleaning a lot of jewelry at once, you can use more water.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to use more water for cleaning a lot of jewelry.\"\n    },\n    {\n      \"text\": \"For gemstone jewelry, make sure that the stones won't be affected by being submerged in a saltwater solution.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 warns to ensure gemstones won't be affected by saltwater submersion.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 801,
+      "completion_tokens": 663,
+      "total_tokens": 1464,
+      "cost": 0.00044356,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00044356,
+        "upstream_inference_prompt_cost": 0.00019162,
+        "upstream_inference_completions_cost": 0.00025194
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 22.753816600015853
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "fd7fdfa11c974277ba842e91c1b0f380",
+  "started_utc": "2026-12-07T12:03:06.523817+00:00",
+  "raw_response": {
+    "id": "gen-1796644986-OhtSWzNElfIDCJT6xMrO",
+    "object": "chat.completion",
+    "created": 1796644986,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Preheat the oven to 350 degrees Fahrenheit.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'preheating the oven to 350 degrees Fahrenheit.'\"\n    },\n    {\n      \"text\": \"Place the frozen pork loin in a shallow baking pan on top of a roasting rack with the fat of the pork loin facing upwards.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Put the frozen pork loin in a shallow baking pan on top of a roasting rack with the fat of the pork loin facing upwards.'\"\n    },\n    {\n      \"text\": \"Cook the pork loin for about 20-30 minutes per pound.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'cook the pork loin for about 20-30 minutes per pound.'\"\n    },\n    {\n      \"text\": \"Insert a meat thermometer and test the meat after cooking.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Insert a meat thermometer, and test the meat after cooking.'\"\n    },\n    {\n      \"text\": \"When the internal temperature of the meat reaches 150 degrees Fahrenheit, cover the roast with aluminum foil and let it sit for 30 minutes before serving.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'When internal temperature of the meat is 150 degrees Fahrenheit... Cover the roast with aluminum foil, and let it sit for 30 minutes before serving.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 983,
+      "completion_tokens": 347,
+      "total_tokens": 1330,
+      "cost": 0.00036248,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00036248,
+        "upstream_inference_prompt_cost": 0.00023062,
+        "upstream_inference_completions_cost": 0.00013186
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 25.87844299999415
+}

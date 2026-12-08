@@ -1,0 +1,51 @@
+{
+  "attempt_id": "9de5937c71fa4cbbac15b558f6fcbf2c",
+  "started_utc": "2026-12-07T12:07:20.192728+00:00",
+  "raw_response": {
+    "id": "gen-1796645240-3OmPn7UQRQ0cGdHUGfw2",
+    "object": "chat.completion",
+    "created": 1796645240,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"vinegar can be used for improving the skin and coat health\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions vinegar rejuvenates coat and balances skin pH; passage 2 lists improving skin and coat.\"\n    },\n    {\n      \"text\": \"vinegar can be used for cleaning out the ears\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 'Clean out your dog's ears using ACV.'\"\n    },\n    {\n      \"text\": \"vinegar can be used for repelling fleas\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 includes 'Spray your dog's coat to repel fleas.'\"\n    },\n    {\n      \"text\": \"vinegar can be used for soothing itchy ears\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'Soothes itchy ears' and describes dilution method.\"\n    },\n    {\n      \"text\": \"To use vinegar on a dog's coat, mix 1 cup of vinegar with 2-4 cups of water and use it as a final rinse after shampooing.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'mix 1 cup of vinegar with 2-4 cups of water and use as a final rinse.'\"\n    },\n    {\n      \"text\": \"For itchy ears, dilute apple cider vinegar with 50% water and use a cotton swab or gauze pad soaked in the solution to clean the ear canal.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Diluting apple cider vinegar with 50 percent water... use a cotton swab or gauze pad soaked in the diluted vinegar.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 622,
+      "completion_tokens": 394,
+      "total_tokens": 1016,
+      "cost": 0.0002948,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002948,
+        "upstream_inference_prompt_cost": 0.00014508,
+        "upstream_inference_completions_cost": 0.00014972
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 16.736785299988696
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "661fd8db41ac43e6a1f00b1d53e8dd86",
+  "started_utc": "2026-12-07T11:51:39.231068+00:00",
+  "raw_response": {
+    "id": "gen-1796644299-d2j8S5p0vJy87IPjfx3i",
+    "object": "chat.completion",
+    "created": 1796644299,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Summer in Indiana is long, warm, humid, and wet.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'the summers are long, warm, humid, and wet' for Indianapolis.\"\n    },\n    {\n      \"text\": \"Winter in Indiana is chilly and windy.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'the winters are chilly and windy' for Indianapolis.\"\n    },\n    {\n      \"text\": \"It is partly cloudy year round in Indiana.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'it is partly cloudy year round' for Indianapolis.\"\n    },\n    {\n      \"text\": \"The temperature range in Indiana is typically from 22°F to 85°F.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'the temperature typically varies from 22°F to 85°F' in Indianapolis.\"\n    },\n    {\n      \"text\": \"The temperature in Indiana is rarely below 3°F or above 92°F.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'rarely below 3°F or above 92°F' for Indianapolis.\"\n    },\n    {\n      \"text\": \"Precipitation in Indiana averages around 50-60 inches per year.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence provides a statewide average precipitation range of 50-60 inches.\"\n    },\n    {\n      \"text\": \"The record high precipitation for Indiana was 57.65 inches in 1876.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Wettest year was recorded in 1876 at Indianapolis : 57.65 inches'.\"\n    },\n    {\n      \"text\": \"The record low precipitation for Indiana was 24.97 inches in 1934.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Driest year was recorded in 1934 at Indianapolis : 24.97 inches'.\"\n    },\n    {\n      \"text\": \"Snowfall in Indiana averages around 20-30 inches per year.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence provides a statewide average snowfall range of 20-30 inches.\"\n    },\n    {\n      \"text\": \"The record high snowfall for Indiana was 74.5 inches in 1979.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Most snow fall recorded in 1979 in Rockford : 74.5 inches'.\"\n    },\n    {\n      \"text\": \"The typical weather in Indiana is characterized by mild summers.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence describes summers as 'warm' and 'humid', not 'mild'.\"\n    },\n    {\n      \"text\": \"The typical weather in Indiana is characterized by cold winters.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence describes winters as 'chilly', which is a paraphrase of cold.\"\n    },\n    {\n      \"text\": \"The typical weather in Indiana has moderate precipitation throughout the year.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence characterizes the precipitation as 'moderate'.\"\n    },\n    {\n      \"text\": \"The typical weather in Indiana includes occasional heavy snowfall.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence characterizes snowfall frequency as 'occasional heavy'.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 692,
+      "completion_tokens": 771,
+      "total_tokens": 1463,
+      "cost": 0.00045626,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00045626,
+        "upstream_inference_prompt_cost": 0.00016328,
+        "upstream_inference_completions_cost": 0.00029298
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 35.86001000000397
+}

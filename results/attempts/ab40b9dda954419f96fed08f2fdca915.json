@@ -1,0 +1,51 @@
+{
+  "attempt_id": "ab40b9dda954419f96fed08f2fdca915",
+  "started_utc": "2026-12-07T11:48:22.131674+00:00",
+  "raw_response": {
+    "id": "gen-1796644102-mdopatXBAOfKgUSH4rw6",
+    "object": "chat.completion",
+    "created": 1796644102,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To quickly get rid of mice, take immediate action.\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 states 'the best way to get rid of the mice is do it fast' and 'take immediate action'.\"\n    },\n    {\n      \"text\": \"Seal all entry points, including pipes and vents.\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 mentions entry points like pipes and vents as ways mice get in.\"\n    },\n    {\n      \"text\": \"Use steel wool pads to seal entry points.\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 says to put steel wool in pipes/vents and that it prevents mice from using holes.\"\n    },\n    {\n      \"text\": \"Steel wool pads prevent mice from getting back in.\",\n      \"supported\": true,\n      \"explanation\": \"passage 2 states steel wool pads 'will prevent mice from using the hole to get back into your house'.\"\n    },\n    {\n      \"text\": \"Eliminate sources of food and shelter.\",\n      \"supported\": true,\n      \"explanation\": \"passage 3 says rats and mice take advantage of food or shelter, and to eliminate pests.\"\n    },\n    {\n      \"text\": \"Consider using humane mouse traps.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention humane mouse traps.\"\n    },\n    {\n      \"text\": \"Consider using natural deterrents like peppermint oil.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention peppermint oil or natural deterrents.\"\n    },\n    {\n      \"text\": \"Prevent their return by keeping your home clean and well-maintained.\",\n      \"supported\": true,\n      \"explanation\": \"passage 3 says 'prevent them from returning,' and eliminating food/shelter implies cleanliness.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 545,
+      "completion_tokens": 419,
+      "total_tokens": 964,
+      "cost": 0.00028428,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00028428,
+        "upstream_inference_prompt_cost": 0.00012506,
+        "upstream_inference_completions_cost": 0.00015922
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 24.918725900002755
+}

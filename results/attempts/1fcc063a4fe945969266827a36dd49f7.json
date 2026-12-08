@@ -1,0 +1,51 @@
+{
+  "attempt_id": "1fcc063a4fe945969266827a36dd49f7",
+  "started_utc": "2026-12-07T12:02:54.253320+00:00",
+  "raw_response": {
+    "id": "gen-1796644974-k7MPIyz0r0zKlGPJeCPl",
+    "object": "chat.completion",
+    "created": 1796644974,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Immigration has played a significant role in shaping the United States as a nation.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Immigration has shaped the United States as a nation since the first newcomers arrived over 400 years ago.'\"\n    },\n    {\n      \"text\": \"There is limited information provided regarding the specific political, economic, and social effects of immigration on the United States.\",\n      \"supported\": true,\n      \"explanation\": \"The evidence passages do not detail specific political, economic, and social effects of immigration.\"\n    },\n    {\n      \"text\": \"The passages focus specifically on the period of Reconstruction after the Civil War and its impact on African Americans, rather than immigration as a whole.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 and 3 discuss Reconstruction, its economic, social, and political aspects, and impact on African Americans.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 597,
+      "completion_tokens": 216,
+      "total_tokens": 813,
+      "cost": 0.00021234,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021234,
+        "upstream_inference_prompt_cost": 0.00013026,
+        "upstream_inference_completions_cost": 8.208e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 18.68281699999352
+}

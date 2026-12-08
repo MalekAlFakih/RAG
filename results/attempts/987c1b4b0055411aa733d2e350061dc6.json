@@ -1,0 +1,51 @@
+{
+  "attempt_id": "987c1b4b0055411aa733d2e350061dc6",
+  "started_utc": "2026-12-07T12:00:46.063028+00:00",
+  "raw_response": {
+    "id": "gen-1796644846-zRgLzoxFs675JZ0Gusla",
+    "object": "chat.completion",
+    "created": 1796644846,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"DMSO is used for relieving pain\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 'DMSO relieves pain' and 'has many uses as a general pain reliever'.\"\n    },\n    {\n      \"text\": \"DMSO is used for reducing swelling\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 'DMSO...reduces swelling'.\"\n    },\n    {\n      \"text\": \"DMSO is used for reducing inflammation\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states 'DMSO...reduces...inflammation' and is 'an excellent anti-inflammatory'.\"\n    },\n    {\n      \"text\": \"DMSO is used for promoting healing of minor cuts and burns\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 'DMSO...used to promote healing' and 'People...use it for minor cuts and burns'.\"\n    },\n    {\n      \"text\": \"DMSO is used for treating soft tissue damage\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 'Several studies have documented DMSO use with soft tissue damage'.\"\n    },\n    {\n      \"text\": \"DMSO is used for treating local tissue death\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 'Several studies have documented DMSO use with...local tissue death'.\"\n    },\n    {\n      \"text\": \"DMSO is used for treating skin ulcers\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states 'Several studies have documented DMSO use with...skin ulcers'.\"\n    },\n    {\n      \"text\": \"DMSO is used for treating burns\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions use for burns, and passage 2 references 'burns' in its list.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 524,
+      "completion_tokens": 431,
+      "total_tokens": 955,
+      "cost": 0.00028338,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00028338,
+        "upstream_inference_prompt_cost": 0.0001196,
+        "upstream_inference_completions_cost": 0.00016378
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 26.33763180000824
+}

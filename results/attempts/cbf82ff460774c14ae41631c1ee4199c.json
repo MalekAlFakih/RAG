@@ -1,0 +1,51 @@
+{
+  "attempt_id": "cbf82ff460774c14ae41631c1ee4199c",
+  "started_utc": "2026-12-07T12:03:12.575553+00:00",
+  "raw_response": {
+    "id": "gen-1796644992-r3b3iRApAoNfSjeJDktM",
+    "object": "chat.completion",
+    "created": 1796644992,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"People born in October have a keen interest in and an eye for form and structure.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'You have a great interest in, and eye for, form and structure.'\"\n    },\n    {\n      \"text\": \"People born in October can be good architects, interior decorators, designers, or any profession that combines art and structure.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'You would make a good architect, interior decorator, designer, or any profession that combines art and structure.'\"\n    },\n    {\n      \"text\": \"People born in October are success-oriented, charming, and personally powerful individuals.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'You are a success-oriented, charming, and personally powerful individual.'\"\n    },\n    {\n      \"text\": \"People born in October are at their best when they are in control, their own boss, or working on their own.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'You are at your best when you are in control, your own boss, or working on your own.'\"\n    },\n    {\n      \"text\": \"People born in October can get along with others and possess necessary 'people skills'.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'However, you get along with others and have the necessary “people skills” to do so.'\"\n    },\n    {\n      \"text\": \"People born in October can occasionally show impatience.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'although occasionally your impatience comes through!'\"\n    },\n    {\n      \"text\": \"People born in October are restless at heart.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Although restless at heart'.\"\n    },\n    {\n      \"text\": \"People born in October crave stability and security.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'you are a person who craves stability and security.'\"\n    },\n    {\n      \"text\": \"People born in October work hard at whatever they do.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'This is why you work so hard at whatever you do.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 637,
+      "completion_tokens": 542,
+      "total_tokens": 1179,
+      "cost": 0.00035494,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035494,
+        "upstream_inference_prompt_cost": 0.00014898,
+        "upstream_inference_completions_cost": 0.00020596
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 27.607352799997898
+}

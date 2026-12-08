@@ -1,0 +1,51 @@
+{
+  "attempt_id": "d50e5521937146c48bdfe0af1532e59c",
+  "started_utc": "2026-12-07T12:04:22.105775+00:00",
+  "raw_response": {
+    "id": "gen-1796645062-uNYh61GvZjvIbjSSVifZ",
+    "object": "chat.completion",
+    "created": 1796645062,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Having a toned body is dependent on two main factors: having muscle mass and having a low enough body fat percentage to reveal the muscle.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 state being toned requires muscle and low body fat to see it.\"\n    },\n    {\n      \"text\": \"Lack of proper nutrition can hinder progress.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention nutrition.\"\n    },\n    {\n      \"text\": \"Insufficient rest and recovery can hinder progress.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention rest or recovery.\"\n    },\n    {\n      \"text\": \"Inconsistent training can hinder progress.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention training consistency.\"\n    },\n    {\n      \"text\": \"Lack of progressive overload can hinder progress.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention progressive overload.\"\n    },\n    {\n      \"text\": \"Poor form and technique can hinder progress.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention form or technique.\"\n    },\n    {\n      \"text\": \"Building muscle and achieving a toned body takes time and patience.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention time or patience.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 796,
+      "completion_tokens": 313,
+      "total_tokens": 1109,
+      "cost": 0.00030926,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030926,
+        "upstream_inference_prompt_cost": 0.00019032,
+        "upstream_inference_completions_cost": 0.00011894
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 14.18826930000796
+}

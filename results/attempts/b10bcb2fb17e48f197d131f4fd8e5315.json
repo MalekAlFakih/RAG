@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b10bcb2fb17e48f197d131f4fd8e5315",
+  "started_utc": "2026-12-07T12:02:26.730939+00:00",
+  "raw_response": {
+    "id": "gen-1796644946-VlUjRcqTp7MMKj3PWxiJ",
+    "object": "chat.completion",
+    "created": 1796644946,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To breed a Shugabeats in My Singing Monsters, you need to obtain the Shugabush Monster from the other island\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states: 'You must obtain the Shugabush Monster from the other island.'\"\n    },\n    {\n      \"text\": \"breed it with the Furcorn in the Shugabush Island breeding structure\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states: 'breed them using the combination below... Shugabush and the Furcorn in the Shugabush Island breeding structure.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 672,
+      "completion_tokens": 155,
+      "total_tokens": 827,
+      "cost": 0.00021698,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021698,
+        "upstream_inference_prompt_cost": 0.00015808,
+        "upstream_inference_completions_cost": 5.89e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 8.578072700009216
+}

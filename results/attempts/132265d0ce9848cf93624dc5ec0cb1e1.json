@@ -1,0 +1,51 @@
+{
+  "attempt_id": "132265d0ce9848cf93624dc5ec0cb1e1",
+  "started_utc": "2026-12-07T12:07:40.929935+00:00",
+  "raw_response": {
+    "id": "gen-1796645260-dgi2i6TWQs0gfF48mmeU",
+    "object": "chat.completion",
+    "created": 1796645260,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To bake a hard-boiled egg, place the eggs in a saucepan and add cold water to cover them.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence says to boil, not bake, a hard-boiled egg.\"\n    },\n    {\n      \"text\": \"Place the saucepan over high heat.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says 'place over high heat'.\"\n    },\n    {\n      \"text\": \"Once the water starts to simmer, turn off the heat, cover the pan, and let it stand for 17 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says when water simmers, turn off heat, cover, let stand 17 minutes.\"\n    },\n    {\n      \"text\": \"Do not uncover the pan during this time.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says 'Don't peek'.\"\n    },\n    {\n      \"text\": \"After 17 minutes, pour out the hot water and pour cold water over the eggs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says pour out hot water and pour cold water over eggs.\"\n    },\n    {\n      \"text\": \"To test if the egg is hard boiled, spin it on a table; if it spins fast and easily, it is hard boiled.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says whirl on table; if spins fast and easy, it is hard boiled.\"\n    },\n    {\n      \"text\": \"If it wobbles, it needs more time.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says if it wobbles, it needs more time.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 707,
+      "completion_tokens": 392,
+      "total_tokens": 1099,
+      "cost": 0.00031614,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00031614,
+        "upstream_inference_prompt_cost": 0.00016718,
+        "upstream_inference_completions_cost": 0.00014896
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 15.547605700005079
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "937e32f86f9f468bb0b0e46838e5be21",
+  "started_utc": "2026-12-07T11:54:02.075906+00:00",
+  "raw_response": {
+    "id": "gen-1796644442-mOgVMGIigoezkL1VAY2V",
+    "object": "chat.completion",
+    "created": 1796644442,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Genetics: According to passage 1, oily skin is hereditary, meaning that if one's parents have oily skin, they are more likely to experience it themselves.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Oily skin is hereditary -- you can change your diet or change your lifestyle, but if your mom or dad has oily skin, chances are you will, too.'\"\n    },\n    {\n      \"text\": \"Hormonal shifts: Passage 1 suggests that hormonal changes in the body can cause oily skin to come and go.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'However, if your oily skin comes and goes, it may have less to do with genes and more to do with hormonal shifts in your body.'\"\n    },\n    {\n      \"text\": \"Diet: While diet can aggravate acne, it does not directly cause oily skin, according to passage 1.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Diet can aggravate acne, but it doesn't cause oily skin [source: WebMD].'\"\n    },\n    {\n      \"text\": \"Poor hygiene: Passage 2 mentions that poor hygiene and topical applications can contribute to oily skin.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'it is important to first identify if this ‘oiliness’ is a natural phenomenon or due to poor hygiene and topical applications.'\"\n    },\n    {\n      \"text\": \"Combination skin: Passage 3 defines different skin types, including combination skin, which can be prone to oily skin in certain areas, such as the T-zone.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'combination skin type can be dry or normal in some areas and oily in others, such as the T-zone (nose, forehead, and chin).'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 899,
+      "completion_tokens": 433,
+      "total_tokens": 1332,
+      "cost": 0.00038164,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00038164,
+        "upstream_inference_prompt_cost": 0.0002171,
+        "upstream_inference_completions_cost": 0.00016454
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.945772300008684
+}

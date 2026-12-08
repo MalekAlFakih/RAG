@@ -1,0 +1,51 @@
+{
+  "attempt_id": "15fd07e154864a06b12819f0b31a716c",
+  "started_utc": "2026-12-07T12:07:16.958402+00:00",
+  "raw_response": {
+    "id": "gen-1796645236-6dUhT3V8Ku9F9RMnn3lI",
+    "object": "chat.completion",
+    "created": 1796645236,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer incorrectly states monozygotic twins occur when the split takes place after the ninth day, but the evidence says monozygotic splitting is within 8 days, and monochorionic twins occur after the ninth day.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 625,
+      "completion_tokens": 61,
+      "total_tokens": 686,
+      "cost": 0.00017736,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017736,
+        "upstream_inference_prompt_cost": 0.00015418,
+        "upstream_inference_completions_cost": 2.318e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 4.880361600022297
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "550ea43658074fe698ce0dff4fd02dbf",
+  "started_utc": "2026-12-07T11:49:13.204898+00:00",
+  "raw_response": {
+    "id": "gen-1796644153-AoEBpp3DPijoXTDHyUpR",
+    "object": "chat.completion",
+    "created": 1796644153,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"A caldera is a large depression made due to volcanic activity.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'A large depression made because of volcanic activity is called a caldera.'\"\n    },\n    {\n      \"text\": \"A volcanic crater is a bowl-like structure at the top of a volcano that allows for the eruption of magma and lava.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 3 describe a volcanic crater as a bowl-like structure at the top used for eruption.\"\n    },\n    {\n      \"text\": \"The primary difference between the two is the method of formation.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'The main difference between craters and calderas is how they are formed.'\"\n    },\n    {\n      \"text\": \"Calderas are formed when a magma chamber collapses, resulting in a large depression.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 describes collapse from an emptied magma chamber, and passage 2 also mentions collapse.\"\n    },\n    {\n      \"text\": \"Craters are formed by impacts from meteorites.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 2 says craters are caused by meteorite impacts, but passages 1 and 3 describe volcanic craters formed by sinking rocks from pressure, not impacts.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 764,
+      "completion_tokens": 323,
+      "total_tokens": 1087,
+      "cost": 0.00030474,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030474,
+        "upstream_inference_prompt_cost": 0.000182,
+        "upstream_inference_completions_cost": 0.00012274
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.514912299986463
+}

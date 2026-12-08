@@ -1,0 +1,51 @@
+{
+  "attempt_id": "d116d1c2c4184a16a33765906ad4b3bf",
+  "started_utc": "2026-12-07T12:05:17.701691+00:00",
+  "raw_response": {
+    "id": "gen-1796645117-ylCggkPqFsZAoaeUTGyc",
+    "object": "chat.completion",
+    "created": 1796645117,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"MSM powder increases energy levels by making cell walls more permeable and allowing nutrients to be absorbed more efficiently.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states MSM helps make cell walls more permeable, increasing energy levels.\"\n    },\n    {\n      \"text\": \"MSM powder helps reduce inflammation and swelling in muscles and joints.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says MSM reduces inflammation and swelling, mentioning arthritis.\"\n    },\n    {\n      \"text\": \"MSM powder relieves muscular aches and pains.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 directly states MSM helps relieve muscular aches and pains.\"\n    },\n    {\n      \"text\": \"MSM powder enhances the absorption of vitamins and minerals, including Co-enzyme Q10.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says MSM helps absorb more nutrients and Co-enzyme Q10 locks with MSM.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 548,
+      "completion_tokens": 233,
+      "total_tokens": 781,
+      "cost": 0.00021438,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021438,
+        "upstream_inference_prompt_cost": 0.00012584,
+        "upstream_inference_completions_cost": 8.854e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.67423120001331
+}

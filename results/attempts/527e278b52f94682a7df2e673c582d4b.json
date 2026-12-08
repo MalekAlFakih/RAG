@@ -1,0 +1,51 @@
+{
+  "attempt_id": "527e278b52f94682a7df2e673c582d4b",
+  "started_utc": "2026-12-07T12:07:17.144511+00:00",
+  "raw_response": {
+    "id": "gen-1796645237-HhEBdTEKmQ7s8FkH2x3m",
+    "object": "chat.completion",
+    "created": 1796645237,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims 6-8 hours on low and 4 hours on high for chicken tender, but the evidence only supports 6-8 hours on low for chicken breasts, and high heat is 1 hour then low, not 4 hours on high.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 689,
+      "completion_tokens": 69,
+      "total_tokens": 758,
+      "cost": 0.00019704,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00019704,
+        "upstream_inference_prompt_cost": 0.00017082,
+        "upstream_inference_completions_cost": 2.622e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.186359899991658
+}

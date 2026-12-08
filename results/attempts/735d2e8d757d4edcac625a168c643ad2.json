@@ -1,0 +1,51 @@
+{
+  "attempt_id": "735d2e8d757d4edcac625a168c643ad2",
+  "started_utc": "2026-12-07T12:06:16.448536+00:00",
+  "raw_response": {
+    "id": "gen-1796645176-Cg5j8WyeH5067F9lo37S",
+    "object": "chat.completion",
+    "created": 1796645176,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Preheat your oven to 400°F (205°C).\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 3 states: 'Preheat your oven to 400°F (205° C).'\"\n    },\n    {\n      \"text\": \"Peel and discard the papery outer layers of the whole garlic bulb, leaving intact the skins of the individual cloves of garlic.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 3 states: 'Peel and discard the papery outer layers of the whole garlic bulb, leaving intact the skins of the individual cloves of garlic.'\"\n    },\n    {\n      \"text\": \"Using a sharp knife, cut 1/4 to a 1/2 inch from the top of cloves, exposing the individual cloves of garlic.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 3 states: 'Using a sharp knife, cut 1/4 to a 1/2 inch from the top of cloves, exposing the individual cloves of garlic.'\"\n    },\n    {\n      \"text\": \"Place the garlic heads in a baking pan, cut side up. (A muffin pan works great for this, as it keeps the garlic bulbs from rolling around.)\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 3 states: 'Place the garlic heads in a baking pan, cut side up. (A muffin pan works great for this, as it keeps the garlic bulbs from rolling around.)'\"\n    },\n    {\n      \"text\": \"Drizzle a couple teaspoons of olive oil over each exposed head, using your fingers to rub the olive oil over all the cut, exposed garlic cloves.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 3 states: 'Drizzle a couple teaspoons of olive oil over each exposed head, using your fingers to rub the olive oil over all the cut, exposed garlic cloves.'\"\n    },\n    {\n      \"text\": \"Roast in the preheated oven for 45 minutes to an hour, or until the cloves are softened.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 1 states: 'it may take up to 45 minutes or even an hour for your cloves to soften.'\"\n    },\n    {\n      \"text\": \"Store roasted garlic cloves in an airtight container in the refrigerator for up to 10 days.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 1 states: 'Store roasted garlic cloves in an airtight container in the refrigerator for up to 10 days.'\"\n    },\n    {\n      \"text\": \"You can also season the garlic cloves to taste with herbs and spices before roasting.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 2 states: 'Season the garlic cloves to taste with herbs and spices, if you like.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 779,
+      "completion_tokens": 624,
+      "total_tokens": 1403,
+      "cost": 0.00042302,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00042302,
+        "upstream_inference_prompt_cost": 0.0001859,
+        "upstream_inference_completions_cost": 0.00023712
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 29.504125800012844
+}

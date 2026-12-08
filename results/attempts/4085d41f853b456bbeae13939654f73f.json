@@ -1,0 +1,51 @@
+{
+  "attempt_id": "4085d41f853b456bbeae13939654f73f",
+  "started_utc": "2026-12-07T11:55:24.932844+00:00",
+  "raw_response": {
+    "id": "gen-1796644524-8tbua7YeTm00bsRbKEKK",
+    "object": "chat.completion",
+    "created": 1796644524,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer incorrectly states passage 3 is unavailable and that it cannot answer, but passage 3 provides a valid factory reset method via the phone's settings menu, contradicting the answer's claim.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 890,
+      "completion_tokens": 55,
+      "total_tokens": 945,
+      "cost": 0.00024398,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00024398,
+        "upstream_inference_prompt_cost": 0.00022308,
+        "upstream_inference_completions_cost": 2.09e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 4.379117599979509
+}

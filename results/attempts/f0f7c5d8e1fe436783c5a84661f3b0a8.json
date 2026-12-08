@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f0f7c5d8e1fe436783c5a84661f3b0a8",
+  "started_utc": "2026-12-07T11:55:41.641814+00:00",
+  "raw_response": {
+    "id": "gen-1796644541-qAwQaNAzfthiwdN97upg",
+    "object": "chat.completion",
+    "created": 1796644541,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"A raffle is a game of chance where participants buy tickets with a unique number.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 describe raffles involving tickets with numbers.\"\n    },\n    {\n      \"text\": \"A prize is awarded to the holder of the winning ticket drawn at random.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions a random draw winner.\"\n    },\n    {\n      \"text\": \"In a reverse raffle, the process is similar.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states reverse raffle is a raffle but backwards.\"\n    },\n    {\n      \"text\": \"In a reverse raffle, tickets are numbered from 1 to approximately 55.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says entry ticket has number from 1 to ~55.\"\n    },\n    {\n      \"text\": \"In a reverse raffle, tables consist of 20 individuals, constituting one complete ticket at $1000.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states table of 20 individuals is one ticket at $1000.\"\n    },\n    {\n      \"text\": \"In a reverse raffle, there are two $500 prizes available.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 mentions two $500 prizes.\"\n    },\n    {\n      \"text\": \"In a 50-50 draw, tickets are sold during an event.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says raffle held during a single day at event.\"\n    },\n    {\n      \"text\": \"In a 50-50 draw, the gross proceeds go into a prize pool.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states gross proceeds go into prize pool.\"\n    },\n    {\n      \"text\": \"In a 50-50 draw, 50% going to the winner of the random draw.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says 50% of pool goes to draw winner.\"\n    },\n    {\n      \"text\": \"In a 50-50 draw, the remaining 50% going to a charitable cause.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states remaining 50% for charitable purpose.\"\n    },\n    {\n      \"text\": \"Raffles typically involve buying tickets with unique numbers.\",\n      \"supported\": true,\n      \"explanation\": \"Passages 1 and 2 support this.\"\n    },\n    {\n      \"text\": \"A random draw determines the winner.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions random draw winner.\"\n    },\n    {\n      \"text\": \"A percentage of the proceeds often going to a charitable cause.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence only shows this for 50-50 draw, not all raffles.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 713,
+      "completion_tokens": 661,
+      "total_tokens": 1374,
+      "cost": 0.00041992,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00041992,
+        "upstream_inference_prompt_cost": 0.00016874,
+        "upstream_inference_completions_cost": 0.00025118
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 23.42563519999385
+}

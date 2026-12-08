@@ -1,0 +1,51 @@
+{
+  "attempt_id": "33c48715b70348b9bd2b47ee876f433a",
+  "started_utc": "2026-12-07T11:47:50.431476+00:00",
+  "raw_response": {
+    "id": "gen-1796644070-OKeizeLPIuZiyKyySQIa",
+    "object": "chat.completion",
+    "created": 1796644070,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Benefits of drinking clove tea include soothing the senses.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states clove tea 'soothes the senses'.\"\n    },\n    {\n      \"text\": \"Benefits of drinking clove tea include relieving stress.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says it 'relieves stress in the body'.\"\n    },\n    {\n      \"text\": \"Benefits of drinking clove tea include providing relief from abdominal pain.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states clove tea 'has been used to soothe abdominal pain'.\"\n    },\n    {\n      \"text\": \"Benefits of drinking clove tea include aiding digestion.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says cloves 'aid in digestion'.\"\n    },\n    {\n      \"text\": \"The side effects of drinking clove tea are not mentioned in the given passages.\",\n      \"supported\": true,\n      \"explanation\": \"No passage mentions side effects; this is a statement about the evidence.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 517,
+      "completion_tokens": 256,
+      "total_tokens": 773,
+      "cost": 0.00021506,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021506,
+        "upstream_inference_prompt_cost": 0.00011778,
+        "upstream_inference_completions_cost": 9.728e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 25.063419599988265
+}

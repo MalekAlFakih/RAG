@@ -1,0 +1,51 @@
+{
+  "attempt_id": "8a85ab8ae0854c2a91be7316b7b19a35",
+  "started_utc": "2026-12-07T11:55:14.266281+00:00",
+  "raw_response": {
+    "id": "gen-1796644514-Mgli1YYEfOdYJYjS7VlK",
+    "object": "chat.completion",
+    "created": 1796644514,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"All claims in the answer are directly supported by the provided evidence passages, including roles in homeostasis, use of negative feedback, cellular composition, transmission methods, and speed differences.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 499,
+      "completion_tokens": 50,
+      "total_tokens": 549,
+      "cost": 0.00014042,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00014042,
+        "upstream_inference_prompt_cost": 0.00012142,
+        "upstream_inference_completions_cost": 1.9e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 3.8820845000154804
+}

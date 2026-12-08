@@ -1,0 +1,51 @@
+{
+  "attempt_id": "837e2173d5d744c78af24dca4221fe38",
+  "started_utc": "2026-12-07T11:54:40.379046+00:00",
+  "raw_response": {
+    "id": "gen-1796644480-FcR8dYnDMjWQRvc2BMPO",
+    "object": "chat.completion",
+    "created": 1796644480,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"foods that contain gluten include pasta\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists 'Pastas' as common gluten-containing foods.\"\n    },\n    {\n      \"text\": \"foods that contain gluten include noodles\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists 'Noodles' as common gluten-containing foods.\"\n    },\n    {\n      \"text\": \"foods that contain gluten include breads and pastries such as croissants, pita, and bagels\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists 'Breads and Pastries' including croissants, pita, and bagels.\"\n    },\n    {\n      \"text\": \"foods that contain gluten include varieties and derivatives of wheat such as wheatberries, durum\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists 'Varieties and derivatives of wheat such as: wheatberries, durum' as gluten-containing.\"\n    },\n    {\n      \"text\": \"foods that contain gluten include malted barley flour, malted milk or milkshakes, malt extract, malt syrup, and malt flavoring\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists 'Malt in various forms including: malted barley flour, malted milk or milkshakes, malt extract, malt syrup, malt flavoring' as gluten-containing.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 605,
+      "completion_tokens": 332,
+      "total_tokens": 937,
+      "cost": 0.00026682,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00026682,
+        "upstream_inference_prompt_cost": 0.00014066,
+        "upstream_inference_completions_cost": 0.00012616
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.892638399993302
+}

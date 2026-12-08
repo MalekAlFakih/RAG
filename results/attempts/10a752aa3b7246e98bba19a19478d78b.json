@@ -1,0 +1,51 @@
+{
+  "attempt_id": "10a752aa3b7246e98bba19a19478d78b",
+  "started_utc": "2026-12-07T11:51:51.263111+00:00",
+  "raw_response": {
+    "id": "gen-1796644311-i4JP7Flqd3HOUGBl2bHF",
+    "object": "chat.completion",
+    "created": 1796644311,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"A ball rolling down a hill has gravitational potential energy due to its height.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states gravitational potential energy is from vertical position/height.\"\n    },\n    {\n      \"text\": \"A stretched rubber band has elastic potential energy due to its stretching.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions elastic potential energy as a form.\"\n    },\n    {\n      \"text\": \"An airplane has kinetic energy due to its large mass and fast velocity.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says airplane has kinetic energy from mass and velocity.\"\n    },\n    {\n      \"text\": \"A baseball thrown by a pitcher has kinetic energy due to its small mass but fast velocity.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states baseball has kinetic energy from fast velocity.\"\n    },\n    {\n      \"text\": \"A car moving on a road has kinetic energy due to its mass and velocity.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists car moving as an example of kinetic energy.\"\n    },\n    {\n      \"text\": \"A river flowing has kinetic energy due to the movement of water.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 includes river flows as an example of kinetic energy.\"\n    },\n    {\n      \"text\": \"An athlete running has kinetic energy due to their motion.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists athlete runs as an example of kinetic energy.\"\n    },\n    {\n      \"text\": \"A satellite in orbit around the Earth has kinetic energy due to its orbital motion.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 includes satellite in orbit as an example of kinetic energy.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 700,
+      "completion_tokens": 412,
+      "total_tokens": 1112,
+      "cost": 0.00032192,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00032192,
+        "upstream_inference_prompt_cost": 0.00016536,
+        "upstream_inference_completions_cost": 0.00015656
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 24.380973699997412
+}

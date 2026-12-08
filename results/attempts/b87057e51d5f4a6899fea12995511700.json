@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b87057e51d5f4a6899fea12995511700",
+  "started_utc": "2026-12-07T11:48:31.208580+00:00",
+  "raw_response": {
+    "id": "gen-1796644111-iweiMtKWWUjboUaNTTor",
+    "object": "chat.completion",
+    "created": 1796644111,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Today's weather in Wellesley (Aug 23) is sunny.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'The Wellesley forecast for Aug 23 is 82 degrees and Sunny.'\"\n    },\n    {\n      \"text\": \"Today's weather in Wellesley (Aug 23) has a high of 82 degrees.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'The Wellesley forecast for Aug 23 is 82 degrees and Sunny.'\"\n    },\n    {\n      \"text\": \"Today's weather in Wellesley (Aug 23) has a 39% chance of rain.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'There is 39 percentage chance of rain' for Aug 23.\"\n    },\n    {\n      \"text\": \"Today's weather in Wellesley (Aug 23) has winds blowing at 10 mph.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states '10 mph winds' for Aug 23.\"\n    },\n    {\n      \"text\": \"Today's weather in Wellesley (Aug 23) has winds from the north-northwest.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states winds are 'from the North-Northwest' for Aug 23.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 576,
+      "completion_tokens": 313,
+      "total_tokens": 889,
+      "cost": 0.00024374,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00024374,
+        "upstream_inference_prompt_cost": 0.0001248,
+        "upstream_inference_completions_cost": 0.00011894
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 15.913423399993917
+}

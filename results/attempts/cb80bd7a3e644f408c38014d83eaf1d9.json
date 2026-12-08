@@ -1,0 +1,51 @@
+{
+  "attempt_id": "cb80bd7a3e644f408c38014d83eaf1d9",
+  "started_utc": "2026-12-07T11:47:36.396141+00:00",
+  "raw_response": {
+    "id": "gen-1796644056-F25A4lbIQoEDuGgzmF7o",
+    "object": "chat.completion",
+    "created": 1796644056,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Oracle has two CEOs because its founder Larry Ellison has stepped down as CEO\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states Ellison stepped down as CEO.\"\n    },\n    {\n      \"text\": \"Larry Ellison has been replaced by former HP CEO Mark Hurd and Safra Catz\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says Hurd and Catz replace Ellison as CEOs.\"\n    },\n    {\n      \"text\": \"Ellison's new titles are Executive Chairman and Chief Technology Officer\",\n      \"supported\": true,\n      \"explanation\": \"Evidence lists these exact new titles.\"\n    },\n    {\n      \"text\": \"The company isn't the first major company to tap more than one CEO at the same time\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states Oracle isn't the first.\"\n    },\n    {\n      \"text\": \"Chipotle, Whole Foods, and Deutsche Bank are also run by two CEOs\",\n      \"supported\": true,\n      \"explanation\": \"Evidence lists these companies as having two CEOs.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 671,
+      "completion_tokens": 253,
+      "total_tokens": 924,
+      "cost": 0.00025396,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025396,
+        "upstream_inference_prompt_cost": 0.00015782,
+        "upstream_inference_completions_cost": 9.614e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 12.985123899998143
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b3b8d1d1b1fb49548b9eebba8b19efa5",
+  "started_utc": "2026-12-07T11:57:46.051392+00:00",
+  "raw_response": {
+    "id": "gen-1796644666-W2pOvyLNe7UfRaEi1S0G",
+    "object": "chat.completion",
+    "created": 1796644666,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"All claims are directly supported by the evidence: vinegar improves skin/coat (passage 1,2), repels fleas (passage 2), soothes itchy ears with dilution and application method (passage 3), and specific mixing ratios for coat rinse (passage 1) and ear solution (passage 3).\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 549,
+      "completion_tokens": 86,
+      "total_tokens": 635,
+      "cost": 0.0001671,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001671,
+        "upstream_inference_prompt_cost": 0.00013442,
+        "upstream_inference_completions_cost": 3.268e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 6.398269099998288
+}

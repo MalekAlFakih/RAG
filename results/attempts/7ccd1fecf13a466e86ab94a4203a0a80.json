@@ -1,0 +1,51 @@
+{
+  "attempt_id": "7ccd1fecf13a466e86ab94a4203a0a80",
+  "started_utc": "2026-12-07T11:54:15.486065+00:00",
+  "raw_response": {
+    "id": "gen-1796644455-T0sQ5hoQfCAcccU10K9o",
+    "object": "chat.completion",
+    "created": 1796644455,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Cycling may be more suitable for individuals with arthritic or orthopedic problems due to its low-impact nature.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states cycling may be ideal for individuals with arthritic or orthopedic problems.\"\n    },\n    {\n      \"text\": \"Stationary cycling provides the lowest impact workout compared to other indoor exercises like the treadmill and rowing machine.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says the stationary bike provides the lowest impact workout compared to treadmill and rowing machine.\"\n    },\n    {\n      \"text\": \"Aerobic exercise, such as running, can also be beneficial for overall health and fitness.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states aerobic exercise like running is good for you.\"\n    },\n    {\n      \"text\": \"Different types of exercise may be better suited to different people depending on their goals and preferences.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 suggests viewing physical activities as challenges and finding your fitness Zen, implying suitability varies.\"\n    },\n    {\n      \"text\": \"Both types of exercise have their advantages and disadvantages.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence lists advantages of cycling and aerobic exercise, but does not mention disadvantages.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 620,
+      "completion_tokens": 298,
+      "total_tokens": 918,
+      "cost": 0.0002578,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002578,
+        "upstream_inference_prompt_cost": 0.00014456,
+        "upstream_inference_completions_cost": 0.00011324
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.700506100023631
+}

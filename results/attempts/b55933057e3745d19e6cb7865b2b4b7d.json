@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b55933057e3745d19e6cb7865b2b4b7d",
+  "started_utc": "2026-12-07T11:59:56.541757+00:00",
+  "raw_response": {
+    "id": "gen-1796644796-EY6Je5EtpaQckkxo1bz6",
+    "object": "chat.completion",
+    "created": 1796644796,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer correctly states that Favotter.net and Favstar.fm can track favorites (passage 1) and that email notifications can be set up via Twitter settings (passage 3), all supported by the evidence.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 604,
+      "completion_tokens": 62,
+      "total_tokens": 666,
+      "cost": 0.00017228,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017228,
+        "upstream_inference_prompt_cost": 0.00014872,
+        "upstream_inference_completions_cost": 2.356e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.314041700010421
+}

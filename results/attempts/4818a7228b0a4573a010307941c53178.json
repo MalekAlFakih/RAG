@@ -1,0 +1,51 @@
+{
+  "attempt_id": "4818a7228b0a4573a010307941c53178",
+  "started_utc": "2026-12-07T11:59:37.650363+00:00",
+  "raw_response": {
+    "id": "gen-1796644777-3TwPHs67mlpvKZiiSCSO",
+    "object": "chat.completion",
+    "created": 1796644777,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer lists 12 additional uses from passage 3, but the evidence only states 'Here are 12 uses for safety pins' without enumerating them. The specific uses 5-12 are not supported by the provided passages.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 846,
+      "completion_tokens": 63,
+      "total_tokens": 909,
+      "cost": 0.00023558,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00023558,
+        "upstream_inference_prompt_cost": 0.00021164,
+        "upstream_inference_completions_cost": 2.394e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 14.711962300003506
+}

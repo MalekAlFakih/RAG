@@ -1,0 +1,51 @@
+{
+  "attempt_id": "e7527ba29a1c40fbb29f1abc7070162a",
+  "started_utc": "2026-12-07T11:57:01.142066+00:00",
+  "raw_response": {
+    "id": "gen-1796644621-hY0mj5g06fwPUJ91LOcP",
+    "object": "chat.completion",
+    "created": 1796644621,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The factors that cause oily skin are primarily genetic/hereditary factors.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Oily skin is hereditary' and 'blame their genes.'\"\n    },\n    {\n      \"text\": \"The factors that cause oily skin are primarily hormonal shifts in the body.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'if your oily skin comes and goes, it may have... more to do with hormonal shifts.'\"\n    },\n    {\n      \"text\": \"Diet has a limited effect on the oiliness of the skin.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'your diet has a limited effect on the oiliness of the skin.'\"\n    },\n    {\n      \"text\": \"Poor hygiene/topical applications have a limited effect on the oiliness of the skin.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 2 says to identify if oiliness is due to poor hygiene, but does not state it has a limited effect.\"\n    },\n    {\n      \"text\": \"Combination skin can also contribute to oily skin in certain areas such as the T-zone.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states combination skin can be 'oily in others, such as the T-zone.'\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 775,
+      "completion_tokens": 319,
+      "total_tokens": 1094,
+      "cost": 0.00030608,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030608,
+        "upstream_inference_prompt_cost": 0.00018486,
+        "upstream_inference_completions_cost": 0.00012122
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.318791400000919
+}

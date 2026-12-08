@@ -1,0 +1,51 @@
+{
+  "attempt_id": "775337fec2ee4c0b89eac87ef9318e89",
+  "started_utc": "2026-12-07T11:53:50.388673+00:00",
+  "raw_response": {
+    "id": "gen-1796644430-dxmpV7PXfztvMYajZKGW",
+    "object": "chat.completion",
+    "created": 1796644430,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Red blood cells are responsible for oxygen delivery to tissues.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states red blood cells deliver oxygen from lungs to tissues.\"\n    },\n    {\n      \"text\": \"White blood cells are part of the immune system and help combat diseases and viruses.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says white blood cells are part of the immune system; passage 2 says they combat disease, viruses.\"\n    },\n    {\n      \"text\": \"Both red and white blood cells are formed elements of blood.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists RBCs and WBCs as formed elements of blood.\"\n    },\n    {\n      \"text\": \"Both red and white blood cells are formed from pluripotent stem cells in red bone marrow.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states RBCs and WBCs are formed from pluripotent stem cells in red bone marrow.\"\n    },\n    {\n      \"text\": \"Both red and white blood cells have a cell membrane and cytoplasm.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says both have cell membrane and cytoplasm.\"\n    },\n    {\n      \"text\": \"Both red and white blood cells circulate in the fluids in blood vessels, which is pumped by the heart.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states these components circulate in fluids in blood vessels pumped by the heart.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 711,
+      "completion_tokens": 344,
+      "total_tokens": 1055,
+      "cost": 0.00029894,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00029894,
+        "upstream_inference_prompt_cost": 0.00016822,
+        "upstream_inference_completions_cost": 0.00013072
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.07189770002151
+}

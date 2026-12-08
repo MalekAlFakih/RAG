@@ -1,0 +1,51 @@
+{
+  "attempt_id": "e9ba1556fece49859db993e15b326ce2",
+  "started_utc": "2026-12-07T12:02:37.595793+00:00",
+  "raw_response": {
+    "id": "gen-1796644957-CDuYuAbcAAipr0KBQX7i",
+    "object": "chat.completion",
+    "created": 1796644957,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Republicans use a proportional method to allocate delegates in their presidential nominating procedure.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence says some states use proportional, others winner-take-all, not that Republicans use only proportional.\"\n    },\n    {\n      \"text\": \"Some states award delegates to candidates on a winner-take-all basis.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states this directly.\"\n    },\n    {\n      \"text\": \"Other states award delegates in proportion to each candidate's share of the primary vote.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states this directly.\"\n    },\n    {\n      \"text\": \"The allocation of delegates is not solely determined by a simple majority vote.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence shows multiple methods, not just simple majority.\"\n    },\n    {\n      \"text\": \"The allocation takes into account the distribution of support among the various candidates.\",\n      \"supported\": true,\n      \"explanation\": \"Proportional method does this, as per passage 1.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 552,
+      "completion_tokens": 254,
+      "total_tokens": 806,
+      "cost": 0.0002234,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002234,
+        "upstream_inference_prompt_cost": 0.00012688,
+        "upstream_inference_completions_cost": 9.652e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 16.64349979997496
+}

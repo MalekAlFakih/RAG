@@ -1,0 +1,51 @@
+{
+  "attempt_id": "325d5b5a4f294935afabec987ba96b63",
+  "started_utc": "2026-12-07T12:07:36.446991+00:00",
+  "raw_response": {
+    "id": "gen-1796645256-RTvNm1cKkh27f5GzRyNb",
+    "object": "chat.completion",
+    "created": 1796645256,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Slide the Notifications panel open.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Slide the Notifications panel open, and then tap.'\"\n    },\n    {\n      \"text\": \"Tap on Storage.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Tap Storage Factory data reset.'\"\n    },\n    {\n      \"text\": \"Tap on Factory data reset.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Tap Storage Factory data reset.'\"\n    },\n    {\n      \"text\": \"Tap on Reset phone.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Tap Reset phone, and then tap Erase everything.'\"\n    },\n    {\n      \"text\": \"Tap on Erase everything.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Tap Reset phone, and then tap Erase everything.'\"\n    },\n    {\n      \"text\": \"Hold down the Power button until the device shuts down.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'In order to switch off the device, hold down the Power button for a while.'\"\n    },\n    {\n      \"text\": \"Press and hold the Volume Down and Power buttons together for a few seconds until the bootloader mode appears.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'Then press and hold the Volume Down + Power key for a couple of seconds. When you see Bootloader Mode menu release held buttons.'\"\n    },\n    {\n      \"text\": \"Use the Volume down button to scroll to \\\"Recovery Mode\\\" and press the Power button to select.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'From the menu choose option RECOVERY MODE by using Volume buttons to scroll and Power key to select options.'\"\n    },\n    {\n      \"text\": \"From the recovery menu, select \\\"Wipe Data/Factory Reset\\\" and press the Power button to confirm.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence says 'Factory Reset' or 'RECOVERY MODE', not 'Wipe Data/Factory Reset'.\"\n    },\n    {\n      \"text\": \"Wait for the process to complete.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence mentions waiting for a process to complete.\"\n    },\n    {\n      \"text\": \"Once the reset is done, select \\\"Reboot System\\\" from the recovery menu and press the Power button to restart the device.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence mentions 'Reboot System' or restarting after reset.\"\n    },\n    {\n      \"text\": \"Performing a factory reset will erase all data on the device.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Be sure to back up any data and files you want to keep before you do a factory reset.'\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 945,
+      "completion_tokens": 672,
+      "total_tokens": 1617,
+      "cost": 0.0004761,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004761,
+        "upstream_inference_prompt_cost": 0.00022074,
+        "upstream_inference_completions_cost": 0.00025536
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 33.19134789999225
+}

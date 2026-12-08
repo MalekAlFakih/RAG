@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b6ad789ddcec4e11855733363e5cd1ea",
+  "started_utc": "2026-12-07T12:03:03.514717+00:00",
+  "raw_response": {
+    "id": "gen-1796644983-sFGdewQHoVa31ACoKape",
+    "object": "chat.completion",
+    "created": 1796644983,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Patterned rollers can work well, especially for creating random textures and decorative finishes on walls.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states homemade texture rollers work better for random patterns, implying they work well.\"\n    },\n    {\n      \"text\": \"Homemade texture or decorative paint rollers are often more effective than commercial ones because they allow for a variety of patterns and textures.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says homemade rollers work better than commercial ones for random patterns.\"\n    },\n    {\n      \"text\": \"It is important to choose the right roller for specific areas, as mentioned in passage 2.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 2 discusses a Dermaroller for skin, not paint rollers for walls.\"\n    },\n    {\n      \"text\": \"Patterned rollers have been found to stimulate the skin and provide a healthy glow, as mentioned in passage 2.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 2 refers to a Dermaroller for skincare, not patterned paint rollers.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 674,
+      "completion_tokens": 259,
+      "total_tokens": 933,
+      "cost": 0.00025702,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025702,
+        "upstream_inference_prompt_cost": 0.0001586,
+        "upstream_inference_completions_cost": 9.842e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 16.440976000012597
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "050a5bee891645c1a0971817b4c8b7ce",
+  "started_utc": "2026-12-07T11:47:00.817972+00:00",
+  "raw_response": {
+    "id": "gen-1796644020-s2IfnVdyGUuGdPhLnS30",
+    "object": "chat.completion",
+    "created": 1796644020,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Immigration has shaped the United States as a nation since the first newcomers arrived over 400 years ago.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Immigration has shaped the United States as a nation since the first newcomers arrived over 400 years ago.'\"\n    },\n    {\n      \"text\": \"Immigration has contributed to the diversity of the population, cultural exchange, and the development of the economy.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 1 only states immigration shaped the nation; it does not mention diversity, cultural exchange, or economic development.\"\n    },\n    {\n      \"text\": \"Reconstruction included the continuation of racial discrimination, segregation, and unequal access to employment opportunities for African Americans.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions segregation and that 'no one wanted to hire a colored man,' indicating discrimination and unequal employment access.\"\n    },\n    {\n      \"text\": \"Reconstruction saw the introduction of crop lien work contracts, which kept many African Americans in a state of virtual slavery.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states African Americans were put on crop lien work contracts after the Civil War, implying a state like virtual slavery.\"\n    },\n    {\n      \"text\": \"The Civil War brought economic unity to the US.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'The War also, for the first time, brought economic unity to the US.'\"\n    },\n    {\n      \"text\": \"The South transitioned from a semi-subsistence economy to a market-based economy due to the Civil War.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'The South joined the market system, abandoning their former semi-subsistence economy.'\"\n    },\n    {\n      \"text\": \"Industrialization gained momentum due to the Civil War.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Industrialization and large economic enterprises clearly had arrived to stay.'\"\n    },\n    {\n      \"text\": \"Important political changes accompanied the maintenance of national unity due to the Civil War.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Politically, important changes had accompanied the maintenance of the national unity.'\"\n    },\n    {\n      \"text\": \"The political, economic, and social effects include increased diversity, economic growth, and the continued struggle for racial equality.\",\n      \"supported\": false,\n      \"explanation\": \"The evidence does not establish 'increased diversity' or 'economic growth' as effects; 'struggle for racial equality' is not explicitly stated.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 820,
+      "completion_tokens": 597,
+      "total_tokens": 1417,
+      "cost": 0.00042342,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00042342,
+        "upstream_inference_prompt_cost": 0.00019656,
+        "upstream_inference_completions_cost": 0.00022686
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 23.346434499981115
+}

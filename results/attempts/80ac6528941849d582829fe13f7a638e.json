@@ -1,0 +1,51 @@
+{
+  "attempt_id": "80ac6528941849d582829fe13f7a638e",
+  "started_utc": "2026-12-07T12:07:18.237869+00:00",
+  "raw_response": {
+    "id": "gen-1796645238-keUCewniNNbUSa2ryIl6",
+    "object": "chat.completion",
+    "created": 1796645238,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Ad hominem fallacy involves attacking the character, motive, or other attribute of the person making the argument, rather than attacking the argument directly.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 defines ad hominem as attacking the person's attributes instead of the argument.\"\n    },\n    {\n      \"text\": \"Poisoning the well fallacy is an ad hominem attack that takes place before the merits of a case can be considered.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states poisoning the well is an ad hominem attack occurring before case merits are considered.\"\n    },\n    {\n      \"text\": \"Poisoning the well fallacy specifically attacks a person's integrity or intelligence to redirect the discussion towards their faults.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says it attacks integrity or intelligence to redirect to faults.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 540,
+      "completion_tokens": 210,
+      "total_tokens": 750,
+      "cost": 0.00020356,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020356,
+        "upstream_inference_prompt_cost": 0.00012376,
+        "upstream_inference_completions_cost": 7.98e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 10.597092099982547
+}

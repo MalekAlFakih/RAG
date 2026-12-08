@@ -1,0 +1,51 @@
+{
+  "attempt_id": "34a42f48e7574f919fce577c4236fcc5",
+  "started_utc": "2026-12-07T12:01:01.577253+00:00",
+  "raw_response": {
+    "id": "gen-1796644861-mpQYtqVonSpMhPTb8vLs",
+    "object": "chat.completion",
+    "created": 1796644861,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Essential amino acids are ones that the body cannot produce on its own, thus they must be obtained through diet.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states essential amino acids cannot be made by the body and must be obtained from diet.\"\n    },\n    {\n      \"text\": \"In adults, there are eight essential amino acids: valine, isoleucine, leucine, lysine, methionine, phenylalanine, threonine, and tryptophan.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 lists these eight as essential for adults.\"\n    },\n    {\n      \"text\": \"For infants, histidine is also considered essential.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says histidine is only essential for infants.\"\n    },\n    {\n      \"text\": \"Nonessential amino acids are those that the body can produce, even if they are not present in the diet.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 and 3 state nonessential amino acids can be made by the body.\"\n    },\n    {\n      \"text\": \"Nonessential amino acids include alanine, asparagine, aspartic acid, glutamic acid, arginine, cysteine, glutamine, glycine, ornithine, proline, serine, and tyrosine.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists these as nonessential amino acids.\"\n    },\n    {\n      \"text\": \"Nonessential amino acids are still necessary as they are used by the body to build proteins needed for cell repair, growth, and maintenance.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says they are not unnecessary, and passage 3 states proteins are needed for repair, growth, and maintenance.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 844,
+      "completion_tokens": 408,
+      "total_tokens": 1252,
+      "cost": 0.00035784,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035784,
+        "upstream_inference_prompt_cost": 0.0002028,
+        "upstream_inference_completions_cost": 0.00015504
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 23.295255800010636
+}

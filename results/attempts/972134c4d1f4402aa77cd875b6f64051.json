@@ -1,0 +1,51 @@
+{
+  "attempt_id": "972134c4d1f4402aa77cd875b6f64051",
+  "started_utc": "2026-12-07T12:00:56.508913+00:00",
+  "raw_response": {
+    "id": "gen-1796644856-uPpouTcU4ucyDdc5MxxM",
+    "object": "chat.completion",
+    "created": 1796644856,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"The lyrics are: \\\"He was a friend of mine, he was a friend of mine He died without a penny, he didn't have a dime He was a friend of mine, he died neath the midnight sun And I never been quite satisfied\\\"\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 contains the first three lines, and passage 3 contains the fourth line.\"\n        },\n        {\n            \"text\": \"The song was written by Bob Dylan\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 states \\\"Songwriters. DYLAN, BOB.\\\"\"\n        },\n        {\n            \"text\": \"The lyrics are from the passage provided\",\n            \"supported\": true,\n            \"explanation\": \"The answer quotes lines found in passages 2 and 3.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 647,
+      "completion_tokens": 197,
+      "total_tokens": 844,
+      "cost": 0.00022644,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00022644,
+        "upstream_inference_prompt_cost": 0.00015158,
+        "upstream_inference_completions_cost": 7.486e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 11.609024900011718
+}

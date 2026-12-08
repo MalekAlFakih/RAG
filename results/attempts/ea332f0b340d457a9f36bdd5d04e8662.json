@@ -1,0 +1,51 @@
+{
+  "attempt_id": "ea332f0b340d457a9f36bdd5d04e8662",
+  "started_utc": "2026-12-07T11:50:06.955977+00:00",
+  "raw_response": {
+    "id": "gen-1796644206-oHLOgJtl2w9GCy4HLtaq",
+    "object": "chat.completion",
+    "created": 1796644206,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"A UPC description refers to the Universal Product Code, a barcode symbology\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states UPC is Universal Product Code, a barcode symbology.\"\n    },\n    {\n      \"text\": \"used extensively in multiple countries including the United States, Canada, United Kingdom, Australia, New Zealand, and in Europe\",\n      \"supported\": true,\n      \"explanation\": \"Evidence lists these countries as where UPC is widely used.\"\n    },\n    {\n      \"text\": \"It is used for tracking trade items in stores\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says UPC is used for tracking trade items in stores.\"\n    },\n    {\n      \"text\": \"UPC consists of 12 numeric digits\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states UPC consists of 12 numeric digits.\"\n    },\n    {\n      \"text\": \"digits are uniquely assigned to each trade item\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says digits are uniquely assigned to each trade item.\"\n    },\n    {\n      \"text\": \"It is primarily used for scanning of trade items at the point of sale, as per GS1 specifications\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states UPC is mainly used for scanning at point of sale per GS1.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 663,
+      "completion_tokens": 307,
+      "total_tokens": 970,
+      "cost": 0.0002724,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002724,
+        "upstream_inference_prompt_cost": 0.00015574,
+        "upstream_inference_completions_cost": 0.00011666
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 11.748161299998173
+}

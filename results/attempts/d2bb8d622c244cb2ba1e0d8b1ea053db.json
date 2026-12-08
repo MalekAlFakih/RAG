@@ -1,0 +1,51 @@
+{
+  "attempt_id": "d2bb8d622c244cb2ba1e0d8b1ea053db",
+  "started_utc": "2026-12-07T11:46:39.660454+00:00",
+  "raw_response": {
+    "id": "gen-1796643999-7maHBMx9rO4Y8yPakNC1",
+    "object": "chat.completion",
+    "created": 1796643999,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To plant a sprouted potato, cut it into chunks with two or three eyes each.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to cut large sprouted potatoes into chunks with two or three eyes each.\"\n    },\n    {\n      \"text\": \"Place the potato chunks on a tray or cookie sheet and let them dry out overnight.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to place chunks on a tray and set them overnight so cut ends dry.\"\n    },\n    {\n      \"text\": \"Dig a trench about 4 inches wide and 6 to 8 inches deep in a prepared planting area.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says dig a trench about 4 inches wide and 6 to 8 inches deep.\"\n    },\n    {\n      \"text\": \"Place the sprouted or eye side of the potato chunks facing up.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says place the sprouted or eye side of the cubes facing up.\"\n    },\n    {\n      \"text\": \"Separating each chunk by about 6 to 8 inches.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says separate each cube by about 6 to 8 inches.\"\n    },\n    {\n      \"text\": \"Cover the potatoes with a layer of compost and then replace the dirt on top.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says cover potatoes with a layer of compost and replace dirt on top.\"\n    },\n    {\n      \"text\": \"Water the potatoes thoroughly.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says water the potatoes thoroughly.\"\n    },\n    {\n      \"text\": \"Continue watering regularly when the soil is dry to the touch.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says continue watering regularly when soil is dry to the touch.\"\n    },\n    {\n      \"text\": \"Add a 4-inch layer of mulch around the plants to keep the soil cool and maintain moisture.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says add a 4-inch layer of mulch to keep soil cool and maintain moisture.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 877,
+      "completion_tokens": 505,
+      "total_tokens": 1382,
+      "cost": 0.00040328,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00040328,
+        "upstream_inference_prompt_cost": 0.00021138,
+        "upstream_inference_completions_cost": 0.0001919
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 20.220602199988207
+}

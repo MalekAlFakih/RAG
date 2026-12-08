@@ -1,0 +1,51 @@
+{
+  "attempt_id": "bf8cf56dc7f24446838f0dd54a346f9f",
+  "started_utc": "2026-12-07T11:52:24.121097+00:00",
+  "raw_response": {
+    "id": "gen-1796644365-5rdH9GEdrdqtjWUsiyNF",
+    "object": "chat.completion",
+    "created": 1796644365,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims mood swings and dizziness are 'some of the first noticeable signs' and can start 'as early as six weeks,' but the evidence does not establish their timing relative to other symptoms or confirm they are among the earliest.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 518,
+      "completion_tokens": 62,
+      "total_tokens": 580,
+      "cost": 0.00014992,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00014992,
+        "upstream_inference_prompt_cost": 0.00012636,
+        "upstream_inference_completions_cost": 2.356e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 23.67344270000467
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "bcbea72215c940bf9d4abb6cd00b8089",
+  "started_utc": "2026-12-07T11:48:38.221934+00:00",
+  "raw_response": {
+    "id": "gen-1796644118-DXO3uQhViLWkwolhi5tS",
+    "object": "chat.completion",
+    "created": 1796644118,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Preheat the grill to medium heat.\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 says 'Preheat an outdoor grill for medium heat'.\"\n    },\n    {\n      \"text\": \"Season the pork chops with a spice mixture of seasoned salt, black pepper, garlic powder, onion powder, paprika, Worcestershire sauce, and smoke flavoring.\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 lists these ingredients for the spice mixture.\"\n    },\n    {\n      \"text\": \"Allow the pork chops to stand for 10 minutes after sprinkling the spice mixture on both sides.\",\n      \"supported\": true,\n      \"explanation\": \"passage 3 says 'allow to stand for 10 minutes' after sprinkling.\"\n    },\n    {\n      \"text\": \"Grill the pork chops over indirect heat until they are no longer pink inside, which should take around 12 minutes per side.\",\n      \"supported\": true,\n      \"explanation\": \"passage 3 says 'Grill the chops over indirect heat until no longer pink inside, about 12 minutes per side'.\"\n    },\n    {\n      \"text\": \"The passages do not mention the specific temperature or cooking time for the pork chops.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence gives a time but not a specific internal temperature.\"\n    },\n    {\n      \"text\": \"It is recommended to use a meat thermometer to ensure the pork chops reach an internal temperature of at least 145°F (63°C) for medium-rare, 160°F (71°C) for medium, and 170°F (77°C) for well-done.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence mentions meat thermometer or these temperature guidelines.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 670,
+      "completion_tokens": 401,
+      "total_tokens": 1071,
+      "cost": 0.00030994,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030994,
+        "upstream_inference_prompt_cost": 0.00015756,
+        "upstream_inference_completions_cost": 0.00015238
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 18.09367449997808
+}

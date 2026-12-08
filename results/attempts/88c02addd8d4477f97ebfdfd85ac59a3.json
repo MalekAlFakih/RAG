@@ -1,0 +1,51 @@
+{
+  "attempt_id": "88c02addd8d4477f97ebfdfd85ac59a3",
+  "started_utc": "2026-12-07T12:06:46.426731+00:00",
+  "raw_response": {
+    "id": "gen-1796645206-ipjr5nQRK3prDWpE6nrq",
+    "object": "chat.completion",
+    "created": 1796645206,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Passage 1 does not provide any information on how to file a lien on a semi.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 discusses judgment creditors and property transfers to a spouse, not filing a lien on a semi.\"\n    },\n    {\n      \"text\": \"Passage 2 explains the process for placing a lien on business property through a court order.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 describes court filing and judgment for placing a lien on business property.\"\n    },\n    {\n      \"text\": \"Passage 2 does not provide information on how to file a lien on a semi.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 is about business property liens, not specifically semi liens.\"\n    },\n    {\n      \"text\": \"Passage 3 provides instructions on how to file a lien on a specific type of property called an \\\"OTC\\\" (Off-Highway Motor Vehicle Account).\",\n      \"supported\": false,\n      \"explanation\": \"Passage 3 mentions OTC but does not define it as Off-Highway Motor Vehicle Account; evidence does not support that definition.\"\n    },\n    {\n      \"text\": \"Passage 3 explains how one copy of the lien entry form, along with supporting documents, will be attached to the titling documentation, while another copy will be sent to the Michigan Liquor Control Commission.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 3 says sent to OTC, not Michigan Liquor Control Commission; evidence does not mention that commission.\"\n    },\n    {\n      \"text\": \"Passage 3 does not address how to file a lien on a semi.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 discusses lien processing for OTC, not specifically for a semi.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 821,
+      "completion_tokens": 413,
+      "total_tokens": 1234,
+      "cost": 0.00035376,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035376,
+        "upstream_inference_prompt_cost": 0.00019682,
+        "upstream_inference_completions_cost": 0.00015694
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 16.592549699998926
+}

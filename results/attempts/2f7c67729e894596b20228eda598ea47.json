@@ -1,0 +1,51 @@
+{
+  "attempt_id": "2f7c67729e894596b20228eda598ea47",
+  "started_utc": "2026-12-07T11:53:37.596740+00:00",
+  "raw_response": {
+    "id": "gen-1796644417-O0dtwKaImOVE3TmRRYvB",
+    "object": "chat.completion",
+    "created": 1796644417,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims a lien on a semi requires a court order and describes copying and distribution steps. The evidence only supports that a court order is needed for business property (passage 2) and describes copying steps for some unspecified lien (passage 3). It does not support that these specific steps apply to filing a lien on a semi.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 577,
+      "completion_tokens": 85,
+      "total_tokens": 662,
+      "cost": 0.000174,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000174,
+        "upstream_inference_prompt_cost": 0.0001417,
+        "upstream_inference_completions_cost": 3.23e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 7.8871810999989975
+}

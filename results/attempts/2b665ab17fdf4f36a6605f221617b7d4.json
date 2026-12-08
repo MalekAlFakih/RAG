@@ -1,0 +1,51 @@
+{
+  "attempt_id": "2b665ab17fdf4f36a6605f221617b7d4",
+  "started_utc": "2026-12-07T11:56:52.917714+00:00",
+  "raw_response": {
+    "id": "gen-1796644612-Jwj1LmB6OjVwPCq7ErZV",
+    "object": "chat.completion",
+    "created": 1796644612,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"\\\"He Was a Friend of Mine\\\" is a song covered and recorded by various artists.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence shows multiple artists recorded the song.\"\n    },\n    {\n      \"text\": \"In 1963, the Greenbriar Boys recorded the song with singer Dian James.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states Greenbriar Boys recorded it with Dian James in 1963.\"\n    },\n    {\n      \"text\": \"That same year, it was also released by the Briarwood Singers and reached #126 on the Billboard charts.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says Briarwood Singers' version reached #126 in December 1963.\"\n    },\n    {\n      \"text\": \"In 1964, Bobby Bare also recorded the song.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states Bobby Bare recorded it in 1964.\"\n    },\n    {\n      \"text\": \"Petula Clark released a French version.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says Petula Clark released a French version in 1964.\"\n    },\n    {\n      \"text\": \"The song's lyrics include lines such as \\\"He was a friend of mine. He died without a penny he didn't have a dime\\\".\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 contains these exact lyrics.\"\n    },\n    {\n      \"text\": \"The song's lyrics include lines such as \\\"Every time I hear his name, Lord, I just can't keep from crying.\\\"\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 contains these lyrics.\"\n    },\n    {\n      \"text\": \"Bob Dylan is credited as a songwriter of the song.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 credits Bob Dylan as songwriter.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 708,
+      "completion_tokens": 441,
+      "total_tokens": 1149,
+      "cost": 0.00033502,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00033502,
+        "upstream_inference_prompt_cost": 0.00016744,
+        "upstream_inference_completions_cost": 0.00016758
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 20.40905760001624
+}

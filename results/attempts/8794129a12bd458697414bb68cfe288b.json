@@ -1,0 +1,51 @@
+{
+  "attempt_id": "8794129a12bd458697414bb68cfe288b",
+  "started_utc": "2026-12-07T12:03:59.432765+00:00",
+  "raw_response": {
+    "id": "gen-1796645039-n6FOIDwZqVvpTXLNjdJi",
+    "object": "chat.completion",
+    "created": 1796645039,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"DMSO is used for industrial uses, including as an antifreeze and solvent for a wide range of chemicals.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states DMSO has industrial uses as an antifreeze and solvent.\"\n    },\n    {\n      \"text\": \"DMSO is used for medical uses, including to relieve pain, reduce swelling and inflammation, promote healing, and treat a variety of medical ailments such as burns, scleroderma, and soft tissue damage.\",\n      \"supported\": true,\n      \"explanation\": \"Passages 2 and 3 mention pain relief, reducing swelling/inflammation, healing, and treating burns, scleroderma, and soft tissue damage.\"\n    },\n    {\n      \"text\": \"DMSO is used for pain relief for muscles and joints, and as a general pain reliever applied to the skin.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states DMSO pain relief is most frequent for muscles/joints and is a general pain reliever applied to skin.\"\n    },\n    {\n      \"text\": \"DMSO is used for skin care, to penetrate skin and tissue and enter the bloodstream.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 notes DMSO's capacity to penetrate skin/tissue and enter bloodstream.\"\n    },\n    {\n      \"text\": \"DMSO is used for wound healing.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states DMSO has long been used to promote healing for minor cuts/burns.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 648,
+      "completion_tokens": 346,
+      "total_tokens": 994,
+      "cost": 0.00028332,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00028332,
+        "upstream_inference_prompt_cost": 0.00015184,
+        "upstream_inference_completions_cost": 0.00013148
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 12.254741499986267
+}

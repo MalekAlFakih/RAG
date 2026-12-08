@@ -1,0 +1,51 @@
+{
+  "attempt_id": "d64bf670c76348c48c60bfb9583516b6",
+  "started_utc": "2026-12-07T11:55:41.335923+00:00",
+  "raw_response": {
+    "id": "gen-1796644541-u6iA6jOnp0iT93IcU49p",
+    "object": "chat.completion",
+    "created": 1796644541,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Wheat contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists wheat as a gluten-containing grain.\"\n    },\n    {\n      \"text\": \"Wheat derivatives (wheatberries, durum, etc.) contain gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 includes varieties and derivatives of wheat like wheatberries and durum.\"\n    },\n    {\n      \"text\": \"Rye contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists rye as a gluten-containing grain.\"\n    },\n    {\n      \"text\": \"Barley contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists barley as a gluten-containing grain.\"\n    },\n    {\n      \"text\": \"Triticale contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists triticale as a gluten-containing grain.\"\n    },\n    {\n      \"text\": \"Malt contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 includes malt in various forms as gluten-containing.\"\n    },\n    {\n      \"text\": \"Malt forms (malted barley flour, malted milk or milkshakes, malt extract, malt syrup, malt flavoring, malt vinegar) contain gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists these specific malt forms as gluten-containing.\"\n    },\n    {\n      \"text\": \"Brewer's yeast contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists brewer’s yeast as gluten-containing.\"\n    },\n    {\n      \"text\": \"Pasta (ravioli, dumplings, couscous, gnocchi) contains gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists these pastas as common gluten-containing foods.\"\n    },\n    {\n      \"text\": \"Noodles (ramen, udon, soba, chow mein, egg noodles) contain gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists these noodles as common gluten-containing foods.\"\n    },\n    {\n      \"text\": \"Breads and pastries (croissants, pita, naan, bagels, flatbreads, cornbread, potato bread, muffins, donuts, rolls) contain gluten.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists these breads and pastries as common gluten-containing foods.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 702,
+      "completion_tokens": 563,
+      "total_tokens": 1265,
+      "cost": 0.00037982,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00037982,
+        "upstream_inference_prompt_cost": 0.00016588,
+        "upstream_inference_completions_cost": 0.00021394
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 20.856270200019935
+}

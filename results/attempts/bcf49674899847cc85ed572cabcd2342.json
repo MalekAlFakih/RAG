@@ -1,0 +1,51 @@
+{
+  "attempt_id": "bcf49674899847cc85ed572cabcd2342",
+  "started_utc": "2026-12-07T11:58:20.043819+00:00",
+  "raw_response": {
+    "id": "gen-1796644700-SnILZVuUsCUNcrCD3k9q",
+    "object": "chat.completion",
+    "created": 1796644700,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"To plan a trip to Germany, start by budgeting your travel expenses, considering cheap flights, hotels, restaurants, and public transportation.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence mentions budget travel tips, including cheap flights, hotels, restaurants, and public transportation.\"\n        },\n        {\n            \"text\": \"Look for discounts to save money.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence states 'Get discounts and save money in Germany'.\"\n        },\n        {\n            \"text\": \"Check the visa requirements.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence includes 'visa requirements' in travel tips.\"\n        },\n        {\n            \"text\": \"Decide when and where to go.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence mentions 'when and where to go in Germany'.\"\n        },\n        {\n            \"text\": \"Research what to see in Germany.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence includes 'what to see in Germany'.\"\n        },\n        {\n            \"text\": \"Plan your transportation within Germany.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence mentions 'getting around in Germany'.\"\n        },\n        {\n            \"text\": \"If you're traveling with pets, make sure to read about air travel with pets.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence advises to 'Read about air travel with pets'.\"\n        },\n        {\n            \"text\": \"If you're traveling with pets, make sure to read about pet vaccinations.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence mentions 'vaccinations for pets'.\"\n        },\n        {\n            \"text\": \"If you're traveling with pets, make sure to read about pet-friendly hotels.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence includes 'pet-friendly hotels in Germany'.\"\n        },\n        {\n            \"text\": \"If you're traveling with pets, make sure to read about rules for pets on German trains.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence states 'Learn the rules for pets on German trains'.\"\n        },\n        {\n            \"text\": \"Learn about German life and culture to make your trip more enjoyable and rewarding.\",\n            \"supported\": true,\n            \"explanation\": \"Evidence says knowing German life and culture makes the trip more enjoyable and rewarding.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 674,
+      "completion_tokens": 520,
+      "total_tokens": 1194,
+      "cost": 0.0003562,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003562,
+        "upstream_inference_prompt_cost": 0.0001586,
+        "upstream_inference_completions_cost": 0.0001976
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 20.061796299996786
+}

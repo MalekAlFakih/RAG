@@ -1,0 +1,51 @@
+{
+  "attempt_id": "16b977ad88304ebfaadb9f25950f886c",
+  "started_utc": "2026-12-07T11:48:53.561401+00:00",
+  "raw_response": {
+    "id": "gen-1796644133-WlT7DrBzU33IqlwwQ6dx",
+    "object": "chat.completion",
+    "created": 1796644133,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The urinary system works with all other systems to clean blood and remove waste products.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states the urinary system works closely with all other systems to clean blood and remove waste products.\"\n    },\n    {\n      \"text\": \"The respiratory system provides oxygen and removes carbon dioxide from all body parts.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says the respiratory system provides oxygen for all body parts and removes carbon dioxide from several systems.\"\n    },\n    {\n      \"text\": \"The skeletal, muscular, digestive, circulatory, endocrine, lymphatic, immune, and reproductive systems all work together to support overall health and functioning.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 lists these systems as working together to keep the body functioning normally.\"\n    },\n    {\n      \"text\": \"The muscular system helps move the body.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention the muscular system's function of movement.\"\n    },\n    {\n      \"text\": \"The digestive system breaks down food for energy and nutrients.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not describe the digestive system's function.\"\n    },\n    {\n      \"text\": \"The circulatory system transports nutrients and oxygen to all parts of the body.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not describe the circulatory system's function.\"\n    },\n    {\n      \"text\": \"The endocrine system produces hormones that regulate various bodily functions.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not describe the endocrine system's function.\"\n    },\n    {\n      \"text\": \"The lymphatic system helps remove waste and toxins.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not describe the lymphatic system's function.\"\n    },\n    {\n      \"text\": \"The immune system protects the body against infections and diseases.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not describe the immune system's function.\"\n    },\n    {\n      \"text\": \"The reproductive system is responsible for producing offspring.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not describe the reproductive system's function.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 613,
+      "completion_tokens": 491,
+      "total_tokens": 1104,
+      "cost": 0.00032932,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00032932,
+        "upstream_inference_prompt_cost": 0.00014274,
+        "upstream_inference_completions_cost": 0.00018658
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 24.15280549999443
+}

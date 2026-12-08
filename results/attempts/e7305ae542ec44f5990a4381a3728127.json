@@ -1,0 +1,51 @@
+{
+  "attempt_id": "e7305ae542ec44f5990a4381a3728127",
+  "started_utc": "2026-12-07T12:00:06.586494+00:00",
+  "raw_response": {
+    "id": "gen-1796644806-sQV532Bm2yHLsJQIRDzY",
+    "object": "chat.completion",
+    "created": 1796644806,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The fastest method to peel potatoes is described in passage 3.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence compares speeds of methods; passage 3 is just one method.\"\n    },\n    {\n      \"text\": \"Passage 3's method involves plunging the potato into ice water for 10 seconds.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 Step 3 says 'Plunge the potato in ice water for 10 seconds.'\"\n    },\n    {\n      \"text\": \"The ice water causes the surface of the potato to shrink.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 Step 3 says 'The surface of the potato will shrink.'\"\n    },\n    {\n      \"text\": \"The shrinking makes it easier to remove the skin.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 Step 4 implies easier removal as skin falls off.\"\n    },\n    {\n      \"text\": \"Then, simply rub the potato with both hands and the skin will fall right off.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 Step 4 says 'Rub the potato with both hands and watch the skin fall right off.'\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 699,
+      "completion_tokens": 287,
+      "total_tokens": 986,
+      "cost": 0.00027416,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027416,
+        "upstream_inference_prompt_cost": 0.0001651,
+        "upstream_inference_completions_cost": 0.00010906
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 20.786071399983484
+}

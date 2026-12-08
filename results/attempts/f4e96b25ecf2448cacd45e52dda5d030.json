@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f4e96b25ecf2448cacd45e52dda5d030",
+  "started_utc": "2026-12-07T12:06:36.761843+00:00",
+  "raw_response": {
+    "id": "gen-1796645196-JUVx4i4j0ft3kevAltNu",
+    "object": "chat.completion",
+    "created": 1796645196,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"You can attach bird netting to the eves and top of your porch with staples.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 supports attaching netting to eves and top with a staple gun.\"\n    },\n    {\n      \"text\": \"You can install bird netting over your light fixture to deter birds from accessing it.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 supports installing netting over light fixture to block access.\"\n    },\n    {\n      \"text\": \"You can mount a plastic hawk on or near your porch to scare the birds away.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 supports mounting a plastic hawk to scare birds.\"\n    },\n    {\n      \"text\": \"Any product used to deter birds should be nonflammable and safe to use.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says to choose nonflammable, safe netting for light fixtures.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 710,
+      "completion_tokens": 233,
+      "total_tokens": 943,
+      "cost": 0.0002565,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002565,
+        "upstream_inference_prompt_cost": 0.00016796,
+        "upstream_inference_completions_cost": 8.854e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 12.164927000005264
+}

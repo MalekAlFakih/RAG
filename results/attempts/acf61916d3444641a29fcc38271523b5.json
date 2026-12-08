@@ -1,0 +1,51 @@
+{
+  "attempt_id": "acf61916d3444641a29fcc38271523b5",
+  "started_utc": "2026-12-07T11:58:19.027601+00:00",
+  "raw_response": {
+    "id": "gen-1796644699-fJvMlPyRXCJIRoywq43j",
+    "object": "chat.completion",
+    "created": 1796644699,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The average temperature in Sausalito ranges from 50°F (December) to 58°F (September).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states highest monthly average is 58°F in September and lowest is 50°F in December.\"\n    },\n    {\n      \"text\": \"Sausalito receives an average of 34 inches of rain per year.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states Sausalito gets 34 inches of rain per year.\"\n    },\n    {\n      \"text\": \"The most precipitation occurs in January (0 inches).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states most monthly precipitation is in January with 0 inches.\"\n    },\n    {\n      \"text\": \"The air quality index in Sausalito is 13% better than the national average.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states air quality index is 13% better than national average.\"\n    },\n    {\n      \"text\": \"The pollution index in Sausalito is 61% worse than the national average.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states pollution index is 61% worse than national average.\"\n    },\n    {\n      \"text\": \"Sausalito experiences 256 sunny days per year.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states there are 256 sunny days per year in Sausalito.\"\n    },\n    {\n      \"text\": \"Sausalito has an average of 56 days with measurable precipitation.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states number of days with any measurable precipitation is 56.\"\n    },\n    {\n      \"text\": \"Sperling's comfort index for Sausalito is 84 out of 100.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states Sperling's comfort index for Sausalito is 84 out of 100.\"\n    },\n    {\n      \"text\": \"A comfort index score of 84 indicates a comfortable year-round climate.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says a higher score indicates a more comfortable year-around climate.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 813,
+      "completion_tokens": 512,
+      "total_tokens": 1325,
+      "cost": 0.0003893,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003893,
+        "upstream_inference_prompt_cost": 0.00019474,
+        "upstream_inference_completions_cost": 0.00019456
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 20.552775200019823
+}

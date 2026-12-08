@@ -1,0 +1,51 @@
+{
+  "attempt_id": "a6d79de27e504f4daec661b7de2a2d8e",
+  "started_utc": "2026-12-07T12:07:56.296442+00:00",
+  "raw_response": {
+    "id": "gen-1796645276-IO0g5YeJ2XFIUrRjTf8R",
+    "object": "chat.completion",
+    "created": 1796645276,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"White represents purity\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'White is a symbol of purity'.\"\n    },\n    {\n      \"text\": \"Blue represents patriotism\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'blue stands for the patriotism of the people of Tennessee'.\"\n    },\n    {\n      \"text\": \"Red represents the willingness to shed blood during warfare\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'red stands for the readiness of the people to shed blood during warfare'.\"\n    },\n    {\n      \"text\": \"The three white stars on the flag represent the three grand divisions of Tennessee: East, Middle, and West\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says 'The 3 white stars symbolize the 3 disparate forms of land that divide the state.' Passage 3 explicitly names them as East, Middle, and West.\"\n    },\n    {\n      \"text\": \"The blue field with the white stars is meant to symbolize the three divisions bound together as one\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'They are bound together by the endless circle of the blue field... three bound together in one-an indissoluble trinity.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 854,
+      "completion_tokens": 308,
+      "total_tokens": 1162,
+      "cost": 0.00031412,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00031412,
+        "upstream_inference_prompt_cost": 0.00019708,
+        "upstream_inference_completions_cost": 0.00011704
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 28.589227499993285
+}

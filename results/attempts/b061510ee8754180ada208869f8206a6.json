@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b061510ee8754180ada208869f8206a6",
+  "started_utc": "2026-12-07T12:08:25.414117+00:00",
+  "raw_response": {
+    "id": "gen-1796645305-HYddTvYT6xz8D6gsBULk",
+    "object": "chat.completion",
+    "created": 1796645305,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer's steps match the evidence in passage 2, including using Control Panel, Hardware and Sound, Printers, right-clicking to delete, and using 'Run as administrator' if needed.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 473,
+      "completion_tokens": 56,
+      "total_tokens": 529,
+      "cost": 0.00013594,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00013594,
+        "upstream_inference_prompt_cost": 0.00011466,
+        "upstream_inference_completions_cost": 2.128e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 6.773174900008598
+}

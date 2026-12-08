@@ -1,0 +1,51 @@
+{
+  "attempt_id": "47498122e8c54b4fa04d07db966103c1",
+  "started_utc": "2026-12-07T12:03:11.215689+00:00",
+  "raw_response": {
+    "id": "gen-1796644992-BA542srK92vHe33SNa2j",
+    "object": "chat.completion",
+    "created": 1796644992,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Both systems are dedicated to maintaining homeostasis and coordinating the activities of cells, tissues, organs, and systems.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states both systems maintain homeostasis by coordinating and regulating activities.\"\n    },\n    {\n      \"text\": \"Both systems are regulated by negative feedback mechanisms.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states both systems are regulated by negative feedback mechanisms.\"\n    },\n    {\n      \"text\": \"Chemical messengers play a crucial role in both systems.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states chemical messengers are important in both systems.\"\n    },\n    {\n      \"text\": \"The nervous system is composed of neuron cells.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states the nervous system is made of neuron cells.\"\n    },\n    {\n      \"text\": \"The endocrine system is made up of glands.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states the Endocrine System is made of glands.\"\n    },\n    {\n      \"text\": \"Transmission in the nervous system occurs through electrochemical pulses.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states transmission is performed by electrochemical pulses in nervous system.\"\n    },\n    {\n      \"text\": \"Chemical hormones are responsible for signal transmission in the endocrine system.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states hormones are responsible for signal transmission in Endocrine System.\"\n    },\n    {\n      \"text\": \"The nervous system utilizes interconnected cells to transmit signals.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states the nervous system is continuous with interconnected cells.\"\n    },\n    {\n      \"text\": \"The organs of the endocrine system are discrete and not physically connected.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states Endocrine System organs are not physically connected and are discrete.\"\n    },\n    {\n      \"text\": \"The nervous system transmits signals through neurons.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states the nervous system utilizes neurons to transmit signals.\"\n    },\n    {\n      \"text\": \"The endocrine system uses the circulatory system to transmit signals.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states the circulatory system is used by the Endocrine System to transmit signals.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 641,
+      "completion_tokens": 536,
+      "total_tokens": 1177,
+      "cost": 0.0003537,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003537,
+        "upstream_inference_prompt_cost": 0.00015002,
+        "upstream_inference_completions_cost": 0.00020368
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 38.23886670000502
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "f670a0088f8a4c6bbb0b1c878c443f3d",
+  "started_utc": "2026-12-07T11:48:02.334068+00:00",
+  "raw_response": {
+    "id": "gen-1796644082-Ez40AqZyl8Huu2PsP1Za",
+    "object": "chat.completion",
+    "created": 1796644082,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Cut large, sprouted potatoes into chunks with two or three eyes each using a sharp knife.\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 says to cut large sprouted potatoes into chunks with two or three eyes.\"\n    },\n    {\n      \"text\": \"Set the potato chunks on a tray or cookie sheet and allow them to dry out for a cool, dark location overnight.\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 says to place chunks on a tray in a cool, dark location overnight to dry.\"\n    },\n    {\n      \"text\": \"Once the cut ends are dry, thoroughly wash the potatoes.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence says 'ater the potatoes thoroughly' (likely 'water'), not wash.\"\n    },\n    {\n      \"text\": \"Plant the potatoes in the ground, either whole or cut into cubes with a sprout on each cube.\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 says small potatoes can be planted whole; passage 3 says cut into cubes with a sprout.\"\n    },\n    {\n      \"text\": \"Space the potatoes about 6 to 8 inches apart.\",\n      \"supported\": true,\n      \"explanation\": \"passage 3 says separate cubes by about 6 to 8 inches.\"\n    },\n    {\n      \"text\": \"Cover them with a layer of compost.\",\n      \"supported\": true,\n      \"explanation\": \"passage 3 says cover potatoes with a layer of compost.\"\n    },\n    {\n      \"text\": \"Replace the dirt on top of the plantings.\",\n      \"supported\": true,\n      \"explanation\": \"passage 3 says replace the dirt on top.\"\n    },\n    {\n      \"text\": \"Water the potatoes regularly when the soil is dry to the touch.\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 says continue watering regularly when soil is dry.\"\n    },\n    {\n      \"text\": \"Add a 4-inch layer of mulch around the plants, pulling it back at least 4 inches from the sprouting potato vines.\",\n      \"supported\": true,\n      \"explanation\": \"passage 1 says add a 4-inch mulch layer, pulling back at least 4 inches.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 925,
+      "completion_tokens": 506,
+      "total_tokens": 1431,
+      "cost": 0.00041614,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00041614,
+        "upstream_inference_prompt_cost": 0.00022386,
+        "upstream_inference_completions_cost": 0.00019228
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 19.786049999995157
+}

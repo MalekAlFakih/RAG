@@ -1,0 +1,51 @@
+{
+  "attempt_id": "5f7ace30bc4741e8929459b096ca5367",
+  "started_utc": "2026-12-07T12:04:09.531085+00:00",
+  "raw_response": {
+    "id": "gen-1796645049-3W8fhx5djLBW5kPq8815",
+    "object": "chat.completion",
+    "created": 1796645049,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims to apply to a '2006 Chevy' generically, but the evidence only supports removal for a Chevy HHR rear door. It does not establish the procedure is the same for all 2006 Chevy models.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 700,
+      "completion_tokens": 65,
+      "total_tokens": 765,
+      "cost": 0.00019838,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00019838,
+        "upstream_inference_prompt_cost": 0.00017368,
+        "upstream_inference_completions_cost": 2.47e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 7.981977399991592
+}

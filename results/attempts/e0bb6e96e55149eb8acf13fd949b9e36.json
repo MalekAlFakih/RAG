@@ -1,0 +1,51 @@
+{
+  "attempt_id": "e0bb6e96e55149eb8acf13fd949b9e36",
+  "started_utc": "2026-12-07T11:58:51.162891+00:00",
+  "raw_response": {
+    "id": "gen-1796644731-2E3H4Jv1UkPghqmR2Cra",
+    "object": "chat.completion",
+    "created": 1796644731,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"PSA (Prostate-Specific Antigen) levels refer to the measure of the amount of PSA proteins present in a man's blood.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states PSA is a protein produced by the prostate and the test measures its level in blood.\"\n    },\n    {\n      \"text\": \"The PSA test is used to detect and monitor prostate cancer, as well as non-cancerous conditions such as prostatitis and benign prostatic hyperplasia (BPH).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says elevated PSA is often linked to prostate cancer; passage 2 lists prostatitis and enlarged prostate; passage 3 mentions BPH.\"\n    },\n    {\n      \"text\": \"The test involves taking a blood sample to be analyzed in a laboratory.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 explicitly states a blood sample is sent to a lab for analysis.\"\n    },\n    {\n      \"text\": \"The results are typically reported as ng/mL (nanograms per milliliter) of blood.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says results are usually reported as nanograms per milliliter (ng/mL).\"\n    },\n    {\n      \"text\": \"Elevated PSA levels may indicate prostate cancer, prostatitis, or an enlarged prostate.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 directly states elevated PSA may indicate prostate cancer, prostatitis, or an enlarged prostate.\"\n    },\n    {\n      \"text\": \"Total PSA levels between 4.0 ng/ml and 10.0 ng/ml may indicate prostate cancer, BPH, or inflammation of the prostate.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says total PSA levels in that range may indicate prostate cancer, BPH, or inflammation.\"\n    },\n    {\n      \"text\": \"Total PSA levels between 4.0 ng/ml and 10.0 ng/ml have a higher likelihood in the elderly.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states these conditions are more common in the elderly, as is a general increase in PSA levels.\"\n    },\n    {\n      \"text\": \"Free PSA test can help to distinguish between prostate cancer and other non-cancer causes of elevated PSA levels.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says a free PSA test can help distinguish between cancer and non-cancer causes.\"\n    },\n    {\n      \"text\": \"PSA levels refer to the amount of PSA proteins present in a man's blood.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 indicates PSA levels measure PSA in blood.\"\n    },\n    {\n      \"text\": \"Elevated levels may indicate prostate cancer, prostatitis, or an enlarged prostate.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 supports that elevated PSA may indicate these conditions.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 926,
+      "completion_tokens": 649,
+      "total_tokens": 1575,
+      "cost": 0.00047074,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00047074,
+        "upstream_inference_prompt_cost": 0.00022412,
+        "upstream_inference_completions_cost": 0.00024662
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 43.34862280002562
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "d5897491ebf34c74bc91610bc626e401",
+  "started_utc": "2026-12-07T11:54:29.200996+00:00",
+  "raw_response": {
+    "id": "gen-1796644469-TkXh4d9EiMIwZx5wPXBL",
+    "object": "chat.completion",
+    "created": 1796644469,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Salary exchange pension contributions allow employees to give up part of their salary or bonus in exchange for a pension payment made by their employer.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'An employee agrees to give up part of their salary or bonus in exchange for a pension payment paid by their employer.'\"\n    },\n    {\n      \"text\": \"This arrangement benefits both employers and employees as employers pay lower National Insurance Contributions (NICs) due to the reduced salary.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says: 'Employers pay lower NICs as a result of paying their employees a reduced salary.'\"\n    },\n    {\n      \"text\": \"Employees can save money by making pension contributions through this method.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Salary exchange is a way of making pension contributions that could allow both employers and employees to save money.'\"\n    },\n    {\n      \"text\": \"The amount of salary waived under the salary exchange is equivalent to the regular pension contribution.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'The salary you waive under the Salary Exchange is equal to the value of your regular pension contribution.'\"\n    },\n    {\n      \"text\": \"The employer pays a corresponding amount into the pension scheme.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'the University would then pay a corresponding amount into the relevant pension scheme.'\"\n    },\n    {\n      \"text\": \"The specific details of the contributions may vary depending on the pension scheme being used.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 gives examples for USS and USPAS schemes, showing variation.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 767,
+      "completion_tokens": 399,
+      "total_tokens": 1166,
+      "cost": 0.0003344,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003344,
+        "upstream_inference_prompt_cost": 0.00018278,
+        "upstream_inference_completions_cost": 0.00015162
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 11.164622600015718
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "9af226f11eef4d59a7ef15975d54731f",
+  "started_utc": "2026-12-07T11:56:13.748493+00:00",
+  "raw_response": {
+    "id": "gen-1796644573-5YciTYLWqg04xIvvRhe9",
+    "object": "chat.completion",
+    "created": 1796644573,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"All steps are directly supported by passages 2 and 3, which describe laying the quilt flat and folding each corner toward the center on the bias.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 622,
+      "completion_tokens": 46,
+      "total_tokens": 668,
+      "cost": 0.00017088,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017088,
+        "upstream_inference_prompt_cost": 0.0001534,
+        "upstream_inference_completions_cost": 1.748e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 6.017760799993994
+}

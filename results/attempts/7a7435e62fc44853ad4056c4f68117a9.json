@@ -1,0 +1,51 @@
+{
+  "attempt_id": "7a7435e62fc44853ad4056c4f68117a9",
+  "started_utc": "2026-12-07T11:46:46.086973+00:00",
+  "raw_response": {
+    "id": "gen-1796644006-lwH5cli3gCEo9R1sfao3",
+    "object": "chat.completion",
+    "created": 1796644006,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Red and white blood cells are both found in blood.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Both red blood cells and white blood cells are found in blood.'\"\n    },\n    {\n      \"text\": \"Red and white blood cells are both part of the circulatory system.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'The red blood cells and the White Blood Cells can are found in the circulatory system.'\"\n    },\n    {\n      \"text\": \"Red and white blood cells both have a cell membrane and cytoplasm.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'It both have cell membrane and cytoplasm.'\"\n    },\n    {\n      \"text\": \"Red and white blood cells are both formed from pluripotent stem cells in red bone marrow.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'RBCs, WBCs are formed from pluripotent stem cells in red bone marrow.'\"\n    },\n    {\n      \"text\": \"Red blood cells are responsible for oxygen delivery.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Red blood cells are responsible for the oxygen delivery from the lungs to the tissue in the body.'\"\n    },\n    {\n      \"text\": \"White blood cells are part of the immune system and help the body combat disease.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'White blood cells are part of the Immune System and help the body combat disease, viruses, etc.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 689,
+      "completion_tokens": 367,
+      "total_tokens": 1056,
+      "cost": 0.00030196,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030196,
+        "upstream_inference_prompt_cost": 0.0001625,
+        "upstream_inference_completions_cost": 0.00013946
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 18.74812859998201
+}

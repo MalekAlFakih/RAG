@@ -1,0 +1,51 @@
+{
+  "attempt_id": "82f2de0e17b74b8cabef2ff8cc62c397",
+  "started_utc": "2026-12-07T11:59:39.384534+00:00",
+  "raw_response": {
+    "id": "gen-1796644779-CDpgVsUS2w3SQOSR13Lb",
+    "object": "chat.completion",
+    "created": 1796644779,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Group A beta-hemolytic streptococci (Streptococcus pyogenes) is the most common cause of necrotizing fasciitis.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence states it is common or many cases are caused by it, but does not explicitly state it is the most common.\"\n    },\n    {\n      \"text\": \"Group A beta-hemolytic streptococci accounts for around 70% of cases.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence provides a specific percentage like 70%.\"\n    },\n    {\n      \"text\": \"Other types of bacteria, including staphylococcus, can also cause necrotizing fasciitis.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states staphylococcus and others have been associated with the disease.\"\n    },\n    {\n      \"text\": \"Prior trauma, such as cuts, scrapes, insect bites, burns, or needle puncture wounds, can increase the risk of developing necrotizing fasciitis.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states there is a history of prior trauma in many cases.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 867,
+      "completion_tokens": 267,
+      "total_tokens": 1134,
+      "cost": 0.00031024,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00031024,
+        "upstream_inference_prompt_cost": 0.00020878,
+        "upstream_inference_completions_cost": 0.00010146
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 27.444581999996444
+}

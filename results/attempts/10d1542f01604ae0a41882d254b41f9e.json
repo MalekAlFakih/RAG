@@ -1,0 +1,51 @@
+{
+  "attempt_id": "10d1542f01604ae0a41882d254b41f9e",
+  "started_utc": "2026-12-07T11:49:05.216624+00:00",
+  "raw_response": {
+    "id": "gen-1796644145-uwzpZykmnBnryEQdlfW9",
+    "object": "chat.completion",
+    "created": 1796644145,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"A caldera is formed when a chamber of magma and lava underneath the ground empties, creating a large cavity that causes the overlying rocks to collapse, resulting in a large depression.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states a caldera results from an emptied magma chamber causing overground rocks to collapse.\"\n    },\n    {\n      \"text\": \"A crater is formed by the impact of a meteorite, which creates a depression in the ground.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 explicitly states craters are caused by impacts from meteorites.\"\n    },\n    {\n      \"text\": \"A caldera is typically larger than a crater.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not compare typical sizes; it states calderas are at least 1 km, craters range from very small to several hundred km.\"\n    },\n    {\n      \"text\": \"A caldera has a diameter of at least one kilometer.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 cites USGS: a caldera is at least one km across.\"\n    },\n    {\n      \"text\": \"A crater can range in size from very small to several hundred kilometers across.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states craters range from very small to several hundred km across.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 801,
+      "completion_tokens": 318,
+      "total_tokens": 1119,
+      "cost": 0.00031246,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00031246,
+        "upstream_inference_prompt_cost": 0.00019162,
+        "upstream_inference_completions_cost": 0.00012084
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 21.63769420000608
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "9d6f2ebe997e49298da7ef3c0348e7ce",
+  "started_utc": "2026-12-07T11:54:36.091994+00:00",
+  "raw_response": {
+    "id": "gen-1796644476-lDjGFaU54eBzlRDyxTza",
+    "object": "chat.completion",
+    "created": 1796644476,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To breed a Shugabeats, you need to use the Shugabush and the Furcorn in the Shugabush Island breeding structure.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'to breed the Shugabeats, you need to use the Shugabush and the Furcorn in the Shugabush Island breeding structure.'\"\n    },\n    {\n      \"text\": \"Breeding the monsters left or right does not matter.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 includes: 'BREEDING NOTES: Keep in mind that breeding the monsters left or right does not matter.'\"\n    },\n    {\n      \"text\": \"Breeding is not a guaranteed process, and you may need to try multiple times to successfully breed the Shugabeats.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Either breeding method is not 100% guarantee. Simply keep on trying if you fail.'\"\n    },\n    {\n      \"text\": \"The Shugabeats is a Generation 2 monster.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence mentions Shugabeats being Generation 2; passage 3 discusses Generation 2 monsters generally.\"\n    },\n    {\n      \"text\": \"You will need to have both a Generation 1 monster and another monster of any level to create it.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence links Shugabeats to Generation 1 monsters; passage 3 describes Generation 2 creation methods.\"\n    },\n    {\n      \"text\": \"If you don't have a Generation 1 monster, you can use a basic monster and a Generation 1 monster to create a Generation 2 monster.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 3 says Generation 2 monsters can be created by breeding two Generation 1 monsters or a basic and a Generation 1 monster, but this is general, not specific to Shugabeats.\"\n    },\n    {\n      \"text\": \"The Shugabeats possesses the Water element.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence mentions Shugabeats having the Water element; passage 1 discusses Water in a different context.\"\n    },\n    {\n      \"text\": \"Breeding it with a monster that has the Water element will increase the chances of getting a Shugabeats as an offspring.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence supports this; passage 1 mentions Water for breeding Bowgart, not Shugabeats.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 896,
+      "completion_tokens": 577,
+      "total_tokens": 1473,
+      "cost": 0.00042726,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00042726,
+        "upstream_inference_prompt_cost": 0.000208,
+        "upstream_inference_completions_cost": 0.00021926
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 27.03896090001217
+}

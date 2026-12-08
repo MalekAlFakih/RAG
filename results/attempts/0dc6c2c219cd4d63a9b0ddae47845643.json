@@ -1,0 +1,51 @@
+{
+  "attempt_id": "0dc6c2c219cd4d63a9b0ddae47845643",
+  "started_utc": "2026-12-07T11:54:20.548060+00:00",
+  "raw_response": {
+    "id": "gen-1796644460-isvw8KG8A7P2GFJi9hqQ",
+    "object": "chat.completion",
+    "created": 1796644460,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer states craters are formed by sinking rocks due to high pressure, but the evidence says craters are caused by meteorite impacts, not volcanic sinking. This contradicts the evidence.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 691,
+      "completion_tokens": 53,
+      "total_tokens": 744,
+      "cost": 0.00019148,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00019148,
+        "upstream_inference_prompt_cost": 0.00017134,
+        "upstream_inference_completions_cost": 2.014e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 3.9083794000034686
+}

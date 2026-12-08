@@ -1,0 +1,51 @@
+{
+  "attempt_id": "80a1e8010ef7488a80574dcbcfd823a5",
+  "started_utc": "2026-12-07T11:48:22.097099+00:00",
+  "raw_response": {
+    "id": "gen-1796644102-l5Gil0Btwiv1r17VtSSx",
+    "object": "chat.completion",
+    "created": 1796644102,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To remove an oil stain from a concrete driveway, one can use a combination of water, a commercial-grade cleaner, and a brush or broom to scrub the area.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence mentions using water, commercial-grade cleaner, and scrubbing with a brush or broom.\"\n    },\n    {\n      \"text\": \"Applying a poultice method can also be effective depending on the type and size of the stain.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states poultice method is for fresh or small stubborn stains.\"\n    },\n    {\n      \"text\": \"Using a high-pressure hose can also be effective depending on the type and size of the stain.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence warns against high-pressure hose as it may push oil deeper.\"\n    },\n    {\n      \"text\": \"It is important to avoid using a high-pressure hose as it may push the oil deeper into the pavement.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence explicitly advises not to use high-pressure hose for this reason.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 707,
+      "completion_tokens": 254,
+      "total_tokens": 961,
+      "cost": 0.0002637,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002637,
+        "upstream_inference_prompt_cost": 0.00016718,
+        "upstream_inference_completions_cost": 9.652e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 14.325114300008863
+}

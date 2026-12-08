@@ -1,0 +1,51 @@
+{
+  "attempt_id": "83e7111937de42538608037c90904f79",
+  "started_utc": "2026-12-07T11:59:08.740066+00:00",
+  "raw_response": {
+    "id": "gen-1796644748-4JWMPIsvR1SGwHY3xVOi",
+    "object": "chat.completion",
+    "created": 1796644748,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer's steps align with the evidence: obtain Shugabush from another island, hatch eggs, buy breeding structure, and breed Shugabush with Furcorn on Shugabush Island.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 624,
+      "completion_tokens": 57,
+      "total_tokens": 681,
+      "cost": 0.00017558,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017558,
+        "upstream_inference_prompt_cost": 0.00015392,
+        "upstream_inference_completions_cost": 2.166e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 7.45200710001518
+}

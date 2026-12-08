@@ -1,0 +1,51 @@
+{
+  "attempt_id": "5d8c437249f34f69b02db5baf382d126",
+  "started_utc": "2026-12-07T11:54:58.265663+00:00",
+  "raw_response": {
+    "id": "gen-1796644498-lexkHoPRFEu0bfnKMQOA",
+    "object": "chat.completion",
+    "created": 1796644498,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": false,\n  \"explanation\": \"The answer correctly states that the normal BNP value is not explicitly given in the passages, and infers from the evidence that normal levels are low and do not indicate heart failure, which is supported by passages 2 and 3.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 795,
+      "completion_tokens": 63,
+      "total_tokens": 858,
+      "cost": 0.00022232,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00022232,
+        "upstream_inference_prompt_cost": 0.00019838,
+        "upstream_inference_completions_cost": 2.394e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 4.659320700011449
+}

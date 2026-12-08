@@ -1,0 +1,51 @@
+{
+  "attempt_id": "2d8daf85d4884b688f5660f07f83f080",
+  "started_utc": "2026-12-07T11:57:28.638469+00:00",
+  "raw_response": {
+    "id": "gen-1796644648-ng8RHZesE3R7n5g7tLsB",
+    "object": "chat.completion",
+    "created": 1796644648,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Bring a large pot of water to a boil.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'Bring a large pot of water to a boil.'\"\n    },\n    {\n      \"text\": \"Crack an egg into the PoachPod, being careful not to break the yolk.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'Crack an egg and gently slide the egg into your silicone poaching pod, being careful not to break the egg's yolk.'\"\n    },\n    {\n      \"text\": \"Float the PoachPod in the boiling water, making sure it stays upright and no water gets into the pod.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'Carefully float the poaching pod in the boiling water, making sure the pod stays upright and no water gets into the pod.'\"\n    },\n    {\n      \"text\": \"Cover the pot with a tight-fitting lid and cook for 4-6 minutes.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'cover the pan with a tight-fitting lid and cook for about 4-6 minutes.'\"\n    },\n    {\n      \"text\": \"Remove the lid and carefully lift the PoachPod out of the hot water with a large slotted spoon or tongs.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'Remove the lid and use a large slotted spoon or tongs to lift the poaching pod out of the hot water.'\"\n    },\n    {\n      \"text\": \"Flip the PoachPod upside down over a plate and gently press on the bottom to release the poached egg.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'Flip the poaching pod upside down over a plate and gently press on the bottom to release your poached egg onto the plate.'\"\n    },\n    {\n      \"text\": \"It is recommended to lightly oil the PoachPod before cracking the egg into it.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Instructions say to lightly oil the pod before cracking an egg into it.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 885,
+      "completion_tokens": 498,
+      "total_tokens": 1383,
+      "cost": 0.00039438,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00039438,
+        "upstream_inference_prompt_cost": 0.00020514,
+        "upstream_inference_completions_cost": 0.00018924
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.590528200002154
+}

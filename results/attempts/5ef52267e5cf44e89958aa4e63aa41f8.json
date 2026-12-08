@@ -1,0 +1,51 @@
+{
+  "attempt_id": "5ef52267e5cf44e89958aa4e63aa41f8",
+  "started_utc": "2026-12-07T11:53:03.447323+00:00",
+  "raw_response": {
+    "id": "gen-1796644383-BrQbuXGxllVb3STZSlCh",
+    "object": "chat.completion",
+    "created": 1796644383,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer includes 'use a hair dryer to completely dry your hair' and 'be gentle when handling wet hair to prevent damage,' which are not supported by the supplied evidence. The evidence only mentions using a hair dryer in passage 3, but does not recommend it as a step for proper cleaning; it is presented as a separate action after washing.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 674,
+      "completion_tokens": 86,
+      "total_tokens": 760,
+      "cost": 0.0001996,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001996,
+        "upstream_inference_prompt_cost": 0.00016692,
+        "upstream_inference_completions_cost": 3.268e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.221132000006037
+}

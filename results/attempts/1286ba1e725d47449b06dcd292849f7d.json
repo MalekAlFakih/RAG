@@ -1,0 +1,51 @@
+{
+  "attempt_id": "1286ba1e725d47449b06dcd292849f7d",
+  "started_utc": "2026-12-07T12:00:19.575118+00:00",
+  "raw_response": {
+    "id": "gen-1796644819-DatSmEDJqADlMbKiutr0",
+    "object": "chat.completion",
+    "created": 1796644819,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To clean tarnished jewelry at home, first determine the extent of the tarnish.\",\n      \"supported\": true,\n      \"explanation\": \"The answer's initial step is a logical inference from the evidence, which provides different methods based on tarnish severity.\"\n    },\n    {\n      \"text\": \"If the jewelry is slightly dull, filmy, or starting to discolor, mix a few drops of mild dish soap with warm water and dip a soft cloth into the solution.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 supports this for items that are dull, filmy, or starting to discolor.\"\n    },\n    {\n      \"text\": \"Rub the jewelry with the cloth, rinse in cool water, and buff with a cloth until dry.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 describes rubbing, rinsing in cool water, and buffing until dry.\"\n    },\n    {\n      \"text\": \"If the tarnish is heavier, mix a paste of three parts baking soda to one part water.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 supports this for heavier tarnish.\"\n    },\n    {\n      \"text\": \"Wet the jewelry and apply the cleaner with a soft, lint-free cloth.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to wet the silver and apply with a soft, lint-free cloth.\"\n    },\n    {\n      \"text\": \"If your silver jewelry is lightly tarnished, you can also try submerging it in a hot saltwater bath.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 describes a hot saltwater bath for lightly tarnished silver.\"\n    },\n    {\n      \"text\": \"Ensure that if your jewelry has gemstones, they won't be affected by the saltwater.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 advises checking gemstones won't be affected by saltwater.\"\n    },\n    {\n      \"text\": \"For diamonds, clean with warm soapy water and a soft-bristle brush or old toothbrush, and pat dry with a soft cloth.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 supports cleaning diamonds with warm soapy water and a soft-bristle brush or old toothbrush, patting dry.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 737,
+      "completion_tokens": 522,
+      "total_tokens": 1259,
+      "cost": 0.00037334,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00037334,
+        "upstream_inference_prompt_cost": 0.00017498,
+        "upstream_inference_completions_cost": 0.00019836
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 37.07520530000329
+}

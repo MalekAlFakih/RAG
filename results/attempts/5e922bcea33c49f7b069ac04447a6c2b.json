@@ -1,0 +1,51 @@
+{
+  "attempt_id": "5e922bcea33c49f7b069ac04447a6c2b",
+  "started_utc": "2026-12-07T11:50:43.763805+00:00",
+  "raw_response": {
+    "id": "gen-1796644243-4R2B5K13Acsj4z6Uoy5v",
+    "object": "chat.completion",
+    "created": 1796644243,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Vietnam and India have different approaches to education.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 contrasts India's early focus on enrollment with Vietnam's equitable system.\"\n    },\n    {\n      \"text\": \"Vietnam focuses on making its education system relatively equitable for all students, regardless of socioeconomic status.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states Vietnam's system is equitable, so poorer children get the same deal.\"\n    },\n    {\n      \"text\": \"India initially focused on getting children into school.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says India's early focus was getting children into school.\"\n    },\n    {\n      \"text\": \"Vietnam and India support each other's interests.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states India supported Vietnam's independence and unification.\"\n    },\n    {\n      \"text\": \"India supported Vietnam's independence.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says India supported Vietnam's independence from France.\"\n    },\n    {\n      \"text\": \"India opposed American involvement in the Vietnam War.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states India opposed American involvement in the Vietnam War.\"\n    },\n    {\n      \"text\": \"There does not seem to be any significant cultural or economic links mentioned between the two countries.\",\n      \"supported\": false,\n      \"explanation\": \"Passage 2 explicitly mentions cultural and economic links date back to 2nd century.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 712,
+      "completion_tokens": 354,
+      "total_tokens": 1066,
+      "cost": 0.000303,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000303,
+        "upstream_inference_prompt_cost": 0.00016848,
+        "upstream_inference_completions_cost": 0.00013452
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 22.93408430001
+}

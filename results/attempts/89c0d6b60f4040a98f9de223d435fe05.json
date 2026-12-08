@@ -1,0 +1,51 @@
+{
+  "attempt_id": "89c0d6b60f4040a98f9de223d435fe05",
+  "started_utc": "2026-12-07T11:47:06.692900+00:00",
+  "raw_response": {
+    "id": "gen-1796644026-8TJBJn6o5BDcRmGVPCzT",
+    "object": "chat.completion",
+    "created": 1796644026,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Locate the dryer vent cover on the outside of your house.\",\n      \"supported\": true,\n      \"explanation\": \"Step 1 in passage 1 says to locate the dryer vent cover.\"\n    },\n    {\n      \"text\": \"Remove the cover by sliding it out if it isn't fastened or sealed to the exterior.\",\n      \"supported\": true,\n      \"explanation\": \"Step 2 in passage 1 says to remove the cover; it should slide out if not fastened/sealed.\"\n    },\n    {\n      \"text\": \"Use a dryer vent brush to remove lint from the hole where the vent connects to the dryer.\",\n      \"supported\": true,\n      \"explanation\": \"Step 3 in passage 1 says to use the brush to remove lint from inside the hole.\"\n    },\n    {\n      \"text\": \"Remove the vent from the back of the dryer by unscrewing the vent clamp and sliding the vent out of the elbow-shaped joint.\",\n      \"supported\": true,\n      \"explanation\": \"Step 4 (labeled Step 3) in passage 1 describes this removal process.\"\n    },\n    {\n      \"text\": \"Clean the lint from the vent and the hole in the back of the dryer using the dryer vent brush.\",\n      \"supported\": true,\n      \"explanation\": \"Step 4 in passage 1 says to use the brush to remove lint from the vent and the hole.\"\n    },\n    {\n      \"text\": \"Reconnect the vent and move the dryer back against the wall.\",\n      \"supported\": true,\n      \"explanation\": \"Step 5 in passage 1 says to reconnect the vent and move the dryer back.\"\n    },\n    {\n      \"text\": \"If desired, remove the bottom front panel of the dryer and clean the area around the lint filter.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says you may want to remove the bottom front panel and clean there, including around the lint filter.\"\n    },\n    {\n      \"text\": \"Use a vacuum nozzle to clean the lint deposits in the area around the lint filter frame.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions using a vac nozzle for lint deposits after removing the lint filter frame.\"\n    },\n    {\n      \"text\": \"Passage 3 provides additional information but does not provide specific instructions for cleaning the dryer vent.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions clogging and cleaning but lacks step-by-step instructions like passages 1-2.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 972,
+      "completion_tokens": 555,
+      "total_tokens": 1527,
+      "cost": 0.00044698,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00044698,
+        "upstream_inference_prompt_cost": 0.00023608,
+        "upstream_inference_completions_cost": 0.0002109
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 20.78296839998802
+}

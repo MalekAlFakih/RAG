@@ -1,0 +1,51 @@
+{
+  "attempt_id": "973bcad4159b48e0b7b23706b8773712",
+  "started_utc": "2026-12-07T11:55:36.917902+00:00",
+  "raw_response": {
+    "id": "gen-1796644537-SFXKtGvbRhfYtiWKJYni",
+    "object": "chat.completion",
+    "created": 1796644537,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims to list ways to quickly get rid of mice, but the evidence only supports prevention (sealing entry points, removing food) and urgency, not active removal methods. The final statement correctly notes the passages lack specific removal instructions, contradicting the initial list.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 554,
+      "completion_tokens": 70,
+      "total_tokens": 624,
+      "cost": 0.00016232,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00016232,
+        "upstream_inference_prompt_cost": 0.00013572,
+        "upstream_inference_completions_cost": 2.66e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 6.0906480999838095
+}

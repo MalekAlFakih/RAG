@@ -1,0 +1,51 @@
+{
+  "attempt_id": "81264893415b4a5bb69450aeff80839e",
+  "started_utc": "2026-12-07T11:56:59.171183+00:00",
+  "raw_response": {
+    "id": "gen-1796644619-YbAfPztfidqK68YqCwGr",
+    "object": "chat.completion",
+    "created": 1796644619,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer states the split 'usually takes place between the eighth and ninth day,' but evidence says 99% of splits occur within 8 days, and monoamniotic twins occur after day 9, contradicting the 'between' claim.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 628,
+      "completion_tokens": 66,
+      "total_tokens": 694,
+      "cost": 0.00018004,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00018004,
+        "upstream_inference_prompt_cost": 0.00015496,
+        "upstream_inference_completions_cost": 2.508e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.267796200001612
+}

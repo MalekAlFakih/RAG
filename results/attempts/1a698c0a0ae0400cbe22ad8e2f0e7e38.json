@@ -1,0 +1,51 @@
+{
+  "attempt_id": "1a698c0a0ae0400cbe22ad8e2f0e7e38",
+  "started_utc": "2026-12-07T12:05:36.152864+00:00",
+  "raw_response": {
+    "id": "gen-1796645136-T05A8TbWzfco99brt7na",
+    "object": "chat.completion",
+    "created": 1796645136,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims Matthew 22:39 says to serve others even if they do not treat us well, but the passage only says to love neighbors as yourself and serve others, not specifically about being treated poorly. It also adds that serving brings us closer to God, which the evidence does not state.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 920,
+      "completion_tokens": 76,
+      "total_tokens": 996,
+      "cost": 0.00025976,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025976,
+        "upstream_inference_prompt_cost": 0.00023088,
+        "upstream_inference_completions_cost": 2.888e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.9356114999973215
+}

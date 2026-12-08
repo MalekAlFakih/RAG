@@ -1,0 +1,51 @@
+{
+  "attempt_id": "7fe650eb61be459eac616eb838724c86",
+  "started_utc": "2026-12-07T11:47:09.198979+00:00",
+  "raw_response": {
+    "id": "gen-1796644029-PJBHmCRMlhabYHcQQXkw",
+    "object": "chat.completion",
+    "created": 1796644029,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Defrost the pork loin if possible.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says 'Defrost first.'\"\n    },\n    {\n      \"text\": \"If you don't have time to defrost, you can place it in the oven at 250°F for about an hour.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says 'put in the oven @ 250 F. for about 1 hour.'\"\n    },\n    {\n      \"text\": \"Preheat the oven to 325°F.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says 'Preheat your oven to 325 degrees F.'\"\n    },\n    {\n      \"text\": \"Rub the surface of the frozen pork loin with 2 tsp of olive oil.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says 'rub the surface with 2 tsp. of olive oil.'\"\n    },\n    {\n      \"text\": \"Season the outside with salt, pepper, and desired herbs (thyme, oregano, or garlic work well).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 mentions seasoning with salt, pepper and suggests thyme, oregano, or garlic.\"\n    },\n    {\n      \"text\": \"Place the pork loin in a roasting pan and put it in the preheated oven.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says 'Place your frozen pork roast in a roasting pan' and 'Place the roast... in the preheated oven.'\"\n    },\n    {\n      \"text\": \"Cook the pork loin for about 20-30 minutes per pound.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'cook the pork loin for about 20-30 minutes per pound.'\"\n    },\n    {\n      \"text\": \"Cook until the internal temperature reaches 150°F.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'internal temperature of the meat is 150 degrees Fahrenheit.'\"\n    },\n    {\n      \"text\": \"Use a meat thermometer to check the internal temperature of the meat.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'Insert a meat thermometer, and test the meat after cooking.'\"\n    },\n    {\n      \"text\": \"Once the meat is cooked, remove it from the oven and cover it with aluminum foil for 30 minutes before serving.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says 'Cover the roast with aluminum foil, and let it sit for 30 minutes before serving.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1091,
+      "completion_tokens": 591,
+      "total_tokens": 1682,
+      "cost": 0.0004916,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004916,
+        "upstream_inference_prompt_cost": 0.00026702,
+        "upstream_inference_completions_cost": 0.00022458
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 17.97119300000486
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "0f9dc67186964539b34fc0c22c2e89dc",
+  "started_utc": "2026-12-07T11:54:08.640560+00:00",
+  "raw_response": {
+    "id": "gen-1796644448-CUGMFCRr4gN9A2zVRgTD",
+    "object": "chat.completion",
+    "created": 1796644448,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Magellan of Virginia is a provider of behavioral health services for members enrolled in Virginia's Medicaid and FAMIS programs.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states Magellan administers behavioral health services for members enrolled in Virginia’s Medicaid and FAMIS programs.\"\n    },\n    {\n      \"text\": \"They ensure the delivery of quality behavioral health services to Virginia Medicaid enrollees.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states Magellan ensures quality behavioral health services are delivered to Virginia Medicaid enrollees.\"\n    },\n    {\n      \"text\": \"They work towards improving the overall health and well-being of Virginians.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states they work to improve the overall health and well-being of Virginians.\"\n    },\n    {\n      \"text\": \"They offer continuing education clock hours/credits for e-learning courses.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states Magellan offers continuing education clock hours/credits for e-learning courses.\"\n    },\n    {\n      \"text\": \"They host weekly Q&A sessions for providers to address their questions and issues.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states Magellan hosts a weekly call each Friday for providers to address questions and issues.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 602,
+      "completion_tokens": 293,
+      "total_tokens": 895,
+      "cost": 0.00025122,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025122,
+        "upstream_inference_prompt_cost": 0.00013988,
+        "upstream_inference_completions_cost": 0.00011134
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 12.07594449998578
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "da3bc72e88a94c2cbf4a09fa893931a7",
+  "started_utc": "2026-12-07T12:08:09.650694+00:00",
+  "raw_response": {
+    "id": "gen-1796645289-y7Aohp4SaJYGgUT80tsN",
+    "object": "chat.completion",
+    "created": 1796645289,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"If hot water and mild detergent cannot remove wine residue, use baking soda to dissolve and loosen the adhesive residue.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states to use baking soda if hot water and detergent can't clean glasses, and it dissolves residual wine.\"\n    },\n    {\n      \"text\": \"To clean the inside of a glass, use a stemware brush with soft-foam bristles and rinse thoroughly with hot water.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says to use a stemware brush with soft-foam bristles and rinse thoroughly with hot water.\"\n    },\n    {\n      \"text\": \"For hand cleaning, lay a towel in the sink before filling with hot water.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 instructs to lay a towel in the sink before filling with hot water.\"\n    },\n    {\n      \"text\": \"Wash one wine glass at a time to avoid damage.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to wash one wine glass at a time to avoid damage.\"\n    },\n    {\n      \"text\": \"Use a small amount of detergent and only in the bottom of the glass and around the rim to avoid flavoring future wine.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 advises using a small amount of detergent only in the bottom and around the rim to prevent soap flavoring.\"\n    },\n    {\n      \"text\": \"Cradle the bowl of the glass in one hand while washing to protect the stem.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states to cradle the bowl in one hand while washing to protect the stem.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 702,
+      "completion_tokens": 392,
+      "total_tokens": 1094,
+      "cost": 0.00030652,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030652,
+        "upstream_inference_prompt_cost": 0.00015756,
+        "upstream_inference_completions_cost": 0.00014896
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 18.41032819999964
+}

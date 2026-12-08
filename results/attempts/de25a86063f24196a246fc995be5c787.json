@@ -1,0 +1,51 @@
+{
+  "attempt_id": "de25a86063f24196a246fc995be5c787",
+  "started_utc": "2026-12-07T12:02:51.960201+00:00",
+  "raw_response": {
+    "id": "gen-1796644971-vrfH6WaLhk0UeLssaI1z",
+    "object": "chat.completion",
+    "created": 1796644971,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"unsupported\": true,\n    \"explanation\": \"The answer claims Republicans use 'winning the majority of delegates' to allocate delegates, but the evidence describes allocation methods like winner-take-all and proportional, not 'winning the majority' as a method.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 481,
+      "completion_tokens": 58,
+      "total_tokens": 539,
+      "cost": 0.00013878,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00013878,
+        "upstream_inference_prompt_cost": 0.00011674,
+        "upstream_inference_completions_cost": 2.204e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 4.108015800011344
+}

@@ -1,0 +1,51 @@
+{
+  "attempt_id": "88770a4700fc40e8ac956ac62eeb6026",
+  "started_utc": "2026-12-07T11:52:44.753329+00:00",
+  "raw_response": {
+    "id": "gen-1796644364-BBoZVK9htoytF4vo9y7Z",
+    "object": "chat.completion",
+    "created": 1796644364,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Genetics: Oily skin can be inherited from one's parents.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states oily skin is hereditary, from parents.\"\n    },\n    {\n      \"text\": \"Hormonal shifts: Changes in hormone levels in the body can cause oily skin.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says oily skin that comes and goes relates to hormonal shifts.\"\n    },\n    {\n      \"text\": \"Poor hygiene: Not properly cleaning the skin can lead to an accumulation of oil and dirt, making the skin appear oily.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 identifies poor hygiene as a potential cause of oiliness.\"\n    },\n    {\n      \"text\": \"Topical applications: Using products that are too harsh or contain heavy oils can irritate the skin and cause it to produce more oil.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 lists topical applications as a cause to investigate.\"\n    },\n    {\n      \"text\": \"Diet has a limited impact on oily skin, contrary to popular belief.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 state diet has limited effect on oiliness.\"\n    },\n    {\n      \"text\": \"Foods rich in oil or alcohol are not directly linked to oily skin.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says oily foods and alcohol are myths, not directly linked.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 842,
+      "completion_tokens": 343,
+      "total_tokens": 1185,
+      "cost": 0.00033262,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00033262,
+        "upstream_inference_prompt_cost": 0.00020228,
+        "upstream_inference_completions_cost": 0.00013034
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 15.927696800004924
+}

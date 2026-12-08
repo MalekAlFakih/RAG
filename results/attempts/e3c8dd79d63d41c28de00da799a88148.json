@@ -1,0 +1,51 @@
+{
+  "attempt_id": "e3c8dd79d63d41c28de00da799a88148",
+  "started_utc": "2026-12-07T11:50:53.062868+00:00",
+  "raw_response": {
+    "id": "gen-1796644253-Z065J0XVEKifQIs7NyPa",
+    "object": "chat.completion",
+    "created": 1796644253,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"Global egalitarianism refers to a concept of global justice that emphasizes the importance of equality among individuals and groups worldwide.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 describes global egalitarianism as a conception of global justice.\"\n        },\n        {\n            \"text\": \"Global justice requires that all individuals have equal access to resources and opportunities, regardless of their cultural background or location.\",\n            \"supported\": false,\n            \"explanation\": \"Passage 1 argues equality of resources or opportunity is not a workable principle.\"\n        },\n        {\n            \"text\": \"Measuring resources or opportunities in a way neutral between cultures is impossible.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 states we cannot measure resources or opportunities in a culturally neutral way.\"\n        },\n        {\n            \"text\": \"The principle of global justice cannot be based solely on equality of resources or equality of opportunity.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 argues neither equality of resources nor opportunity is a workable principle.\"\n        },\n        {\n            \"text\": \"The world is highly unequal in socio-economic terms.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 states the world is strikingly unequal socio-economically.\"\n        },\n        {\n            \"text\": \"Certain individuals and groups have more wealth and opportunities than others.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 implies inequality in wealth and opportunities.\"\n        },\n        {\n            \"text\": \"This inequality is seen as a major challenge to global justice.\",\n            \"supported\": false,\n            \"explanation\": \"Evidence does not state inequality is a challenge to global justice.\"\n        },\n        {\n            \"text\": \"Instrumental egalitarianism seeks to promote equality as a means to achieve some other goal.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 defines instrumental egalitarian as valuing equality as a means.\"\n        },\n        {\n            \"text\": \"Non-instrumental egalitarianism values equality for its own sake or as partially constituting some other end.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 defines non-instrumental egalitarian as valuing equality as an end.\"\n        },\n        {\n            \"text\": \"Global egalitarianism prioritizes equality among individuals and groups worldwide.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 presents it as a conception emphasizing equality.\"\n        },\n        {\n            \"text\": \"Global egalitarianism recognizes challenges in measuring and achieving equality globally.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 1 argues measuring equality neutrally is impossible.\"\n        }\n    ],\n    \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 789,
+      "completion_tokens": 579,
+      "total_tokens": 1368,
+      "cost": 0.00040852,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00040852,
+        "upstream_inference_prompt_cost": 0.0001885,
+        "upstream_inference_completions_cost": 0.00022002
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 23.6679451999953
+}

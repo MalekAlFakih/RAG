@@ -1,0 +1,51 @@
+{
+  "attempt_id": "4f1caa4eafbd4c70bda92282cbbccb92",
+  "started_utc": "2026-12-07T11:57:12.122696+00:00",
+  "raw_response": {
+    "id": "gen-1796644632-kMeiu2zZEYKzhhK0coNu",
+    "object": "chat.completion",
+    "created": 1796644632,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To grill a porterhouse, start by dumping a chimney of lit coals into the grill.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 1 line 1 states: 'Dump a chimney of lit coals into the grill.'\"\n    },\n    {\n      \"text\": \"Spread the coals into a double layer at the far side and a single layer in the center.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 1 line 2 says: 'spread the coals into a double layer at the far side and a single layer in the center.'\"\n    },\n    {\n      \"text\": \"Leave the section closest to you coal-free.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 1 line 3 and passage 2 line 1 both state: 'Leave the section closest to you coal-free.'\"\n    },\n    {\n      \"text\": \"Replace the grill grate.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 1 line 4 and passage 2 line 2 state: 'Replace the grill grate.'\"\n    },\n    {\n      \"text\": \"If using a gas grill, set it up for three-zone grilling.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 1 line 5 and passage 2 line 3 state: 'If using a gas grill, set it up for three-zone grilling.'\"\n    },\n    {\n      \"text\": \"Ensure that the grill is hot, clean, and lubricated.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 2 line 4 says: 'Keep it hot, keep it clean, keep it lubricated:'\"\n    },\n    {\n      \"text\": \"To do this, clean the grill grate with a grill brush once it's hot.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 2 line 4 states: 'When the grill grate is hot, clean it with a grill brush.'\"\n    },\n    {\n      \"text\": \"Then lubricate it with a grill oiler or a folded paper towel dipped in vegetable oil.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence passage 2 line 4 says: 'then lubricate it with a grill oiler or a folded paper towel dipped in vegetable oil.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 635,
+      "completion_tokens": 522,
+      "total_tokens": 1157,
+      "cost": 0.00034682,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00034682,
+        "upstream_inference_prompt_cost": 0.00014846,
+        "upstream_inference_completions_cost": 0.00019836
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 24.090259099990362
+}

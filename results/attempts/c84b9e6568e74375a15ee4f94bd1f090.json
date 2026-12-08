@@ -1,0 +1,51 @@
+{
+  "attempt_id": "c84b9e6568e74375a15ee4f94bd1f090",
+  "started_utc": "2026-12-07T11:53:19.985697+00:00",
+  "raw_response": {
+    "id": "gen-1796644400-iV35Y7ZdymwSIuSXHohU",
+    "object": "chat.completion",
+    "created": 1796644400,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer states compounds are heterogeneous, but the evidence does not support this; compounds are described as pure substances, implying homogeneity. The evidence also does not support that elements and compounds are chemically bonded; it only mentions compounds involve chemical bonding.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 731,
+      "completion_tokens": 63,
+      "total_tokens": 794,
+      "cost": 0.00020568,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020568,
+        "upstream_inference_prompt_cost": 0.00018174,
+        "upstream_inference_completions_cost": 2.394e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 4.091857499995967
+}

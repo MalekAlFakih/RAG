@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b9a32e2e0f1f460b8d0fdc2fb5a96745",
+  "started_utc": "2026-12-07T11:49:37.491844+00:00",
+  "raw_response": {
+    "id": "gen-1796644177-IqfamRxg2QK0igOaHDpI",
+    "object": "chat.completion",
+    "created": 1796644177,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"An adverb clause is a dependent clause that modifies a verb, adjective, or another adverb.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states adverb clause modifies a verb, adjective or another adverb.\"\n    },\n    {\n      \"text\": \"An adverb clause is introduced by subordinate conjunctions such as after, although, as, as if, before, because, if, since, so that, than, though, unless, until, when, where, and while.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 lists these subordinate conjunctions as introducing adverb clauses.\"\n    },\n    {\n      \"text\": \"An adjective clause is a dependent clause that modifies a noun or a pronoun.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 and passage 3 state adjective clause modifies a noun or a pronoun.\"\n    },\n    {\n      \"text\": \"An adjective clause is introduced by a relative pronoun (who, whose, him, her, it, that) or a subordinate conjunction (when and where).\",\n      \"supported\": false,\n      \"explanation\": \"Passage 2 lists relative pronouns as who, whose, whom, which, and that, not him, her, it.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 666,
+      "completion_tokens": 286,
+      "total_tokens": 952,
+      "cost": 0.0002652,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002652,
+        "upstream_inference_prompt_cost": 0.00015652,
+        "upstream_inference_completions_cost": 0.00010868
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 14.477148399979342
+}

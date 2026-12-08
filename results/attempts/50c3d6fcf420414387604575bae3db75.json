@@ -1,0 +1,51 @@
+{
+  "attempt_id": "50c3d6fcf420414387604575bae3db75",
+  "started_utc": "2026-12-07T11:55:45.536246+00:00",
+  "raw_response": {
+    "id": "gen-1796644545-tAAHliP2v6xoPH2ySt74",
+    "object": "chat.completion",
+    "created": 1796644545,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"DNA is a nucleic acid that contains the genetic instructions used in the development and functioning of all known living organisms and some viruses.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states DNA is a nucleic acid containing genetic instructions for all known living organisms and some viruses.\"\n    },\n    {\n      \"text\": \"DNA is made up of molecules called nucleotides.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states DNA is made up of molecules called nucleotides.\"\n    },\n    {\n      \"text\": \"Each nucleotide contains a phosphate group, a sugar group, and a nitrogen base.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states each nucleotide contains a phosphate group, a sugar group, and a nitrogen base.\"\n    },\n    {\n      \"text\": \"The order of these bases determines the genetic code.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states the order of these bases determines DNA's instructions, or genetic code.\"\n    },\n    {\n      \"text\": \"DNA is a double helix formed by base pairs attached to a sugar-phosphate backbone.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states DNA is a double helix formed by base pairs attached to a sugar-phosphate backbone.\"\n    },\n    {\n      \"text\": \"DNA is composed of nucleotides, which are arranged in a specific order to determine the genetic code.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states nucleotides' order determines genetic code; 'composed' and 'arranged' are faithful paraphrases.\"\n    },\n    {\n      \"text\": \"DNA takes the form of a double helix.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states DNA is a double helix.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 835,
+      "completion_tokens": 402,
+      "total_tokens": 1237,
+      "cost": 0.00035322,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035322,
+        "upstream_inference_prompt_cost": 0.00020046,
+        "upstream_inference_completions_cost": 0.00015276
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 14.205941199994413
+}

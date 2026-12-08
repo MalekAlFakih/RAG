@@ -1,0 +1,51 @@
+{
+  "attempt_id": "40f416def075488c86cc3b59e1b7f40f",
+  "started_utc": "2026-12-07T11:50:24.763815+00:00",
+  "raw_response": {
+    "id": "gen-1796644224-ZiveO7Q5nAOzcPmcOwhs",
+    "object": "chat.completion",
+    "created": 1796644224,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Having muscle is essential for having a toned body.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 state 'It is when you have muscle'.\"\n    },\n    {\n      \"text\": \"If you don't have enough muscle mass, no amount of exercise will give you a toned appearance.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not state that exercise cannot give a toned appearance without muscle mass.\"\n    },\n    {\n      \"text\": \"You may need to focus on building muscle through strength training exercises before worrying about reducing body fat.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not establish a required order or priority for strength training.\"\n    },\n    {\n      \"text\": \"Having a low body fat percentage is necessary to achieve a toned look.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 and 2 state 'low enough body fat percentage so that this muscle can be seen'.\"\n    },\n    {\n      \"text\": \"If you have a high body fat percentage, it will be harder to see your muscle definition, regardless of how much you exercise.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states 'The fatter you are, the less tone/definition you’ll see'.\"\n    },\n    {\n      \"text\": \"To reduce body fat, you may need to adjust your diet and focus on burning fat through cardiovascular exercises.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention diet adjustment or cardiovascular exercises.\"\n    },\n    {\n      \"text\": \"To get a toned body, you may need to prioritize building muscle through strength training and reducing body fat through a balanced diet and cardio exercises.\",\n      \"supported\": false,\n      \"explanation\": \"Evidence does not mention strength training, balanced diet, or cardio exercises.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 673,
+      "completion_tokens": 422,
+      "total_tokens": 1095,
+      "cost": 0.0003187,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003187,
+        "upstream_inference_prompt_cost": 0.00015834,
+        "upstream_inference_completions_cost": 0.00016036
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 30.488145499984967
+}

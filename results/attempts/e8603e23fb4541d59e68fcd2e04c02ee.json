@@ -1,0 +1,51 @@
+{
+  "attempt_id": "e8603e23fb4541d59e68fcd2e04c02ee",
+  "started_utc": "2026-12-07T11:46:13.073698+00:00",
+  "raw_response": {
+    "id": "gen-1796643973-tCiQ3PUNddsZ1u9j0S6S",
+    "object": "chat.completion",
+    "created": 1796643973,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The skeletal, muscular, digestive, respiratory, circulatory, urinary, endocrine, lymphatic, immune, and reproductive systems all work together to help keep the body functioning normally.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 lists these systems as working together to keep the body functioning normally.\"\n    },\n    {\n      \"text\": \"The urinary system helps to clean waste products from the other systems.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states the urinary system cleans waste products from several other systems.\"\n    },\n    {\n      \"text\": \"The respiratory system provides oxygen for all body parts.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states the respiratory system provides oxygen for all body parts.\"\n    },\n    {\n      \"text\": \"The respiratory system removes carbon dioxide from the other systems.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states it removes carbon dioxide from several other systems.\"\n    },\n    {\n      \"text\": \"The nervous system plays a crucial role in coordinating the functions of all the other systems.\",\n      \"supported\": false,\n      \"explanation\": \"No evidence states the nervous system coordinates other systems; it is only listed among them.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 533,
+      "completion_tokens": 285,
+      "total_tokens": 818,
+      "cost": 0.00023024,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00023024,
+        "upstream_inference_prompt_cost": 0.00012194,
+        "upstream_inference_completions_cost": 0.0001083
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 18.632290299981833
+}

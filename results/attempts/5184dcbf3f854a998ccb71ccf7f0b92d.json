@@ -1,0 +1,51 @@
+{
+  "attempt_id": "5184dcbf3f854a998ccb71ccf7f0b92d",
+  "started_utc": "2026-12-07T11:57:18.654305+00:00",
+  "raw_response": {
+    "id": "gen-1796644638-XT5MP5UZVBUwkvuP743V",
+    "object": "chat.completion",
+    "created": 1796644638,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"unsupported\": true,\n  \"explanation\": \"The answer claims that passage 2 mentions cutting 4x4s to 6 feet for skids, but the evidence says '6 feet' is for the shed length, not the skid length. Passage 1 specifies skids at 70 2/4\\\", not 6 feet.\"\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 671,
+      "completion_tokens": 77,
+      "total_tokens": 748,
+      "cost": 0.0001954,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001954,
+        "upstream_inference_prompt_cost": 0.00016614,
+        "upstream_inference_completions_cost": 2.926e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.257792400021572
+}

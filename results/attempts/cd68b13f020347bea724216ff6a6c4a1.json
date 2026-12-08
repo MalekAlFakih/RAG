@@ -1,0 +1,51 @@
+{
+  "attempt_id": "cd68b13f020347bea724216ff6a6c4a1",
+  "started_utc": "2026-12-07T11:52:20.584303+00:00",
+  "raw_response": {
+    "id": "gen-1796644340-n3OXpOCkVtETutdRJs2B",
+    "object": "chat.completion",
+    "created": 1796644340,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The characteristics of the tropical rainforest floor include the presence of vines, ferns, herbs, mushrooms, fruits, and nuts.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states vines, ferns, herbs, and mushrooms grow on the floor; fruits and nuts grow on plants/trees.\"\n    },\n    {\n      \"text\": \"The floor is rich in nutrients due to the quick decay of dead plants and animals.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says decay from dead plants/animals offers rich nutrients for other plants.\"\n    },\n    {\n      \"text\": \"The rainfall in tropical rainforests can range from 100 to 400 inches per year.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states rainfall is at least 100 inches, with some areas up to 400 inches.\"\n    },\n    {\n      \"text\": \"The rainfall provides a humid climate.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence says the climate is very humid because of all the rainfall.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 671,
+      "completion_tokens": 240,
+      "total_tokens": 911,
+      "cost": 0.00024902,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00024902,
+        "upstream_inference_prompt_cost": 0.00015782,
+        "upstream_inference_completions_cost": 9.12e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 10.876934100000653
+}

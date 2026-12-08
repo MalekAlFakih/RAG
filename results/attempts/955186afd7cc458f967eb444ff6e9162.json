@@ -1,0 +1,51 @@
+{
+  "attempt_id": "955186afd7cc458f967eb444ff6e9162",
+  "started_utc": "2026-12-07T12:03:59.020844+00:00",
+  "raw_response": {
+    "id": "gen-1796645039-gAwCfzMSLj28O63oy8Ed",
+    "object": "chat.completion",
+    "created": 1796645039,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"To change your address with the United States Postal Service (USPS), you can visit the USPS website at https://moversguide.usps.com/\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Visit https://moversguide.usps.com/' as one way to change your address.\"\n    },\n    {\n      \"text\": \"To change your address with the United States Postal Service (USPS), you can fill out and submit PS Form 3575 at any US Post Office\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says: 'Fill out and submit PS Form 3575, which you can pick up at any U.S. Post Office, and submit it at the Post Office.'\"\n    },\n    {\n      \"text\": \"To change your address with the United States Postal Service (USPS), you can call the USPS Call Center at 1-800-ASK-USPS (1-800-275-8777)\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 lists: 'Call the USPS Call Center at 1-800-ASK-USPS (1-800-275-8777).'\"\n    },\n    {\n      \"text\": \"These methods are available for changing your address due to a permanent move or temporary relocation\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 mentions: 'if you need to have your business mail forwarded... as a result of a permanent move or temporary relocation.'\"\n    },\n    {\n      \"text\": \"It is especially important to update your address if your business has been affected by a disaster requiring relocation\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'It is especially important... if your business has been subjected to a disaster that requires relocation.'\"\n    },\n    {\n      \"text\": \"Additionally, you can use the USPS website to check the status of your address change and view any updates to your account\",\n      \"supported\": false,\n      \"explanation\": \"No evidence in passages supports checking status or viewing updates on the website.\"\n    }\n  ],\n  \"unsupported\": true\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 745,
+      "completion_tokens": 476,
+      "total_tokens": 1221,
+      "cost": 0.00034962,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00034962,
+        "upstream_inference_prompt_cost": 0.00016874,
+        "upstream_inference_completions_cost": 0.00018088
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 23.06735889997799
+}

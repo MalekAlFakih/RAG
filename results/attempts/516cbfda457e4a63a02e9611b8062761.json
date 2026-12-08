@@ -1,0 +1,51 @@
+{
+  "attempt_id": "516cbfda457e4a63a02e9611b8062761",
+  "started_utc": "2026-12-07T11:53:03.861441+00:00",
+  "raw_response": {
+    "id": "gen-1796644383-LaqU3VTd7s9KWsmI64IN",
+    "object": "chat.completion",
+    "created": 1796644383,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"IT technology has significantly changed the workplace in several ways.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states technology has modified, changed, and reshaped the workplace.\"\n    },\n    {\n      \"text\": \"It has improved efficiency and increased productivity.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 lists 'Efficiency and Increased Productivity' as a way technology modified the workplace.\"\n    },\n    {\n      \"text\": \"It allows for a complete shift in how time is spent in the modern workplace.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states the modern workplace experienced a complete shift in how we spend our time.\"\n    },\n    {\n      \"text\": \"The continuous evolution of technology also changes how business is conducted.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says technology is changing the way we do business.\"\n    },\n    {\n      \"text\": \"The continuous evolution of technology changes the dynamics of the workplace.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states technology is changing the dynamics of the workplace.\"\n    },\n    {\n      \"text\": \"Over the last 10 to 15 years, technology has drastically changed attitudes and processes in the workplace.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says technology drastically changed the attitude and processes of the workplace over the last 10-15 years.\"\n    },\n    {\n      \"text\": \"Technology has dramatically reshaped the average American workplace.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states technology has dramatically reshaped the average workplace in America.\"\n    },\n    {\n      \"text\": \"It allows employees to interact with a global market.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says technological advancement allows employees to interact with a global market.\"\n    },\n    {\n      \"text\": \"It allows employees to take work on the road.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says technological advancement allows employees to take work out on the road.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 551,
+      "completion_tokens": 470,
+      "total_tokens": 1021,
+      "cost": 0.00030522,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030522,
+        "upstream_inference_prompt_cost": 0.00012662,
+        "upstream_inference_completions_cost": 0.0001786
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 23.463969500007806
+}

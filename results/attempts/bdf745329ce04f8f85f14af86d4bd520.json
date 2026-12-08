@@ -1,0 +1,51 @@
+{
+  "attempt_id": "bdf745329ce04f8f85f14af86d4bd520",
+  "started_utc": "2026-12-07T11:59:14.024187+00:00",
+  "raw_response": {
+    "id": "gen-1796644754-GUDyrtN2XJAjWTxqu6NZ",
+    "object": "chat.completion",
+    "created": 1796644754,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Twins are two offspring produced by the same pregnancy.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Twins are two offspring produced by the same pregnancy.'\"\n    },\n    {\n      \"text\": \"They can be either monozygotic (identical), meaning they develop from one zygote that splits and forms two embryos.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'Twins can be either monozygotic (identical), meaning that they develop from one zygote, which splits and forms two embryos.'\"\n    },\n    {\n      \"text\": \"They can be dizygotic (fraternal), meaning they develop from two different eggs with each being fertilized by its own sperm cell.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 states: 'or dizygotic (fraternal), meaning that they develop from two different eggs. In fraternal twins, each twin is fertilized by its own sperm cell.'\"\n    },\n    {\n      \"text\": \"Monoamniotic twins occur when the split takes place after the ninth day after fertilization.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Monoamniotic twins occur when the split takes place after the ninth day after fertilization.'\"\n    },\n    {\n      \"text\": \"Conjoined twins occur when the division of the developing zygote into 2 embryos occurs within 8 days of fertilization.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 states: 'Conjoined twins: When the division of the developing zygote into 2 embryos occurs, 99% of the time it is within 8 days of fertilization.' The answer's 'within 8 days' is a direct paraphrase.\"\n    },\n    {\n      \"text\": \"Dizygotic twin pregnancies are more likely in women of West African descent, especially Yoruba.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'Dizygotic twin pregnancies are slightly more likely when... She is of West African descent (especially Yoruba).'\"\n    },\n    {\n      \"text\": \"Dizygotic twin pregnancies are more likely in women aged between 30 and 40 years.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'She is between the age of 30 and 40 years.'\"\n    },\n    {\n      \"text\": \"Dizygotic twin pregnancies are more likely in women of above average height and weight.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'She is greater than average height and weight.'\"\n    },\n    {\n      \"text\": \"Dizygotic twin pregnancies are more likely in women who have had several previous pregnancies.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'She has had several previous pregnancies.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 686,
+      "completion_tokens": 649,
+      "total_tokens": 1335,
+      "cost": 0.00040834,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00040834,
+        "upstream_inference_prompt_cost": 0.00016172,
+        "upstream_inference_completions_cost": 0.00024662
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 34.03898830001708
+}

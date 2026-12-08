@@ -1,0 +1,51 @@
+{
+  "attempt_id": "4621447158e84ad88277bca54cd46d1f",
+  "started_utc": "2026-12-07T11:50:25.117799+00:00",
+  "raw_response": {
+    "id": "gen-1796644225-MvjiPRM6n0vm2prJVgIw",
+    "object": "chat.completion",
+    "created": 1796644225,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"Forest fires provide a mechanism for the tree to regenerate and grow rapidly after a fire.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 states fire is the mechanism by which the forest is continually regenerated.\"\n        },\n        {\n            \"text\": \"Forest fires clear the way for new growth by consuming dead, decaying vegetation on the forest floor.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 says fires consume dead, decaying vegetation, clearing the way for new growth.\"\n        },\n        {\n            \"text\": \"Forest fires spread their seeds through serotinous cones that open during a fire, allowing the tree to propagate.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 describes jack pine's serotinous cones opening during fire to spread seeds.\"\n        },\n        {\n            \"text\": \"Forest fires play a crucial role in the life cycle of jack pines and other conifers in the Canadian boreal forest.\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 notes fire regenerates forest; jack pine relies on fire; Passage 3 shows fire helps them proliferate.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 662,
+      "completion_tokens": 265,
+      "total_tokens": 927,
+      "cost": 0.00025618,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025618,
+        "upstream_inference_prompt_cost": 0.00015548,
+        "upstream_inference_completions_cost": 0.0001007
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 25.942580100003397
+}

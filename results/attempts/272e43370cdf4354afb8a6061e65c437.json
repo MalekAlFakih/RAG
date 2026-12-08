@@ -1,0 +1,51 @@
+{
+  "attempt_id": "272e43370cdf4354afb8a6061e65c437",
+  "started_utc": "2026-12-07T11:56:23.985149+00:00",
+  "raw_response": {
+    "id": "gen-1796644583-tZso4vJiLlILwaueoPes",
+    "object": "chat.completion",
+    "created": 1796644583,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n    \"claims\": [\n        {\n            \"text\": \"Foods that contain gluten include wheat\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 lists wheat as a gluten-containing grain.\"\n        },\n        {\n            \"text\": \"Foods that contain gluten include wheatberries\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 lists wheatberries as a derivative of wheat.\"\n        },\n        {\n            \"text\": \"Foods that contain gluten include durum\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 lists durum as a derivative of wheat.\"\n        },\n        {\n            \"text\": \"Foods that contain gluten include rye\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 lists rye as a gluten-containing grain.\"\n        },\n        {\n            \"text\": \"Foods that contain gluten include barley\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 lists barley as a gluten-containing grain.\"\n        },\n        {\n            \"text\": \"Foods that contain gluten include triticale\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 lists triticale as a gluten-containing grain.\"\n        },\n        {\n            \"text\": \"Foods that contain gluten include malted barley flour\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 lists malted barley flour as a form of malt.\"\n        },\n        {\n            \"text\": \"Foods that contain gluten include malted milk or milkshakes\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 lists malted milk or milkshakes as a form of malt.\"\n        },\n        {\n            \"text\": \"Foods that contain gluten include malt extract\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 lists malt extract as a form of malt.\"\n        },\n        {\n            \"text\": \"Foods that contain gluten include malt syrup\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 lists malt syrup as a form of malt.\"\n        },\n        {\n            \"text\": \"Foods that contain gluten include malt flavoring\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 lists malt flavoring as a form of malt.\"\n        },\n        {\n            \"text\": \"Foods that contain gluten include malt vinegar\",\n            \"supported\": true,\n            \"explanation\": \"Passage 2 lists malt vinegar as a form of malt.\"\n        },\n        {\n            \"text\": \"Foods that contain gluten include pastas (such as raviolis, dumplings, couscous, and gnocchi)\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 lists these as common gluten-containing pastas.\"\n        },\n        {\n            \"text\": \"Foods that contain gluten include noodles (such as ramen, udon, soba made with only a percentage of buckwheat flour, chow mein, and egg noodles)\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 lists these as common gluten-containing noodles.\"\n        },\n        {\n            \"text\": \"Foods that contain gluten include various breads and pastries (such as croissants, pita, naan, bagels, flatbreads, cornbread, potato bread, muffins, donuts, and rolls)\",\n            \"supported\": true,\n            \"explanation\": \"Passage 3 lists these as common gluten-containing breads and pastries.\"\n        }\n    ],\n    \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 680,
+      "completion_tokens": 762,
+      "total_tokens": 1442,
+      "cost": 0.0004414,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004414,
+        "upstream_inference_prompt_cost": 0.00015184,
+        "upstream_inference_completions_cost": 0.00028956
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 31.338077899999917
+}

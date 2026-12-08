@@ -1,0 +1,51 @@
+{
+  "attempt_id": "91fb6559eb23454eb7775d9443cdd6f2",
+  "started_utc": "2026-12-07T11:54:06.286290+00:00",
+  "raw_response": {
+    "id": "gen-1796644446-3edjkjex4BqjpU74Wuxm",
+    "object": "chat.completion",
+    "created": 1796644446,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Cut large potatoes into chunks with two or three eyes each.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to cut large, sprouted potatoes into chunks with two or three eyes each.\"\n    },\n    {\n      \"text\": \"Be careful not to break the long sprouts.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to be careful to not break the long sprouts.\"\n    },\n    {\n      \"text\": \"Place these chunks on a tray.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to place the potato chunks on a tray or cookie sheet.\"\n    },\n    {\n      \"text\": \"Let them dry out in a cool, dark place overnight.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to set them in a cool, dark location overnight so the cut ends can dry out.\"\n    },\n    {\n      \"text\": \"Small, sprouted potatoes can be planted whole.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says small potatoes can be planted whole.\"\n    },\n    {\n      \"text\": \"Prepare your planting area by turning the soil over with a hoe or tiller to a depth of 12 inches.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to turn the soil over with a hoe or tiller to a depth of 12 inches.\"\n    },\n    {\n      \"text\": \"Remove any large rocks or debris.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to remove any large rocks and other debris.\"\n    },\n    {\n      \"text\": \"Dig a trench about 4 inches wide and 6 to 8 inches deep.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to dig a trench about 4 inches wide and 6 to 8 inches deep.\"\n    },\n    {\n      \"text\": \"Cut your potatoes into cubes of about 1 to 2 inches.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to cut potatoes into cubes, about 1 to 2 inches on each side.\"\n    },\n    {\n      \"text\": \"Make sure to leave a sprout on each cube.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to leave a sprout on each cube.\"\n    },\n    {\n      \"text\": \"Place these cubes in the trench, sprouted side facing up.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to place the cubes into the trench with the sprouted or eye side facing up.\"\n    },\n    {\n      \"text\": \"Space cubes about 6 to 8 inches apart.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to separate each cube by about 6 to 8 inches.\"\n    },\n    {\n      \"text\": \"Cover the potatoes with compost.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to cover the potatoes with a layer of compost.\"\n    },\n    {\n      \"text\": \"Then replace the dirt on top of the plantings.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 3 says to then replace the dirt on top of the plantings.\"\n    },\n    {\n      \"text\": \"Water the potatoes thoroughly.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to water the potatoes thoroughly.\"\n    },\n    {\n      \"text\": \"Water regularly when the soil is dry to the touch.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to continue watering regularly when the soil is dry to the touch.\"\n    },\n    {\n      \"text\": \"Add a 4-inch layer of mulch around the plants.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to add a 4-inch layer of mulch around the plants.\"\n    },\n    {\n      \"text\": \"Keep mulch at least 4 inches away from the sprouting potato vines.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says to pull mulch back at least 4 inches from the sprouting potato vines.\"\n    },\n    {\n      \"text\": \"Mulch will help keep the soil cool and maintain a consistent moisture level.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 1 says mulch keeps the soil cool while maintaining a consistent moisture level.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 974,
+      "completion_tokens": 979,
+      "total_tokens": 1953,
+      "cost": 0.00060862,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00060862,
+        "upstream_inference_prompt_cost": 0.0002366,
+        "upstream_inference_completions_cost": 0.00037202
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 35.9175473000214
+}

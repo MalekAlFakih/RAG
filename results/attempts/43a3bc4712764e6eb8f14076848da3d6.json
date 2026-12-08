@@ -1,0 +1,51 @@
+{
+  "attempt_id": "43a3bc4712764e6eb8f14076848da3d6",
+  "started_utc": "2026-12-07T12:06:39.114754+00:00",
+  "raw_response": {
+    "id": "gen-1796645199-TDS5dxD09U0HwhrIiB4j",
+    "object": "chat.completion",
+    "created": 1796645199,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Select the Data tab from the toolbar at the top of the screen.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 explicitly states: 'Then select the Data tab from the toolbar at the top of the screen.'\"\n    },\n    {\n      \"text\": \"Click on the Sort button and select Custom Sort from the popup menu.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'Then click on the Sort button and select Custom Sort from the popup menu.'\"\n    },\n    {\n      \"text\": \"When the Sort window appears, select the data that you wish to sort by.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 includes: 'When the Sort window appears, select the data that you wish to sort by.'\"\n    },\n    {\n      \"text\": \"In this example, we want to sort by the Product column (column B) in alphabetical order (A to Z).\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 states: 'In this example, we want to sort by the Product column (column B) in alphabetical order (A to Z).'\"\n    },\n    {\n      \"text\": \"Click on the OK button.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 says: 'Click on the OK button.'\"\n    },\n    {\n      \"text\": \"The data should now be sorted in alphabetical order.\",\n      \"supported\": true,\n      \"explanation\": \"Passage 2 concludes: 'Now when you return to the spreadsheet, the data should be sorted.'\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 642,
+      "completion_tokens": 370,
+      "total_tokens": 1012,
+      "cost": 0.00029088,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00029088,
+        "upstream_inference_prompt_cost": 0.00015028,
+        "upstream_inference_completions_cost": 0.0001406
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 14.669259099988267
+}

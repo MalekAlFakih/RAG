@@ -1,0 +1,51 @@
+{
+  "attempt_id": "b9984998b7e64ca895497a547d37962f",
+  "started_utc": "2026-12-07T11:59:04.602633+00:00",
+  "raw_response": {
+    "id": "gen-1796644744-K1SIRVv4M15sFo3k0Cri",
+    "object": "chat.completion",
+    "created": 1796644744,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"1099-PATR goes on Schedule C, Schedule F, or Form 4835.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence states patronage dividends from 1099-PATR are reported on Schedule C, Schedule F, or Form 4835.\"\n    },\n    {\n      \"text\": \"Patronage dividends and other distributions in boxes 1, 2, 3, and 5 from a cooperative are reported on one of these forms.\",\n      \"supported\": true,\n      \"explanation\": \"Evidence directly states this reporting requirement.\"\n    }\n  ],\n  \"unsupported\": false\n}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 557,
+      "completion_tokens": 143,
+      "total_tokens": 700,
+      "cost": 0.00018252,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00018252,
+        "upstream_inference_prompt_cost": 0.00012818,
+        "upstream_inference_completions_cost": 5.434e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 13.29639390000375
+}
